@@ -20,11 +20,14 @@
   function home(){content.innerHTML=`<section class="hero"><div class="eyebrow">${t('snapshot').toUpperCase()} · TERRARIA MOD</div><h1>Enemies as Companions:<br>Reforged</h1><p>${t('intro')}</p><div class="hero-links"><a class="button" href="#systems">${t('start')} </a><a class="button secondary" href="#companions">${t('browse')}</a></div></section><h2>${t('index')}</h2><div class="portal-grid">${[['systems','tutorial_book.png','sysdesc'],['companions','contract_documents.png','compdesc'],['factors','factor_complete_collection.png','factdesc'],['medallions','team_contract_book.png','meddesc']].map(([p,i,d])=>`<a class="portal" href="#${p}"><img class="portal-icon" src="assets/${i}" alt=""><b>${t(p)} </b><small>${t(d)}</small></a>`).join('')}</div><section><h2>${t('basics')}</h2><div class="box"><ul>${[1,2,3].map(n=>`<li>${t('basic'+n)}</li>`).join('')}</ul></div></section><div class="columns"><section><h2>${t('welcome')}</h2><p>${t('welcomeText')}</p><div class="notice">${t('note')}</div></section><section><h2>${t('quick')}</h2><div class="box"><ul>${[1,2,3,4,5,6].map(n=>`<li>${t('quick'+n)}</li>`).join('')}</ul></div></section></div>`}
   function update(){
     content.innerHTML=pageTitle(t('update'))+`
-      <h2>0.141 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2>
+      <details class="update-version">
+        <summary><h2>0.141 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2></summary>
       <h3>${pair("Golden Slime Contract exchange", "Golden Slime Contract の交換")}</h3>
       <p>${pair("The Contract scholar now exchanges one Black Slime Contract, one Yellow Slime Contract, one Red Slime Contract, and 10 Gold Coins for a Grade I Golden Slime Contract. This exchange replaces the Work Bench recipe.", "契約学者に Black Slime Contract、Yellow Slime Contract、Red Slime Contract を各1個と金貨10枚を渡すと、Grade I の Golden Slime Contract を受け取れます。従来の作業台レシピはこの交換に変更されました。")}</p>
       <p>${pair("With the required items in the inventory, select <strong>Reward</strong> and then <strong>Pay 10 Gold</strong> to confirm. Favorited Contracts, Contracts assigned to a team, and Contracts with a summoned Companion cannot be exchanged. Innate and equipped Factors from the exchanged Contracts drop at the player's feet.", "必要なアイテムをインベントリに入れ、<strong>Reward</strong> を選んでから <strong>Pay 10 Gold</strong> で確定します。お気に入り登録中、チーム編成中、または召喚中の契約は交換できません。交換に使った契約の生得因子と装備因子はプレイヤーの足元にドロップします。")}</p>
-      <h2>v0.14 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2>
+      </details>
+      <details class="update-version">
+        <summary><h2>v0.14 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2></summary>
       <h3>${pair("Companion nicknames", "コンパニオンのニックネーム")}</h3>
       <p>${pair("Companions can now be named in Contract Tuning. A nickname adds 6 maximum HP.", "契約調整画面でコンパニオンにニックネームを付けられるようになりました。ニックネームを付けると最大 HP が6増えます。")}</p>
       <figure class="update-figure"><img src="assets/updates/v0.14/nickname_1.png" alt="${pair("A nickname in Contract Tuning.", "契約調整画面のニックネーム。")}"><figcaption>${pair("A nickname in Contract Tuning.", "契約調整画面のニックネーム。")}</figcaption></figure>
@@ -45,6 +48,7 @@
         <li>${pair("Bald Zombies, Female Zombies, and Torch Zombies can now be captured as Zombies. The mushroom-hat variant can be captured as a Spore Zombie. Maggot Zombies can no longer be captured as Zombies.", "ハゲ頭、女性、松明持ちのゾンビを Zombie として捕獲できるようになりました。キノコをかぶった個体は Spore Zombie として捕獲できます。Maggot Zombie は Zombie としての捕獲対象から外れました。")}</li>
         <li>${pair("The Golden Slime Contract recipe now uses one Black Slime Contract, one Yellow Slime Contract, one Red Slime Contract, and 10 Gold Coins at a Work Bench.", "Golden Slime Contract は、作業台で Black Slime Contract、Yellow Slime Contract、Red Slime Contract を各1個と、金貨10枚から作成します。")}</li>
       </ul>
+      </details>
     `;
   }
   function systems(){content.innerHTML=pageTitle(t('systems'),pair('Acquisition, team organization, training, and combat mechanics for Companions.','コンパニオンの取得、育成、編成に必要な基本を紹介します。'))+`

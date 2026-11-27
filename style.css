@@ -78,3 +78,7 @@ tr.term-flash td{animation:termflash 1.9s ease}
 .update-figure { margin: 1rem 0; }
 .update-figure img { display: block; max-width: 100%; height: auto; }
 .update-figure figcaption { margin-top: .25rem; }
+
+.update-version { margin: 1rem 0; }
+.update-version > summary { cursor: pointer; }
+.update-version > summary h2 { display: inline; }
