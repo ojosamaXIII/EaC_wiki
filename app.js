@@ -41,7 +41,6 @@
         <li>${pair("Bald Zombies, Female Zombies, and Torch Zombies can now be captured as Zombies. The mushroom-hat variant can be captured as a Spore Zombie. Maggot Zombies can no longer be captured as Zombies.", "ハゲ頭、女性、松明持ちのゾンビを Zombie として捕獲できるようになりました。キノコをかぶった個体は Spore Zombie として捕獲できます。Maggot Zombie は Zombie としての捕獲対象から外れました。")}</li>
         <li>${pair("The Golden Slime Contract recipe now uses one Black Slime Contract, one Yellow Slime Contract, one Red Slime Contract, and 10 Gold Coins at a Work Bench.", "Golden Slime Contract は、作業台で Black Slime Contract、Yellow Slime Contract、Red Slime Contract を各1個と、金貨10枚から作成します。")}</li>
       </ul>
-      <p><a href="https://github.com/ojosamaXIII/EnemiesasCompanionsReforged/commit/c06de30d6aefd928a19552adf68b9d35fb120a31">${pair("Source commit", "変更元のコミット")}</a></p>
     `;
   }
   function systems(){content.innerHTML=pageTitle(t('systems'),pair('Acquisition, team organization, training, and combat mechanics for Companions.','コンパニオンの取得、育成、編成に必要な基本を紹介します。'))+`
