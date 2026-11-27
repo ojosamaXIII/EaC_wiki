@@ -74,3 +74,7 @@ body,body *{font-weight:normal!important;font-synthesis-weight:none}
 tr.term-flash td{animation:termflash 1.9s ease}
 
 .factor-formula{font-size:1.25em;font-weight:600;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere;margin:0 0 1em}
+
+.update-figure { margin: 1rem 0; }
+.update-figure img { display: block; max-width: 100%; height: auto; }
+.update-figure figcaption { margin-top: .25rem; }
