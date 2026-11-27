@@ -21,13 +21,13 @@
   function update(){
     content.innerHTML=pageTitle(t('update'))+`
       <details class="update-version">
-        <summary><h2>0.141 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2></summary>
+        <summary class="button"><h2>0.141 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2></summary>
       <h3>${pair("Golden Slime Contract exchange", "Golden Slime Contract の交換")}</h3>
       <p>${pair("The Contract scholar now exchanges one Black Slime Contract, one Yellow Slime Contract, one Red Slime Contract, and 10 Gold Coins for a Grade I Golden Slime Contract. This exchange replaces the Work Bench recipe.", "契約学者に Black Slime Contract、Yellow Slime Contract、Red Slime Contract を各1個と金貨10枚を渡すと、Grade I の Golden Slime Contract を受け取れます。従来の作業台レシピはこの交換に変更されました。")}</p>
       <p>${pair("With the required items in the inventory, select <strong>Reward</strong> and then <strong>Pay 10 Gold</strong> to confirm. Favorited Contracts, Contracts assigned to a team, and Contracts with a summoned Companion cannot be exchanged. Innate and equipped Factors from the exchanged Contracts drop at the player's feet.", "必要なアイテムをインベントリに入れ、<strong>Reward</strong> を選んでから <strong>Pay 10 Gold</strong> で確定します。お気に入り登録中、チーム編成中、または召喚中の契約は交換できません。交換に使った契約の生得因子と装備因子はプレイヤーの足元にドロップします。")}</p>
       </details>
       <details class="update-version">
-        <summary><h2>v0.14 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2></summary>
+        <summary class="button"><h2>v0.14 <small><time datetime="2026-11-27">${pair("November 27, 2026", "2026年11月27日")}</time></small></h2></summary>
       <h3>${pair("Companion nicknames", "コンパニオンのニックネーム")}</h3>
       <p>${pair("Companions can now be named in Contract Tuning. A nickname adds 6 maximum HP.", "契約調整画面でコンパニオンにニックネームを付けられるようになりました。ニックネームを付けると最大 HP が6増えます。")}</p>
       <figure class="update-figure"><img src="assets/updates/v0.14/nickname_1.png" alt="${pair("A nickname in Contract Tuning.", "契約調整画面のニックネーム。")}"><figcaption>${pair("A nickname in Contract Tuning.", "契約調整画面のニックネーム。")}</figcaption></figure>

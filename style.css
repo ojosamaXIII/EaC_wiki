@@ -80,5 +80,16 @@ tr.term-flash td{animation:termflash 1.9s ease}
 .update-figure figcaption { margin-top: .25rem; }
 
 .update-version { margin: 1rem 0; }
-.update-version > summary { cursor: pointer; }
-.update-version > summary h2 { display: inline; }
+.update-version > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+.update-version > summary::-webkit-details-marker { display: none; }
+.update-version > summary h2 { margin: 0; padding: 0; border: 0; color: inherit; }
+.update-version > summary::after { content: "+" / ""; flex-shrink: 0; }
+.update-version[open] > summary::after { content: "-" / ""; }
+.update-version > summary:focus-visible { outline: 1px dotted #000; outline-offset: -5px; }
