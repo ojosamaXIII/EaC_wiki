@@ -4,6 +4,9 @@ window.COMPANION_FLAVOR = (() => {
   const add = (ids, en, ja, article) => ids.forEach(id => {
     entries[id] = {en, ja, source: `https://terraria.wiki.gg/wiki/${article}`};
   });
+  add(['maggot_zombie'],
+    'Terraria’s Bestiary describes the Maggot Zombie as unaware of the maggots infesting it.',
+    'Terraria の Bestiary では、マゴットゾンビは自分にウジがわいていることに気づいていないと説明されています。', 'Maggot_Zombie');
   add(['blue_slime','green_slime','purple_slime','red_slime','yellow_slime','black_slime'],
     'A Terraria painting depicts an early encounter with a slime.',
     'Terraria の絵画には、スライムとの最初の遭遇が描かれています。', 'Slimes');

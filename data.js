@@ -1273,6 +1273,30 @@ window.WIKI_DATA = {
       "staticImage": ""
     },
     {
+      "id": "maggot_zombie",
+      "name": "Maggot Zombie",
+      "nameJa": "Maggot Zombie",
+      "hp": "112",
+      "atk": "7",
+      "defense": "0",
+      "body": "GroundWalker",
+      "cost": "0.75",
+      "innate": "maggot_manipulation",
+      "aptitude": {
+        "Essence": 2,
+        "Tactics": 0,
+        "Technique": 1,
+        "Body": 0,
+        "Kin": 1,
+        "Anomaly": 1
+      },
+      "icon": "assets/maggot_zombie.png",
+      "gif": "https://wiki.ronlab.site/content/terrariawiki_en_2025-10/_assets_/d8a9a8b9feaff5d65577eb04975bf021/Maggot_Zombie.gif",
+      "gifFallback": "",
+      "staticImage": "",
+      "grade": 1
+    },
+    {
       "id": "man_eater",
       "name": "Man Eater",
       "nameJa": "Man Eater",

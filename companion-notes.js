@@ -1,6 +1,7 @@
 // Selected species-specific behavior from the English Contract tooltips.
 // Japanese descriptions translate the English text; they are not the game's Japanese tooltip text.
 window.COMPANION_NOTES = {
+  maggot_zombie: ['Approaches enemies on foot and attacks at close range. Its default innate Factor, Maggot Manipulation, releases Maggot Tokens. These can grow into Dr. Man Fly Tokens or spread Pestilence if they die before transforming.', '地上を移動して敵に接近し、近距離で攻撃する。初期固有因子の Maggot Manipulation はウジトークンを放つ。ウジは成長すると Dr. Man Fly トークンに変身し、変身前に死亡すると疫病を広げる。', 'implementation'],
   angry_dandelion: ['Travels in Soul form and materializes to fire one to three seeds.', 'Soul 形態で移動し、実体化して種を1〜3発放ちます。', 'implementation'],
   antlion: ['Travels in an invisible Soul form and materializes to fire sand projectiles.', '目に見えない Soul 形態で移動し、実体化して砂の弾を放ちます。', 'implementation'],
   gnome: ['Fights on the ground. Unlike the vanilla Gnome, it does not turn into a garden decoration in sunlight or alter Luck.', '地上で戦います。Terraria 本編の Gnome とは異なり、日光で庭の飾りに変化せず、Luck も変化させません。', 'implementation'],
