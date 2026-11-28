@@ -19,25 +19,25 @@
   function setUI(page){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t(el.dataset.t));document.querySelectorAll('[data-page]').forEach(el=>el.classList.toggle('active',el.dataset.page===page));$('#breadcrumb').textContent=t(page);}
   function home(){content.innerHTML=`<section class="hero"><div class="eyebrow">${t('snapshot').toUpperCase()} · TERRARIA MOD</div><h1>Enemies as Companions:<br>Reforged</h1><p>${t('intro')}</p><div class="hero-links"><a class="button" href="#systems">${t('start')} </a><a class="button secondary" href="#companions">${t('browse')}</a></div></section><h2>${t('index')}</h2><div class="portal-grid">${[['systems','tutorial_book.png','sysdesc'],['companions','contract_documents.png','compdesc'],['factors','factor_complete_collection.png','factdesc'],['medallions','team_contract_book.png','meddesc']].map(([p,i,d])=>`<a class="portal" href="#${p}"><img class="portal-icon" src="assets/${i}" alt=""><b>${t(p)} </b><small>${t(d)}</small></a>`).join('')}</div><section><h2>${t('basics')}</h2><div class="box"><ul>${[1,2,3].map(n=>`<li>${t('basic'+n)}</li>`).join('')}</ul></div></section><div class="columns"><section><h2>${t('welcome')}</h2><p>${t('welcomeText')}</p><div class="notice">${t('note')}</div></section><section><h2>${t('quick')}</h2><div class="box"><ul>${[1,2,3,4,5,6].map(n=>`<li>${t('quick'+n)}</li>`).join('')}</ul></div></section></div>`}
   function maggotManipulationFigure(){
-    const caption=pair('A Maggot Zombie Companion with four Dr. Man Fly Tokens.', '???????????????4?? Dr. Man Fly ?????');
+    const caption=pair('A Maggot Zombie Companion with four Dr. Man Fly Tokens.', 'マゴットゾンビのコンパニオンと4体の Dr. Man Fly トークン。');
     return `<figure class="update-figure"><img src="assets/updates/v0.150/maggot-manipulation.png" alt="${esc(caption)}"><figcaption>${esc(caption)}</figcaption></figure>`;
   }
   function update(){
     content.innerHTML=pageTitle(t('update'))+`
       <details class="update-version" open>
-        <summary class="button"><h2>0.150 <small><time datetime="2026-11-29">${pair("November 29, 2026", "2026?11?29?")}</time></small></h2></summary>
-        <h3>${pair("Maggot Zombie and Maggot Manipulation", "???????? Maggot Manipulation")}</h3>
-        <p>${pair('The <a href="#companion/maggot_zombie">Maggot Zombie</a> can now be captured as a Companion. Its default innate Factor, <a href="#factor/MaggotManipulation">Maggot Manipulation</a>, periodically releases Maggot Tokens.', '<a href="#companion/maggot_zombie">???????</a>??????????????????????????????? <a href="#factor/MaggotManipulation">Maggot Manipulation</a> ??????????????????')}</p>
-        <p>${pair("After 12 seconds, surviving maggots transform into Dr. Man Fly Tokens if a slot is available. These Tokens throw Toxic Flasks that inflict Poisoned and apply Pestilence. They release toxic clouds when they disappear. Maggots that die early or cannot transform spread Pestilence nearby.", "12?????????????????? Dr. Man Fly ???????????????????? Poisoned ? Pestilence ????? Toxic Flask ?????????????????????????????????????????? Pestilence ??????")}</p>
+        <summary class="button"><h2>0.150 <small><time datetime="2026-11-29">${pair("November 29, 2026", "2026年11月29日")}</time></small></h2></summary>
+        <h3>${pair("Maggot Zombie and Maggot Manipulation", "マゴットゾンビと Maggot Manipulation")}</h3>
+        <p>${pair('The <a href="#companion/maggot_zombie">Maggot Zombie</a> can now be captured as a Companion. Its default innate Factor, <a href="#factor/MaggotManipulation">Maggot Manipulation</a>, periodically releases Maggot Tokens.', '<a href="#companion/maggot_zombie">マゴットゾンビ</a>をコンパニオンとして捕獲できるようになりました。初期生得因子の <a href="#factor/MaggotManipulation">Maggot Manipulation</a> は一定間隔でウジトークンを放ちます。')}</p>
+        <p>${pair("After 12 seconds, surviving maggots transform into Dr. Man Fly Tokens if a slot is available. These Tokens throw Toxic Flasks that inflict Poisoned and apply Pestilence. They release toxic clouds when they disappear. Maggots that die early or cannot transform spread Pestilence nearby.", "12秒後、生き残ったウジは空き枠があれば Dr. Man Fly トークンに変身します。変身したトークンは Poisoned と Pestilence を付与する Toxic Flask を投げ、消滅時には毒雲を放ちます。変身前に死亡したウジや変身できなかったウジは周囲に Pestilence を広げます。")}</p>
         ${maggotManipulationFigure()}
-        <p>${pair("Active Maggot Manipulation larvae from the same wearer count toward the six slots contributed by Scavenger.", "?????? Maggot Manipulation ?????????Scavenger ?????6?????????")}</p>
-        <h3>${pair("Battle, movement, and interface", "???????UI")}</h3>
+        <p>${pair("Active Maggot Manipulation larvae from the same wearer count toward the six slots contributed by Scavenger.", "同じ装着者の Maggot Manipulation で生存中のウジは、Scavenger が追加する6枠に数えられます。")}</p>
+        <h3>${pair("Battle, movement, and interface", "バトル・移動・UI")}</h3>
         <ul>
-          <li>${pair("During Battle, King Slime now teleports four tiles above its Companion target's feet.", "?????King Slime ?????????????????4?????????????????????")}</li>
-          <li>${pair("Adjusted Battle compatibility with Terraria Overhaul's dodge roll. Wall of Flesh summoning uses vanilla placement if the right-side spawn adjustment cannot be applied.", "Terraria Overhaul ?????????????????????????????????????????????????Wall of Flesh ?????????????????")}</li>
-          <li>${pair("Ground-crawling Companions with ranged spacing maintain their distance more reliably. Dr. Man Fly Tokens spread out while following and attacking.", "????????????????????????????????Dr. Man Fly ????????????????????????")}</li>
-          <li>${pair("Giant Shelly uses its shell-spin frame while spinning and landing, and hides hooks launched during those states.", "Giant Shelly ??????????????????????????????????????????")}</li>
-          <li>${pair("Revised Factor tooltips and Combat summaries, including the display of Feather's Body aptitude values.", "Factor ???????? Combat ????????Feather ? Body ??????????????")}</li>
+          <li>${pair("During Battle, King Slime now teleports four tiles above its Companion target's feet.", "バトル中、King Slime は狙っているコンパニオンの足元から4タイル上にテレポートするようになりました。")}</li>
+          <li>${pair("Adjusted Battle compatibility with Terraria Overhaul's dodge roll. Wall of Flesh summoning uses vanilla placement if the right-side spawn adjustment cannot be applied.", "Terraria Overhaul の回避ロールとの競合を避けるよう、バトルの処理を調整しました。右側への出現調整を適用できない場合、Wall of Flesh はバニラの出現位置処理に従います。")}</li>
+          <li>${pair("Ground-crawling Companions with ranged spacing maintain their distance more reliably. Dr. Man Fly Tokens spread out while following and attacking.", "間合いを取る地上這行型コンパニオンが距離を保ちやすくなりました。Dr. Man Fly トークンは追従時と攻撃時に互いに間隔を取ります。")}</li>
+          <li>${pair("Giant Shelly uses its shell-spin frame while spinning and landing, and hides hooks launched during those states.", "Giant Shelly は殻で回転・着地する間に専用フレームを使い、その間に発射したフックを非表示にします。")}</li>
+          <li>${pair("Revised Factor tooltips and Combat summaries, including the display of Feather's Body aptitude values.", "Factor のツールチップと Combat の要約を見直し、Feather の Body 適性値の表示を修正しました。")}</li>
         </ul>
       </details>
       <details class="update-version">
