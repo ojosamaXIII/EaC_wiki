@@ -216,18 +216,6 @@
     if(pct)vals=vals.map(v=>v+'%');
     return `<span class="scale-wrap"><table class="scale"><thead><tr>${tiers.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody><tr>${vals.map(v=>`<td>${esc(v)}</td>`).join('')}</tr></tbody></table></span>`;
   }
-  // These descriptions use the same name for a status or a player stat.
-  const nonFactorMentions={
-    BubbleShield:['Moisture'],
-    Detection:['Luck'],
-    IceGuardian:['Red Heat'],
-    IllOmen:['Luck'],
-    MaggotManipulation:['Pestilence'],
-    PoisonCarrier:['Natural Poison','Snake Venom'],
-    SnakeBone:['Snake Venom'],
-    TorrentialRain:['Pestilence'],
-  };
-
   function factorTextRenderer(currentKey){
     const targets=new Map();
     for(const factor of data.factors){
@@ -253,11 +241,10 @@
       let result='',offset=0;
       for(const match of text.matchAll(pattern)){
         const [name]=match,key=targets.get(name);
-        const following=text.slice(match.index+name.length);
-        const isStatus=(nonFactorMentions[currentKey]??[]).includes(name)||
-          (currentKey==='Scavenger'&&name==='Pestilence'&&!/^(?: adds\b|\u306f)/.test(following));
+        // Here Luck is the player's stat, not the Factor.
+        const isPlayerLuck=name==='Luck'&&(currentKey==='Detection'||currentKey==='IllOmen');
         result+=esc(text.slice(offset,match.index));
-        result+=key&&key!==currentKey&&!isStatus
+        result+=key&&key!==currentKey&&!isPlayerLuck
           ? '<a href="#factor/'+encodeURIComponent(key)+'">'+esc(name)+'</a>'
           : esc(name);
         offset=match.index+name.length;
