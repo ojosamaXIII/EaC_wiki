@@ -2922,9 +2922,9 @@ window.WIKI_DATA = {
       "category": "Anomaly",
       "grade": 1,
       "ranks": 4,
-      "formula": "Larva interval = 4 / Rank seconds",
-      "description": "Creates 1 Antlion Larva Token every 4 / Rank seconds, up to 2. The first summon occurs after a full interval.\nLarvae have wearer maximum HP / 20 HP, rounded down to at least 1, 12 ATK and 0 DEF. They follow Command orders but inherit no Factors.\nAn allied Token dying at 0 HP doubles the wearer's supported attack damage and adds +2 incoming hit damage, including on worm segments. DoT, Binding and Frozen Death are not doubled.\nAnomaly aptitude (0/1/2/3): lasts 1.5/2/2.5/3 seconds. Further Token deaths refresh the duration without stacking the effect.\nDismissal, expiry and cleanup do not trigger feeding. Parent defeat or Factor removal dismisses its Larvae.",
-      "descriptionJa": "4÷Rank秒ごとにAntlion Larva Tokenを1体、最大2体まで生成。初回も1周期待つ。\n幼虫のHPは装着者最大HP÷20を切り捨て最低1、ATK 12、DEF 0。Commandの指令に従うが因子は継承しない。\n味方TokenがHP 0で死亡すると、装着者の対応攻撃ダメージが2倍になり、ワームの節を含む被命中ダメージ+2。DoT、Binding、Frozen Deathは2倍にならない。\nAnomaly適性0/1/2/3：1.5/2/2.5/3秒持続。追加の死亡で加算せず更新。\n送還、時間切れ、後片付けでは発動しない。親の敗北・因子取り外しで幼虫は送還される。"
+      "formula": "Larva interval = 4 / Rank seconds\nExtra damage taken per hit during Feeding = 2 + 3 × Grade",
+      "description": "Creates 1 Antlion Larva Token every 4 / Rank seconds, up to 2. The first summon occurs after a full interval.\nLarvae have wearer maximum HP / 20 HP, rounded down to at least 1, 12 ATK and 0 DEF. They follow Command orders but inherit no Factors.\nAn allied Token dying at 0 HP doubles the wearer's supported attack damage and adds 2 + 3 × the wearer's Grade to damage taken per hit, including hits on worm segments. DoT, Binding and Frozen Death are not doubled.\nAnomaly aptitude (0/1/2/3): lasts 1.5/2/2.5/3 seconds. Further Token deaths refresh the duration without stacking the effect.\nDismissal, expiry and cleanup do not trigger feeding. Parent defeat or Factor removal dismisses its Larvae.",
+      "descriptionJa": "4÷Rank秒ごとにAntlion Larva Tokenを1体、最大2体まで生成。初回も1周期待つ。\n幼虫のHPは装着者最大HP÷20を切り捨て最低1、ATK 12、DEF 0。Commandの指令に従うが因子は継承しない。\n味方TokenがHP 0で死亡すると、装着者の対応攻撃ダメージが2倍になり、ワームの節を含む被弾1回につき、装着者の被ダメージが 2 + 3 × 装着者のGrade 増加する。DoT、Binding、Frozen Deathは2倍にならない。\nAnomaly適性0/1/2/3：1.5/2/2.5/3秒持続。追加の死亡で加算せず更新。\n送還、時間切れ、後片付けでは発動しない。親の敗北・因子取り外しで幼虫は送還される。"
     },
     {
       "id": "purple_venom",
