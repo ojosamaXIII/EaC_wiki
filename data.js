@@ -2126,7 +2126,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Companion recovery = 1 HP/s from Cozy Fire + 2 HP/s with Heart Lamp",
       "description": "While the owner has Cozy Fire, grants the wearer 1 HP/s natural regeneration, plus 2 HP/s while the owner also has Heart Lamp.\nEach buff independently extends its regeneration to other living Companions in the owner's Team, up to a number equal to Rank (Rank 1/2/3/MASTER: 1/2/3/4). The wearer chooses random recipients when the buff begins and keeps those recipients until it ends.\nAt Tactics aptitude 2/3, also doubles the owner's Cozy Fire and Heart Lamp regeneration. The same bonus does not stack across wearers. All support ends when Cozy Fire ends.\nTalk to the Guide while receiving Cozy Fire to obtain one, once per character per Guide lifetime.",
-      "descriptionJa": "所有者に Cozy Fire が付いている間、装着者の自然回復量が毎秒1 HP増える。Heart Lamp も付いている間は、さらに毎秒2 HP増える。\n各バフは個別に、所有者のチームで生存している他のコンパニオンにも対応する回復効果を与える。対象は Rank 1/2/3/MASTER で最大1/2/3/4体。各バフの開始時にランダムに選ばれ、終了まで変わらない。\nTactics 適性2/3では、所有者自身の Cozy Fire と Heart Lamp の回復量も倍になる。同じ効果は複数の装着者がいても重複せず、Cozy Fire が切れると支援はすべて終了する。\nCozy Fire が付いた状態でガイドと話すと入手できる。ガイド1人の生存期間につき、各キャラクター1回限り。"
+      "descriptionJa": "所有者がCozy Fireを受けている間、装備者の自然回復量が毎秒1HP増加する。所有者がHeart Lampも受けている間、さらに毎秒2HP増加する。\n各バフの自然回復は、それぞれ所有者のチーム内の他の生存コンパニオンにも適用される。対象数の上限はRankに等しく、Rank 1/2/3/MASTERで1/2/3/4体。各バフの開始時に装備者が対象を無作為に選び、終了まで同じ対象を支援する。\nTactics適性2/3では、所有者のCozy FireとHeart Lampによる自然回復量も2倍になる。同じボーナスは複数の装備者間で重複しない。Cozy Fireが終了するとすべての支援が終了する。\nCozy Fireを受けている間にガイドに話しかけると1つ入手できる。キャラクターごと、ガイドの生存期間につき1回。"
     },
     {
       "id": "archaeologist",
@@ -2140,7 +2140,7 @@ window.WIKI_DATA = {
       "ranks": 1,
       "formula": "Bonus damage per Banner group = min(6, accumulated research)",
       "description": "While a wearer is present, every enemy death adds research for that enemy's Banner group, regardless of who defeats the enemy.\nResearch raises damage against that Banner group by +0.25/0.50/0.75/1 per death (Tactics aptitude 0/1/2/3), up to +6, reached after 24/12/8/6 deaths.\nThe bonus adds a fixed amount to attack hits, including projectiles. It does not apply to damage over time.\nResearch belongs to the individual Factor: it is kept through extraction and transfer, and this Factor has no Rank or AP growth. If several manifestations share one Factor, each death is counted only once.",
-      "descriptionJa": "装着者がいる間、敵が倒れるたびに、とどめを刺した者を問わず、その敵のバナー分類の研究が進む。\nTactics 適性0/1/2/3では、討伐1回につき同じバナー分類の敵へのダメージが0.25/0.50/0.75/1増える。上限は+6で、24/12/8/6回の討伐で到達する。\n追加ダメージは攻撃の命中や飛び道具に固定値として加算され、継続ダメージには適用されない。\n研究は因子の個体ごとに記録され、取り外しや移し替えでも引き継がれる。この因子は Rank や AP で成長しない。同じ因子を複数の実体が共有する場合も、同じ討伐は1回だけ数える。"
+      "descriptionJa": "装備者がいる間は、誰が倒したかにかかわらず、敵が死亡するたびにその敵のバナーグループの研究が進む。\n研究が進むと、そのバナーグループに与えるダメージが死亡1体につきTactics適性0/1/2/3で+0.25/0.50/0.75/1される。上限は+6で、24/12/8/6体の死亡で到達する。\nボーナスは飛び道具を含む攻撃の命中時に固定値を加える。継続ダメージには適用されない。\n研究は因子の個体ごとに記録され、取り外しや移し替えで失われない。この因子はRankやAPが成長しない。複数の実体が同じ因子を共有している場合、敵の死亡は1回だけ数える。"
     },
     {
       "id": "archer",
@@ -2154,7 +2154,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Finite hit limit = original hit limit + 1 for eligible shots",
       "description": "Enhances the wearer's projectiles, including Factor shots, Yo-Yo and Counterweight. The wearer needs a separate source of projectiles.\nRank 1+: adds one hit to finite piercing, dealing 50% damage on that extra hit, or full damage at MASTER. Finite shots cannot hit the same enemy twice; infinite piercing gains no extra hit.\nRank 2+: projectile speed +25%. Rank 3+: critical chance +10 percentage points. Technique aptitude 0 disables these two bonuses.\nTechnique aptitude 2/3: +1/+3 damage after defense and critical scaling on the first hit.\nBonuses are fixed when firing. Independent Kin and Token shots are excluded; enhancement does not enable additional Factor triggers.",
-      "descriptionJa": "装着者の投射物を強化する。因子の弾、ヨーヨー、カウンターウェイトも含む。射撃能力自体は付与しない。\nRank 1以上：有限貫通の命中回数+1。追加命中のダメージは50%、MASTERでは100%。有限貫通弾は同じ敵に2回命中できず、無限貫通には回数を追加しない。\nRank 2以上：弾速+25%。Rank 3以上：クリティカル率+10ポイント。Technique適性0ではこの2効果は無効。\nTechnique適性2/3：初回命中の防御・クリティカル計算後に+1/+3ダメージ。\nボーナスは発射時に固定。独立したKinやTokenの弾は対象外で、追加の因子発動も許可しない。"
+      "descriptionJa": "因子による射撃、ヨーヨー、カウンターウェイトを含む装備者の飛び道具を強化する。装備者には別途、飛び道具を発生させる手段が必要。\nRank 1以上では、貫通回数に限りのある飛び道具が1回多く命中する。追加の命中は通常の50%のダメージを与え、MASTERでは通常どおりのダメージを与える。貫通回数に限りのある飛び道具は同じ敵に2回命中せず、無限に貫通する飛び道具の命中回数は増えない。\nRank 2以上では飛び道具の速度が25%増加する。Rank 3以上ではクリティカル率が10パーセントポイント上昇する。Technique適性0ではこの2つのボーナスは適用されない。\nTechnique適性2/3では、最初の命中時に防御とクリティカルの補正後のダメージが+1/+3される。\nボーナスは発射時に確定する。独立したKinの子とトークンの射撃は対象外。強化によって新たな因子効果が発動できるようにはならない。"
     },
     {
       "id": "big_boned",
@@ -2168,7 +2168,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "DEF bonus = 6 + floor(Rank × Body aptitude coefficient)",
       "description": "To calculate the DEF bonus, multiply Rank by the Body aptitude coefficient (0/1/2/3: 0.5/1/1.25/1.5), round down, then add 6.\nMASTER: taking enemy contact damage launches a Bone, even on a lethal hit. Enemy projectiles, DoT and self-damage do not trigger it.\nBone base damage equals baseline DEF, excluding Factor and support bonuses. Terrain blocks Bones. Bone hits cannot trigger attack-hit Factors.\nAffected by Archer while the wearer is alive.",
-      "descriptionJa": "DEF は Rank に Body 適性係数（適性0/1/2/3で0.5/1/1.25/1.5）を掛け、小数を切り捨ててから6を足した値だけ上がる。\nMASTER では、敵との接触でダメージを受けると、致死ダメージでも骨を発射する。敵の飛び道具、継続ダメージ、自傷では発動しない。\n骨の基礎ダメージは因子や支援による補正を除いた基礎 DEF に等しい。骨は地形に当たり、攻撃命中時に発動する因子を起動しない。装着者の生存中は Archer の補正を受ける。"
+      "descriptionJa": "DEFの増加量はRankにBody適性0/1/2/3の係数0.5/1/1.25/1.5を掛け、小数点以下を切り捨ててから6を加えた値。\nMASTERでは、敵から接触ダメージを受けると骨を飛ばす。致死ダメージでも発動する。敵の飛び道具、継続ダメージ、自傷ダメージでは発動しない。\n骨の基礎ダメージは因子や支援のボーナスを除いた基準DEFに等しい。骨は地形に遮られる。骨の命中では攻撃命中時に発動する因子は発動しない。\n装備者が生存している間はArcherの影響を受ける。"
     },
     {
       "id": "binding",
@@ -2182,7 +2182,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage per pulse = Rank",
       "description": "Chains the selected enemy, dealing Rank base damage every 0.5 seconds, ignoring DEF. The chain does not pull the target or add a range limit.\nBody aptitude 0/1/2/3: movement speed -5/8/10/12%. An enemy affected by multiple chains receives only the strongest slow.\nWith Bloodline on the same Contract, every 4 damaging chain pulses heal the wearer for 12 base HP. Changing targets or breaking the chain resets progress.\nChain damage cannot trigger attack-hit or projectile-hit Factors. Healing can trigger Tick.",
-      "descriptionJa": "選択した敵を鎖でつなぎ、0.5秒ごとにRankの基礎ダメージをDEF無視で与える。鎖は敵を引き寄せず、距離制限を追加しない。\nBody適性0/1/2/3：移動速度-5/8/10/12%。複数の鎖では最も強い減速のみ適用。\n同じ契約にBloodlineがある場合、鎖で4回ダメージを与えるごとに装着者を基礎12 HP回復。対象変更や鎖の解除で進捗をリセット。\n鎖のダメージは攻撃命中・投射物命中因子を発動しない。回復はTickを発動できる。"
+      "descriptionJa": "選択中の敵を鎖でつなぎ、0.5秒ごとにDEFを無視してRankに等しい基礎ダメージを与える。鎖は対象を引き寄せず、距離制限も追加しない。\nBody適性0/1/2/3で、移動速度への補正は-5/8/10/12%。複数の鎖につながれた敵には、最も強い減速のみ適用される。\n同じ契約書にBloodlineがある場合、鎖で4回ダメージを与えるごとに装備者のHPを回復する。基礎回復量は12HP。対象が変わるか鎖が切れると回数がリセットされる。\n鎖のダメージでは攻撃命中時や飛び道具命中時に発動する因子は発動しない。回復でTickが発動する場合がある。"
     },
     {
       "id": "blood_tears",
@@ -2196,7 +2196,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage = max(1, floor(ATK × Essence aptitude coefficient / 2))",
       "description": "Drops blood rain below the wearer every 11 ticks, without requiring an enemy. Chanting and shot speed do not change this interval.\nBase damage = current ATK / 2 × Essence aptitude coefficient (0/1/2/3: 0.5/0.75/1/1.5), rounded down, minimum 1.\nDamaging hits apply only the current Rank's effect for 2 seconds: Rank 1 heals the enemy for 1 HP/s; Rank 2 applies Wet; Rank 3 applies Bleeding; MASTER applies Cry.\nBleeding deals 1 defense-ignoring damage every 5 ticks, refreshing without stacking. Cry blocks natural regeneration and the Rank-1 healing, and adds 1 damage to supported DoT pulses without blocking direct healing.\nAffected by Simple Chanting and Archer. Cannot trigger projectile-attack or projectile-hit Factors. Removing the Factor ends the rain and clears its projectiles. Applied debuffs expire normally.",
-      "descriptionJa": "敵の有無に関係なく、装着者の下に11 tickごとに血の雨を降らせる。Chantingや射撃速度は間隔を変えない。\n基礎ダメージ＝現在ATK÷2×Essence適性係数（0/1/2/3で0.5/0.75/1/1.5）。切り捨て、最低1。\n有効命中時、現在Rankの効果のみ2秒付与：Rank 1は敵を毎秒1 HP回復、Rank 2はWet、Rank 3はBleeding、MASTERはCry。\nBleedingは5 tickごとにDEF無視の1ダメージを与え、重複せず更新。Cryは自然回復とRank 1の回復を阻止し、対応するDoTの判定に+1ダメージを加える。直接回復は阻止しない。\nSimple ChantingとArcherの影響を受け、投射物攻撃・投射物命中因子を発動しない。取り外すと雨と弾が消え、付与済みデバフは通常どおり終了する。"
+      "descriptionJa": "敵の有無にかかわらず、11ティックごとに装備者の下へ血の雨を降らせる。Chantingや射撃速度でこの間隔は変化しない。\n基礎ダメージは現在のATK÷2×Essence適性の係数。係数は適性0/1/2/3で0.5/0.75/1/1.5。小数点以下を切り捨て、最低1。\n命中してダメージを与えると、現在のRankに対応する効果のみを2秒間適用する。Rank 1は敵のHPを毎秒1HP回復し、Rank 2は濡れ、Rank 3は出血、MASTERはCryを付与する。\n出血は5ティックごとに防御を無視するダメージを1与える。再付与で持続時間が更新され、重複しない。Cryは自然回復とRank 1の回復を無効にし、対応する継続ダメージの各発生分に1ダメージを加える。直接回復は妨げない。\nSimple ChantingとArcherの影響を受ける。飛び道具による攻撃時や命中時に発動する因子は発動しない。因子を外すと雨が止まり、血の雨の飛び道具が消える。付与済みのデバフは通常どおり効果時間が終了する。"
     },
     {
       "id": "bloodline",
@@ -2210,7 +2210,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base heal per damaging hit on the chained enemy = Rank HP",
       "description": "Chains the selected enemy to the wearer, which prioritizes that enemy whenever it can attack it.\nAny damaging hit against the chained enemy heals the wearer for Rank HP before healing modifiers, with a 0.25-second cooldown.\nThe enemy's death deals 20/16/12/6 self-damage at Body aptitude 0/1/2/3. This can defeat the wearer.\nDespawn, removal or wearer defeat releases the chain without recoil. Range and terrain obstruction do not replace the chained enemy.",
-      "descriptionJa": "選択した敵1体を装着者と鎖でつなぎ、攻撃可能な間は優先する。\n鎖でつながれた敵へのダメージ命中で、回復補正前に装着者をRank HP回復。クールダウン0.25秒。\n敵の死亡時、Body適性0/1/2/3で20/16/12/6の自傷を受ける。これにより倒れることもある。\n敵の消失、因子の取り外し、装着者の敗北では反動なく鎖が外れる。距離や地形の障害で対象は切り替わらない。"
+      "descriptionJa": "選択中の敵を装備者と鎖でつなぐ。装備者がその敵を攻撃できるときは優先して攻撃する。\n鎖でつながれた敵に命中してダメージを与えると、装備者のHPがRankに等しい量だけ回復する。この量には回復補正が適用される。クールダウンは0.25秒。\n敵が死亡すると、Body適性0/1/2/3で装備者が20/16/12/6の自傷ダメージを受ける。このダメージで装備者が倒れる場合がある。\n敵が消失する、因子が外れる、または装備者が倒れると、自傷ダメージなしで鎖が外れる。距離や地形による遮断で鎖の対象は切り替わらない。"
     },
     {
       "id": "brightness",
@@ -2224,7 +2224,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Flash duration = 2 / 2.5 / 3 / 4 seconds by Rank",
       "description": "Emits warm light, brighter at higher Ranks.\nDamaging body hits, Yo-Yo, ordinary shots and Flesh Chunk apply Flash for 2/2.5/3/4 seconds at Rank 1/2/3/MASTER. Bosses, minibosses and Flash-immune enemies are excluded.\nFlash gives newly fired enemy volleys an 8/12/16/20% chance at Technique aptitude 0/1/2/3 to veer 12-20 degrees off course. Flash leaves existing projectiles and stationary hazards unaffected. Homing projectiles and beams may correct their course.\nFlash cannot normally be refreshed. MASTER permits one shared refresh per enemy cycle. Does not reduce projectile damage or guarantee a miss.",
-      "descriptionJa": "暖色の光を放ち、Rankが上がると明るくなる。\nダメージを与えた本体攻撃、ヨーヨー、通常弾、Flesh ChunkがRank 1/2/3/MASTERで2/2.5/3/4秒のFlashを付与。ボス、ミニボス、Flash耐性の敵は対象外。\nFlash中に新たに発射される敵の一斉射撃は、Technique適性0/1/2/3で8/12/16/20%の確率で12～20度逸れる。既存の弾と固定式の危険物は対象外。追尾弾やビームは軌道を修正する場合がある。\nFlashは通常更新できない。MASTERは敵ごとの1周期につき共有で1回だけ更新可能。弾のダメージ減少や回避の保証はない。"
+      "descriptionJa": "暖色の光を放つ。Rankが高いほど明るくなる。\n本体の攻撃、ヨーヨー、通常射撃、Flesh Chunkが命中してダメージを与えると、Rank 1/2/3/MASTERで2/2.5/3/4秒間Flashを付与する。ボス、ミニボス、Flashが無効な敵は対象外。\nFlashを受けた敵が新たに撃つ一斉射撃は、Technique適性0/1/2/3で8/12/16/20%の確率で射線が12-20度ずれる。すでに発射された飛び道具や動かない危険物には影響しない。誘導弾やビームは進路を補正する場合がある。\n通常、Flashの持続時間は更新できない。MASTERでは敵の1周期につき、装備者間で共有する1回の更新が可能。飛び道具のダメージは減らず、必ず外れるわけでもない。"
     },
     {
       "id": "bubble_shield",
@@ -2238,7 +2238,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base bubble cap = Rank",
       "description": "Starts with 1 protective bubble. Each incoming hit spends 1 bubble to apply a flat -2 damage modifier and reduce post-defense damage by 25%, then pushes enemies within 6 tiles away. Bubbles do not reduce damage over time.\nRank 1/2/3/MASTER: maximum 1/2/3/4 bubbles.\nEssence aptitude (0/1/2/3): restores 1 bubble about every 10/6.67/5/4.35 seconds. Taking a shielded hit resets recovery; recovery pauses at full capacity.\nMoisture raises capacity by 1; each application restores 1 bubble, even at maximum Moisture stacks. Excess bubbles disappear when Moisture ends. Continuous MASTER self-recovery raises capacity without repeatedly restoring bubbles.\nCombines with Ice Guardian to create Snow Guard. Affected by Chanting and Simple Chanting.",
-      "descriptionJa": "保護バブル1個を持って開始。被弾ごとに1個を消費してダメージを固定で-2し、防御後ダメージを25%軽減した後、6タイル以内の敵を押し戻す。DoTは軽減しない。\nRank 1/2/3/MASTER：バブル最大1/2/3/4個。\nEssence適性0/1/2/3：約10/6.67/5/4.35秒ごとに1個回復。バブルで防いだ被弾は回復時間をリセットし、満杯中は回復を停止。\nMoistureは上限を1増やし、最大スタック時を含め付与ごとに1個回復。Moisture終了時に超過分は消える。MASTERの継続自己回復は上限を増やすが繰り返し回復しない。\nIce Guardianと組み合わせるとSnow Guardになる。ChantingとSimple Chantingの影響を受ける。"
+      "descriptionJa": "防護用の泡を1つ持って開始する。攻撃を受けるたびに泡を1つ消費し、ダメージに固定の-2補正を適用し、防御適用後のダメージを25%減らしてから、6タイル以内の敵を押しのける。泡は継続ダメージを軽減しない。\n泡の上限はRank 1/2/3/MASTERで1/2/3/4個。\nEssence適性0/1/2/3で約10/6.67/5/4.35秒ごとに泡を1つ補充する。泡で攻撃を防ぐと補充までの時間がリセットされる。上限に達すると補充が止まる。\nMoistureで上限が1増加する。Moistureのスタックが上限に達していても、付与されるたびに泡が1つ補充される。Moistureが切れると上限を超えた泡は消える。MASTERで自己回復が続いている間は上限が増え、泡は繰り返し補充されない。\nIce Guardianと組み合わせるとSnow Guardが発生する。ChantingとSimple Chantingの影響を受ける。"
     },
     {
       "id": "chanting",
@@ -2252,7 +2252,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "On success: new interval = ceil(base interval × (1 − Rank / 10))",
       "description": "May shorten activation intervals for Meteor, Needle, Fresh Green Breeze, Bubble Shield, Moisture, Icicle, Flame, Cold, Ice Guardian, Rain and Eightfold Frost on the wearer.\nEach cycle has a 25/33/50/66% chance at Essence aptitude 0/1/2/3 to shorten its interval by 10/20/30/40% at Rank 1/2/3/MASTER.\nEach ability checks once at the start of a cycle. The shortened interval rounds up to a whole tick. Changes to equipment or Rank take effect on subsequent cycles. Does not change damage, burst spacing, buff duration or damage-over-time timing.",
-      "descriptionJa": "装着者の Meteor、Needle、Fresh Green Breeze、Bubble Shield、Moisture、Icicle、Flame、Cold、Ice Guardian、Rain、Eightfold Frost の発動間隔を確率で短縮する。\n各周期の開始時に1回判定する。Essence 適性0/1/2/3で成功率は25/33/50/66%、Rank 1/2/3/MASTER で短縮率は10/20/30/40%。短縮後は整数 tick に切り上げる。\n装備や Rank の変化は次の周期から反映される。ダメージ、連射中の発射間隔、バフ持続時間、継続ダメージの発生間隔は変わらない。"
+      "descriptionJa": "装備者のMeteor、Needle、Fresh Green Breeze、Bubble Shield、Moisture、Icicle、Flame、Cold、Ice Guardian、Rain、Eightfold Frostの発動間隔が短くなる場合がある。\n各周期にEssence適性0/1/2/3で25/33/50/66%の確率で、Rank 1/2/3/MASTERに応じて発動間隔を10/20/30/40%短縮する。\n各能力は周期の開始時に1回判定する。短縮後の間隔は整数ティックに切り上げる。装備やRankの変更は次の周期から反映する。ダメージ、連射間隔、バフの持続時間、継続ダメージの発生間隔は変化しない。"
     },
     {
       "id": "cold",
@@ -2266,7 +2266,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Cold gained per cycle = max(3, baseline DEF)\nCold capacity = max(8, baseline DEF × Rank)",
       "description": "Stores cold, starting empty. Every 3 seconds, gains baseline DEF or 3, whichever is greater. Capacity is baseline DEF × Rank or 8, whichever is greater. Baseline DEF excludes Factor and support bonuses.\nDamaging body hits, including Yo-Yo, spend 20% of stored cold to lower enemy temperature by the same amount. Ordinary projectiles do not consume stored cold.\nTemperature recovers by 1 every 0.25 seconds. At -6: movement speed -15%. Essence aptitude 1+ adds incoming hit damage +2 at -9; aptitude 2+ maintains Frostburn at -12; aptitude 3 increases the slow to 25% at -20.\nMultiple sources share temperature and retain the highest applied Essence aptitude until temperature reaches 0.\nAffected by Chanting and Simple Chanting. Defeat or removal clears stored cold; applied temperature recovers normally.",
-      "descriptionJa": "冷気を0から蓄積。3秒ごとに基礎DEFまたは3の高い方を得る。容量は基礎DEF×Rankまたは8の高い方。基礎DEFに因子・支援ボーナスは含まない。\nダメージを与えた本体攻撃（ヨーヨー含む）は蓄積冷気の20%を消費し、敵の温度を同量下げる。通常弾では消費しない。\n温度は0.25秒ごとに1回復。-6で移動速度-15%。Essence適性1以上は-9で被命中ダメージ+2、適性2以上は-12でFrostburnを維持、適性3は-20で減速を25%にする。\n複数の発生源は温度を共有し、0になるまで適用された最高Essence適性を維持。\nChantingとSimple Chantingの影響を受ける。敗北・取り外しで蓄積冷気は消え、付与済み温度は通常回復する。"
+      "descriptionJa": "冷気を蓄える。開始時の蓄積量は0。3秒ごとに基準DEFと3のうち大きい方の量を蓄える。上限は基準DEF×Rankと8のうち大きい方。基準DEFには因子と支援のボーナスを含まない。\nヨーヨーを含む本体の攻撃が命中してダメージを与えると、蓄積した冷気の20%を消費し、敵の温度を同じ量だけ下げる。通常の飛び道具は冷気を消費しない。\n温度は0.25秒ごとに1回復する。-6で移動速度が15%低下する。Essence適性1以上では-9で攻撃を受けたときのダメージが+2され、適性2以上では-12でFrostburnが持続する。適性3では-20で減速が25%になる。\n複数の発生源は温度を共有する。温度が0に戻るまで、適用されたEssence適性のうち最も高い値を保持する。\nChantingとSimple Chantingの影響を受ける。装備者が倒れるか因子が外れると蓄積した冷気が失われる。低下済みの温度は通常どおり回復する。"
     },
     {
       "id": "command",
@@ -2280,7 +2280,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Order ATK bonus = Rank / 2",
       "description": "Disables the wearer's attacks and damaging projectiles, including Yo-Yo, while retaining movement and support effects.\nSummons 1 invulnerable Antlion Larva Token every 4 seconds, with base ATK 6 and no inherited Factors. Maximum Larvae at Kin aptitude 0/1/2/3: 2/3/4/6 per wearer.\nEvery 10 seconds, grants all allied Tokens ATK +0.5/1/1.5/2 for 6 seconds at Rank 1/2/3/MASTER. Includes other players' allied Tokens, without a range limit; excludes Kin offspring.\nSummoning and support orders each begin after their first full interval. Overlapping orders refresh duration and retain the stronger bonus without stacking.\nLarvae disappear on parent defeat, disappearance or Factor removal. Orders already granted to other Tokens expire normally.",
-      "descriptionJa": "装着者の攻撃とダメージを与える投射物（ヨーヨー含む）を無効化し、移動と支援効果は維持する。\n4秒ごとに無敵のAntlion Larva Tokenを1体召喚。基礎ATK 6、因子継承なし。装着者ごとの上限はKin適性0/1/2/3で2/3/4/6体。\n10秒ごとにすべての味方Tokenへ、Rank 1/2/3/MASTERでATK +0.5/1/1.5/2を6秒付与。他プレイヤーの味方Tokenも含み距離制限なし。Kinの子は除く。\nどちらの周期も初回は1周期待つ。重複する指令は持続を更新し、強いボーナスを維持して加算しない。\n親の敗北・消失・因子取り外しで幼虫は消える。他のTokenへ付与済みの指令は通常終了する。"
+      "descriptionJa": "装備者はヨーヨーを含む攻撃やダメージを与える飛び道具を使えなくなる。移動と支援効果は維持される。\n4秒ごとに無敵のAntlion Larvaトークンを1体召喚する。基礎ATKは6で、因子を継承しない。装備者1体あたりの上限はKin適性0/1/2/3で2/3/4/6体。\n10秒ごとに味方トークンすべてに6秒間、Rank 1/2/3/MASTERでATK +0.5/1/1.5/2を付与する。他のプレイヤーの味方トークンも距離制限なしで対象になる。Kinの子は対象外。\n召喚と支援指令は、それぞれ最初の間隔が経過してから始まる。指令が重なると持続時間を更新し、強い方のボーナスを適用する。ボーナスは重複しない。\n親が倒れる、消失する、または因子が外れるとAntlion Larvaは消える。他のトークンに付与済みの指令は通常どおり効果時間が終了する。"
     },
     {
       "id": "corrosion",
@@ -2294,7 +2294,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Stinger base damage = ceil(1.75 × Rank × (1 + 0.5 × (Grade − 1)))",
       "description": "While targeting an enemy, has a 33% chance to fire a poisonous stinger every 3/1.5/1/0.75 seconds (Technique aptitude 0/1/2/3).\nEach worm segment rolls separately and aims at the same target.\nBase damage = 1.75 × Rank × (1 + 0.5 × (Grade - 1)), rounded up. The wearer's ATK does not affect this damage. MASTER counts as Rank 4.\nHits inflict Poisoned for 3 seconds. Affected by Archer; cannot trigger projectile-attack or projectile-hit Factors.",
-      "descriptionJa": "敵を狙っている間、Technique 適性0/1/2/3で3/1.5/1/0.75秒ごとに、33%の確率で毒針を発射する。ワームの各節は同じ敵を狙い、個別に判定する。\n基礎ダメージは 1.75 × Rank ×（1 + 0.5 ×（Grade − 1））を切り上げた値。装着者の ATK は使わず、MASTER は Rank 4 として計算する。\n命中すると3秒間 Poisoned を付与する。Archer の補正を受ける。飛び道具の発射時や命中時に発動する因子を起動しない。"
+      "descriptionJa": "敵を狙っている間、Technique適性0/1/2/3で3/1.5/1/0.75秒ごとに、33%の確率で毒針を撃つ。\nワームの各体節は別々に判定し、同じ敵を狙う。\n基礎ダメージは1.75×Rank×(1+0.5×(Grade-1))を切り上げた値。装備者のATKはこのダメージに影響しない。MASTERはRank 4として扱う。\n命中時に毒を3秒間付与する。Archerの影響を受ける。飛び道具による攻撃時や命中時に発動する因子は発動しない。"
     },
     {
       "id": "currency",
@@ -2308,7 +2308,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Token DEF = 12 / 16 / 20 / 32 by Kin aptitude",
       "description": "Rank 1/2/3 summons a Copper/Silver/Gold Slime Token; MASTER summons all three.\nEach owner's Team or Direct roster can have up to 1 Token of each kind. Lost Tokens are not automatically replaced.\nTokens have 88 HP, 8 ATK and 12/16/20/32 DEF (Kin aptitude 0/1/2/3).\nCopper: every 4 seconds, grants up to 3 allies +4 ATK for 16 seconds.\nSilver: every 6 seconds, grants up to 2 allies +12 DEF for 18 seconds.\nGold: every 10 seconds, grants 1 ally +20% ATK and DEF for 12 seconds.\nRandomly supports same-owner Companions and Tokens in the same Team/Direct roster, including itself. Same-kind buffs refresh without stacking.\nAll three kinds together in one roster become invulnerable. Death triggers one final support pulse; dismissal does not.\nTokens follow their summoner's Combat Command and disappear on parent defeat, disappearance or Factor removal.",
-      "descriptionJa": "Rank 1/2/3でCopper/Silver/Gold Slime Tokenを召喚。MASTERは3種すべて。\n所有者のチームまたはDirect編成ごとに各種1体まで。失ったTokenは自動補充されない。\nTokenのHPは88、ATKは8、DEFはKin適性0/1/2/3で12/16/20/32。\nCopper：4秒ごとに最大3体へATK+4を16秒。Silver：6秒ごとに最大2体へDEF+12を18秒。Gold：10秒ごとに1体へATKとDEF+20%を12秒。\n同じチーム・Direct編成内の同一所有者のコンパニオンとTokenを無作為に支援し、自身も含む。同種バフは加算せず更新。\n3種が同じ編成に揃うと無敵。死亡時は最後の支援を1回発動するが、送還時は発動しない。\nTokenは召喚者のCombat Commandに従い、親の敗北・消失・因子取り外しで消える。"
+      "descriptionJa": "Rank 1/2/3でCopper/Silver/Gold Slimeトークンをそれぞれ召喚する。MASTERでは3種すべてを召喚する。\n各所有者のチームまたはDirectの編成には、各種を1体まで配置できる。失ったトークンは自動で補充されない。\nトークンの能力値はHP 88、ATK 8。DEFはKin適性0/1/2/3で12/16/20/32。\nCopperは4秒ごとに味方を最大3体選び、16秒間ATK +4を付与する。\nSilverは6秒ごとに味方を最大2体選び、18秒間DEF +12を付与する。\nGoldは10秒ごとに味方1体に12秒間、ATKとDEF +20%を付与する。\n所有者が同じで、同じチームまたはDirectの編成に属するコンパニオンとトークンから、支援対象を無作為に選ぶ。発動したトークン自身も対象になる。同種のバフは持続時間を更新し、重複しない。\n同じ編成に3種がそろうと、3種とも無敵になる。死亡時に最後の支援が1回発動する。召喚解除時は発動しない。\nトークンは召喚者のCombat Commandに従い、親が倒れる、消失する、または因子が外れると消える。"
     },
     {
       "id": "dependency",
@@ -2322,7 +2322,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "AP reward = floor(original AP × (Rank + 2) / 2)",
       "description": "Receiving support from a compatible Factor or player effect triggers extra support, with an 8-second cooldown. Not every player heal or buff qualifies. Self-support, natural regeneration and this support pulse cannot trigger it.\nAnomaly aptitude 0: heals 1 random other allied Companion for 5% of baseline maximum HP. Aptitude 1 also grants DEF +4 for 2 seconds; aptitude 2 selects up to 2 different Companions.\nAptitude 3 instead heals the wearer, all allied Companions and allied players for 10%, without a DEF bonus. Companion healing uses baseline maximum HP; player healing uses current maximum HP. No range limit.\nThe selection can include Companions at full HP. DEF bonuses refresh without stacking.\nIndependently multiplies AP gained by all the wearer's Factors, including this one, by 1.5/2/2.5/3 at Rank 1/2/3/MASTER, rounded down once per reward.",
-      "descriptionJa": "対応する因子やプレイヤー効果による支援を受けると、追加支援が発動する。再発動まで8秒。プレイヤーの回復やバフのうち対応するものだけが対象で、自分自身への支援、自然回復、この因子の追加支援では発動しない。\nAnomaly 適性0ではランダムに選んだ他の味方コンパニオン1体を基礎最大HPの5%回復する。適性1ではさらに2秒間 DEF +4、適性2では異なる対象を最大2体まで選ぶ。\n適性3では、装着者自身とすべての味方コンパニオンおよび味方プレイヤーを10%回復し、DEF は上がらない。コンパニオンには基礎最大HP、プレイヤーには現在の最大HPを使う。距離制限はない。\n負傷者を優先せず、DEF 上昇は重複せず持続時間だけ更新される。\n追加支援とは別に、この因子自身を含む装着者の全因子の獲得APが Rank 1/2/3/MASTER で1.5/2/2.5/3倍になる。報酬ごとに計算し、端数を切り捨てる。"
+      "descriptionJa": "対応する因子やプレイヤー効果から支援を受けると、追加の支援が発動する。クールダウンは8秒。プレイヤーの回復やバフのうち、対象になるものは一部に限られる。自分で自分に付与した支援、自然回復、この追加支援では発動しない。\nAnomaly適性0では、自身を除く味方コンパニオンから無作為に1体を選び、対象の基準最大HPの5%分を回復する。適性1ではDEF +4を2秒間付与し、適性2では異なるコンパニオンを最大2体選ぶ。\n適性3では装備者、すべての味方コンパニオン、味方プレイヤーのHPを10%分回復する。DEFボーナスは付与しない。コンパニオンの回復量は基準最大HP、プレイヤーの回復量は現在の最大HPを基準とする。距離制限はない。\nHPが満タンのコンパニオンも選ばれる場合がある。DEFボーナスは持続時間を更新し、重複しない。\nこれとは別に、この因子を含む装備者の全因子の獲得APがRank 1/2/3/MASTERで1.5/2/2.5/3倍になる。報酬ごとに1回切り捨てる。"
     },
     {
       "id": "detection",
@@ -2336,7 +2336,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Support recovery delay = 10 − 2 × Rank seconds\nExtra gem chance = 25% × Tactics aptitude",
       "description": "While supporting the owner, reduces the owner's mining time by 15% and adds 0.05 Luck. If mining a recorded natural gem yields its normal drop, Tactics aptitude 0/1/2/3 gives a 0/25/50/75% chance to drop one additional gem. Multiple wearers do not stack these bonuses. The highest active aptitude supplies the gem chance.\nDetecting an enemy pauses that wearer's support. It resumes after 8/6/4/2 seconds without detection at Rank 1/2/3/MASTER; newly summoned Companions begin supporting immediately if they detect no enemy.\nMASTER: while supporting, glows faintly near recorded natural gems within a screen-sized area around the wearer. Placed gems do not count; older worlds may have no recorded gems. Does not reveal individual gem tiles.",
-      "descriptionJa": "所有者を支援中、所有者の採掘にかかる時間を15%減らし、Luck を0.05増やす。記録された天然の宝石を掘って通常ドロップが出た場合、Tactics 適性0/1/2/3で0/25/50/75%の確率で宝石がさらに1個落ちる。複数の装着者の効果は重複せず、支援中の最高適性で追加ドロップを判定する。\n敵を探知すると、その装着者の支援は中断する。敵を探知しない状態が Rank 1/2/3/MASTER で8/6/4/2秒続くと再開する。召喚時に敵を探知していなければ、すぐに支援を始める。\nMASTER では、支援中に装着者を中心とする画面1枚分の範囲内に記録済みの天然宝石があると、装着者が淡く光る。設置した宝石は対象外で、古いワールドには記録がない場合がある。個々の宝石の位置は表示しない。"
+      "descriptionJa": "所有者を支援している間、所有者の採掘時間が15%短くなり、Luckが0.05増加する。記録済みの天然宝石を採掘して通常のドロップを得たとき、Tactics適性0/1/2/3に応じて0/25/50/75%の確率で宝石を追加で1個落とす。複数の装備者によるボーナスは重複しない。宝石の追加確率には支援中の最も高い適性を使う。\n敵を検知すると、その装備者の支援が中断する。敵を検知しない状態がRank 1/2/3/MASTERで8/6/4/2秒続くと再開する。召喚直後に敵を検知しなければ、すぐに支援を開始する。\nMASTERでは、支援中に装備者を中心とする画面大の範囲内に記録済みの天然宝石があると、かすかに光る。プレイヤーが設置した宝石は対象外。古いワールドには記録済みの宝石がない場合がある。個々の宝石タイルの位置は示さない。"
     },
     {
       "id": "double",
@@ -2350,7 +2350,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "ATK per body = floor(ATK × Rank / 4)\nMaximum HP per body = max(1, floor(maximum HP × Kin aptitude coefficient))",
       "description": "A fresh summon creates two matching Companions for one summon cost. Both independently use all other installed Factors.\nKin aptitude (0/1/2/3): maximum HP ×0.50/0.60/0.80/1.00 after HP bonuses, rounded down, minimum 1.\nRank 1/2/3/MASTER: ATK ×0.25/0.50/0.75/1.00, rounded down. DEF is unchanged.\nThese multipliers remain fixed until a fresh summon. Removing this Factor does not remove an existing pair.\nOne member can survive the other's defeat. The Contract registers a single defeat when both members have fallen. Dismissal removes both, and recalling a survivor does not replace its partner.\nDirect pairs occupy 2 of the player's 3 Direct slots. Loot coins grant AP once per shared Factor, rather than once per body.",
-      "descriptionJa": "新規召喚時、1体分の召喚コストで同一のコンパニオンを2体生成。両者は他の装備因子を個別に使用する。\nKin適性0/1/2/3：HPボーナス適用後の最大HP×0.50/0.60/0.80/1.00、切り捨て最低1。\nRank 1/2/3/MASTER：ATK×0.25/0.50/0.75/1.00、切り捨て。DEFは変化しない。\n倍率は新規召喚まで固定。因子を外しても既存のペアは消えない。\n一方が倒れても他方は生存でき、両方を失ったとき契約の敗北を1回適用。送還で両方消え、生存者の呼び戻しでは相方は補充されない。\nDirectのペアはプレイヤーのDirect枠3つのうち2枠を使用。コイン由来のAPは各身体ではなく共有因子ごとに1回付与。"
+      "descriptionJa": "新たに召喚すると、1回分の召喚コストで同じコンパニオンが2体出現する。2体は装備中の他の因子すべてを個別に使用する。\nKin適性0/1/2/3では、HPボーナス適用後の最大HPが0.50/0.60/0.80/1.00倍になる。小数点以下を切り捨て、最低1。\nRank 1/2/3/MASTERではATKが0.25/0.50/0.75/1.00倍になる。小数点以下を切り捨てる。DEFは変化しない。\nこの倍率は次に新たに召喚するまで固定される。因子を外しても、召喚済みの2体は消えない。\n片方が倒れても、もう片方は残る。契約書には両方が倒れた時点で敗北を1回記録する。召喚解除では両方が消える。生き残った方を呼び戻しても、もう片方は補充されない。\nDirectではプレイヤーの3枠のうち2枠を使う。ドロップしたコインによるAPは、本体ごとに付与されず、共有する因子につき1回付与される。"
     },
     {
       "id": "eightfold_frost",
@@ -2364,7 +2364,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage per arrow = floor(2 × Rank + 40% × ATK)",
       "description": "While targeting an enemy, attempts a cast every 8 seconds, including the first wait. Success chance at Essence aptitude 0/1/2/3: 33/44/55/66%, or 46/57/68/79% at MASTER. A failed cast shortens only the next base wait to 4 seconds.\nSurrounds the target with 8 homing Frostburn Arrows, launched 0.1 seconds apart. Terrain can block the arrows, which keep their original target.\nEach arrow's base damage is twice the wearer's Rank plus 40% of its current ATK, rounded down. On damaging hits, four arrows each lower the target's temperature by 1.5, using Cold's aptitude-0 symptoms. The other four halve temperature recovery for 2 seconds. Reapplying the slow refreshes it without stacking. Higher applied Cold aptitude is preserved.\nMASTER uses Frost Arrows instead. Affected by Chanting, Simple Chanting and Archer. Cannot trigger projectile-attack or projectile-hit Factors.",
-      "descriptionJa": "敵を狙っている間、初回も含めて8秒ごとに発動を試みる。Essence 適性0/1/2/3で発動率は33/44/55/66%、MASTER では46/57/68/79%。失敗した場合、次の1回だけ基本待機時間が4秒になる。\n敵を囲む位置から追尾する Frostburn Arrow を8本、0.1秒間隔で放つ。矢は地形に遮られ、別の敵を狙い直さない。\n1本の基礎ダメージは Rank の2倍と現在の ATK の40%を足し、端数を切り捨てた値。ダメージを与えたとき、うち4本はそれぞれ敵の体温を1.5下げ、Cold の適性0相当の症状を与える。残り4本は体温の回復速度を2秒間半減させる。半減効果は重複せず時間だけ更新し、適用済みのより高い Cold 適性は維持される。\nMASTER では Frost Arrow を使う。Chanting、Simple Chanting、Archer の補正を受ける。飛び道具の発射時や命中時に発動する因子を起動しない。"
+      "descriptionJa": "敵を狙っている間、初回も含めて8秒ごとに発動を試みる。Essence適性0/1/2/3で成功率は33/44/55/66%、MASTERでは46/57/68/79%。失敗すると、次の基礎待機時間だけ4秒に短縮される。\n対象を囲むように8本の誘導するFrostburn Arrowを出し、0.1秒間隔で発射する。矢は地形に遮られる場合があり、最初に狙った対象を追い続ける。\n各矢の基礎ダメージは装備者のRankの2倍と現在のATKの40%の合計を切り捨てた値。命中してダメージを与えると、うち4本はそれぞれ対象の温度を1.5下げ、Coldの適性0の症状を適用する。残り4本は温度の回復速度を2秒間半減させる。再付与で減速の持続時間を更新し、重複しない。すでに適用されたColdの適性が高い場合はその値を保持する。\nMASTERではFrost Arrowを使用する。Chanting、Simple Chanting、Archerの影響を受ける。飛び道具による攻撃時や命中時に発動する因子は発動しない。"
     },
     {
       "id": "feather",
@@ -2378,7 +2378,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "DEF loss = ceil(16 / Rank)",
       "description": "Rank 1/2/3/MASTER: DEF -16/8/6/4, to a minimum of 0.\nBody aptitude (0/1/2/3): reduces incoming hit damage by 20/25/30/40% after defense.",
-      "descriptionJa": "Rank 1/2/3/MASTERでDEF -16/8/6/4、最低0。\nBody適性0/1/2/3：防御後の被命中ダメージ-20/25/30/40%。"
+      "descriptionJa": "Rank 1/2/3/MASTERでDEF -16/8/6/4。補正後のDEFは最低0。\nBody適性0/1/2/3で、攻撃を受けたときの防御適用後のダメージが20/25/30/40%減少する。"
     },
     {
       "id": "first_aid",
@@ -2392,7 +2392,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base heal = floor(target maximum HP × (20% + 10% × Technique aptitude))",
       "description": "Automatically heals another allied Companion at or below 25% HP within 20 tiles, prioritizing the lowest HP percentage. Excludes players, Tokens and Kin offspring.\nTechnique aptitude (0/1/2/3): restores 20/30/40/50% of the target's maximum HP, rounded down before healing modifiers.\nRank 1/2/3/MASTER: cooldown 18/16/12/10 seconds, starting only after successful healing. The first heal is available immediately.\nAffected by Tick and Dependency.",
-      "descriptionJa": "20タイル以内でHPが25%以下の他の味方コンパニオンを自動回復。HP割合が最も低い対象を優先し、プレイヤー、Token、Kinの子は除く。\nTechnique適性0/1/2/3：対象の最大HPの20/30/40/50%を回復。回復補正の前に切り捨て。\nRank 1/2/3/MASTER：クールダウン18/16/12/10秒。回復成功時のみ開始し、初回は即時使用可能。\nTickとDependencyの影響を受ける。"
+      "descriptionJa": "20タイル以内にHPが25%以下の他の味方コンパニオンがいると、自動でHPを回復する。残りHPの割合が最も低い対象を優先する。プレイヤー、トークン、Kinの子は対象外。\nTechnique適性0/1/2/3で対象の最大HPの20/30/40/50%分を回復する。回復補正の適用前に切り捨てる。\nクールダウンはRank 1/2/3/MASTERで18/16/12/10秒。回復に成功したときにのみ開始する。初回の回復はすぐに使用できる。\nTickとDependencyの影響を受ける。"
     },
     {
       "id": "flame",
@@ -2406,7 +2406,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Fireball base damage = max(1, floor(ATK × Essence aptitude coefficient × Rank coefficient))",
       "description": "Fires a homing fireball when the nearest enemy within 30 tiles is in clear line of sight. The first shot is ready immediately. Each successful shot starts a base cooldown of 2 seconds.\nDamage = floor(current ATK × Essence coefficient × Rank coefficient), minimum 1. Essence aptitude (0/1/2/3): 0.5/0.75/1/1.25. Rank 1/2/3/MASTER: 0.6/0.75/0.9/1.\nUnburning enemies have a 33% chance to receive On Fire! for 2/2/3/4 seconds by Rank. Burning enemies gain 0.5/0.5/1/1 seconds instead, up to 4/4/6/8 seconds without shortening longer burns.\nMASTER hits on burning enemies explode once per fireball for half its base damage within 3 tiles. Enemy DEF reduces explosion damage, and walls block it. The explosion does not ignite enemies.\nFireballs bounce twice and last up to 3 seconds. Affected by shot timing, Chanting, Simple Chanting and Archer.",
-      "descriptionJa": "30タイル以内の最も近い敵まで射線が通っていると、追尾する火球を放つ。最初の1発は即座に発射でき、発射に成功するたびに基本2秒の待機に入る。\nダメージは現在の ATK × Essence 係数 × Rank 係数の端数を切り捨てた値で、最低1。Essence 適性0/1/2/3で係数は0.5/0.75/1/1.25、Rank 1/2/3/MASTER で0.6/0.75/0.9/1。\n燃えていない敵には33%の確率で On Fire! を Rank 順に2/2/3/4秒付与する。燃えている敵には代わりに0.5/0.5/1/1秒加える。上限は4/4/6/8秒で、すでに上限より長い場合は短縮しない。\nMASTER では燃えている敵への命中時、火球1発につき1回だけ爆発し、3タイル以内に火球の基礎ダメージの半分の威力を与える。爆発には DEF と壁が作用し、敵を燃やさない。\n火球は2回跳ね返り、最長3秒残る。発射間隔の補正、Chanting、Simple Chanting、Archer の影響を受ける。"
+      "descriptionJa": "30タイル以内で最も近い敵との射線が通っていると、誘導する火球を撃つ。初回はすぐに発射できる。撃つたびに基礎クールダウン2秒が始まる。\nダメージは現在のATK×Essence係数×Rank係数を切り捨てた値で、最低1。Essence適性0/1/2/3の係数は0.5/0.75/1/1.25。Rank 1/2/3/MASTERの係数は0.6/0.75/0.9/1。\n燃えていない敵には33%の確率で、Rank 1/2/3/MASTERで2/2/3/4秒間炎上を付与する。燃えている敵は代わりに燃焼時間がRank順に0.5/0.5/1/1秒延長される。上限はRank順に4/4/6/8秒で、すでにそれを超える燃焼時間は短縮されない。\nMASTERで燃えている敵に命中すると、火球1発につき1回爆発し、3タイル以内に火球の基礎ダメージの半分を与える。敵のDEFで爆発のダメージが減り、壁で遮られる。爆発で敵は燃えない。\n火球は2回跳ね返り、最大3秒間持続する。射撃タイミング、Chanting、Simple Chanting、Archerの影響を受ける。"
     },
     {
       "id": "flesh_chunk",
@@ -2420,7 +2420,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage = ATK + 2 × Rank",
       "description": "Fires a flesh chunk at a detected enemy with a clear line of sight.\nBase interval at Body aptitude 0/1/2/3: 6/5/4/3 seconds, affected by shot timing.\nThe firing timer resets when the wearer loses all eligible targets. To calculate base damage, add twice the wearer's Rank to its current ATK. The shot has no built-in debuff.\nAffected by Archer. Can trigger projectile-attack and projectile-hit Factors.",
-      "descriptionJa": "探知した敵まで射線が通っていると、肉塊を発射する。発射の基本間隔は Body 適性0/1/2/3で6/5/4/3秒で、発射間隔の補正を受ける。\n発射できる敵がいなくなると待機時間がリセットされる。基礎ダメージは現在の ATK に Rank の2倍を加えた値。肉塊自体はデバフを付与しない。\nArcher の補正を受け、飛び道具の発射時や命中時に発動する因子を起動できる。"
+      "descriptionJa": "検知した敵との射線が通っていると、肉片を撃つ。\n基礎発射間隔はBody適性0/1/2/3で6/5/4/3秒。射撃タイミングの影響を受ける。\n攻撃可能な対象がいなくなると発射タイマーがリセットされる。基礎ダメージは装備者の現在のATKにRankの2倍を加えた値。射撃自体にデバフはない。\nArcherの影響を受ける。飛び道具による攻撃時や命中時に発動する因子を発動できる。"
     },
     {
       "id": "forbidden",
@@ -2434,7 +2434,7 @@ window.WIKI_DATA = {
       "ranks": 1,
       "formula": "Doll HP = 132 / 148 / 198 / 219 by Anomaly aptitude",
       "description": "On summon or respawn, creates 1 orbiting Guide Voodoo Doll Token. Installing while summoned waits until the next spawn. No Rank or AP growth.\nAnomaly aptitude (0/1/2/3): Doll HP 132/148/198/219, fixed at spawn.\nTransfers the wearer's HP damage after mitigation to the Doll, including DoT and Factor self-damage, without reducing it again.\nThe Doll cannot heal, attack or take ordinary direct damage.\nIf transferred damage destroys the Doll, the wearer is defeated even with Bloodstained. Extraction and dismissal remove the Doll without linked defeat.",
-      "descriptionJa": "召喚・復帰時に周回するGuide Voodoo Doll Tokenを1体生成。召喚中の装着は次の出現まで待つ。Rank・AP成長なし。\nAnomaly適性0/1/2/3：人形のHPは132/148/198/219で、出現時に固定。\n装着者が軽減後に受けるHPダメージを、DoTと因子の自傷を含めて人形に転送。再度軽減はしない。\n人形は回復、攻撃、通常の直接ダメージの受け取りができない。\n転送ダメージで人形が死ぬと装着者もBloodstainedを無視して敗北。取り外し・送還では連動敗北なしで人形を消す。"
+      "descriptionJa": "召喚または復活時に、装備者の周囲を回るGuide Voodoo Dollトークンを1体出す。召喚中に装備した場合は、次に装備者が出現するまで発動しない。RankやAPは成長しない。\n人形のHPはAnomaly適性0/1/2/3で132/148/198/219。出現時に確定する。\n継続ダメージや因子による自傷ダメージを含む、軽減後に装備者のHPを減らすダメージを人形に移す。移したダメージは再度軽減されない。\n人形はHPを回復できず、攻撃もできない。通常の直接ダメージは受けない。\n移したダメージで人形が壊れると、Bloodstainedを装備していても装備者が倒れる。因子の取り外しや召喚解除で人形が消えた場合、装備者は連動して倒れない。"
     },
     {
       "id": "fresh_green_breeze",
@@ -2448,7 +2448,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base heal = ceil(6 + 35% × ATK + 5% × target maximum HP + 8% × target missing HP)\nHeal before other modifiers = ceil(base heal × Essence aptitude coefficient × Rank multiplier)",
       "description": "When first active and at the end of each interval, heals the owner's wounded Companion with the lowest percentage of HP remaining. The wearer is also eligible.\nThe base interval is 3 seconds. The game orders this owner's active wearers by NPC slot and lengthens their intervals by 10% for the first, 20% for the second, and 10 percentage points more for each later wearer.\nThe base heal restores 6 HP plus 35% of the wearer's ATK, 5% of the recipient's maximum HP, and 8% of the recipient's missing HP.\nThe healing multiplier is 0.5/0.75/1/1.15 at Essence aptitude 0/1/2/3 and 1/1.15/1.3/1.5 at Rank 1/2/3/MASTER. Both multipliers apply.\nThe game rounds the base heal up before applying the multipliers and rounds up again afterward. Other healing modifiers can affect the result. Healing can restore at most the recipient's missing HP.\nAffected by Chanting and Simple Chanting.",
-      "descriptionJa": "効果が有効になったときと以降の周期の終わりに、同じ所有者の負傷したコンパニオンのうち、最大HPに対する残りHPの割合が最も低い1体を回復する。装着者自身も対象になる。\n基本間隔は3秒。同じ所有者の有効な装着者を NPC スロット順に並べ、1体目は10%、2体目は20%、以降は順番が1つ下がるごとに延長率が10ポイント増える。\n基本回復量は6 HPに、装着者の ATK の35%、対象の最大HPの5%、対象が失っているHPの8%を足した値。\n回復倍率は Essence 適性0/1/2/3で0.5/0.75/1/1.15、Rank 1/2/3/MASTER で1/1.15/1.3/1.5。基本回復量の端数を切り上げてから両方の倍率を掛け、結果を再び切り上げる。他の回復補正も適用され、対象が失ったHPを超えて回復することはない。\nChanting と Simple Chanting の補正を受ける。"
+      "descriptionJa": "初回の発動時と各発動間隔の終了時に、所有者の負傷したコンパニオンのうち、残りHPの割合が最も低い1体を回復する。装備者自身も対象になる。\n基礎間隔は3秒。ゲームは同じ所有者の有効な装備者をNPCスロット順に並べ、1体目の間隔を10%、2体目を20%長くする。以降は1体につき延長率が10パーセントポイントずつ増える。\n基礎回復量は6HPに、装備者のATKの35%、対象の最大HPの5%、対象の減少分HPの8%を加えた値。\n回復倍率はEssence適性0/1/2/3で0.5/0.75/1/1.15倍、Rank 1/2/3/MASTERで1/1.15/1.3/1.5倍。両方の倍率が適用される。\nゲームは倍率を適用する前の基礎回復量を切り上げ、適用後に再度切り上げる。他の回復補正が結果に影響する場合がある。対象が失ったHPを超えて回復することはない。\nChantingとSimple Chantingの影響を受ける。"
     },
     {
       "id": "frost_step",
@@ -2462,7 +2462,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Frost lifetime = 20 / 40 / 60 / 100 ticks by Body aptitude",
       "description": "While grounded with an enemy ahead, leaves frost underfoot. Frost lasts 20/40/60/100 ticks at Body aptitude 0/1/2/3, refreshed while standing on it.\nEnemy contact applies Frostburn for 4 seconds; Rank 2+ also applies Wet. Every 0.5 seconds of uninterrupted contact lowers temperature by 1 using Cold's aptitude-0 symptoms, preserving any higher applied aptitude. Overlapping frost does not accelerate cooling.\nRank 3+: the frost mark adds 4 HP/s to Frostburn while Wet and Frostburn coexist, for up to 4 seconds after contact. Does not stack.\nMASTER: every second of uninterrupted contact with the same wearer's frost deals 8 base damage, ignoring DEF. Contact with frost from different wearers is tracked separately.\nDefeat, dismissal or removal clears the frost; applied debuffs expire normally. Cannot trigger attack-hit or projectile-hit Factors.",
-      "descriptionJa": "敵が前方にいて地上にいる間、足元に霜を残す。Body適性0/1/2/3で20/40/60/100 tick持続し、上に立っている間は更新。\n敵の接触でFrostburnを4秒付与。Rank 2以上はWetも付与。連続接触0.5秒ごとにColdの適性0症状で温度を1下げ、適用済みの高い適性は維持。霜の重なりでは冷却は加速しない。\nRank 3以上：WetとFrostburnが共存する間、霜の印は接触後最大4秒までFrostburnへ毎秒4 HP分を追加。重複しない。\nMASTER：同じ装着者の霜に連続接触する1秒ごとにDEF無視の基礎8ダメージ。異なる装着者は別々に数える。\n敗北・送還・取り外しで霜は消え、付与済みデバフは通常終了。攻撃命中・投射物命中因子を発動しない。"
+      "descriptionJa": "地面にいて前方に敵がいる間、足元に霜を残す。霜はBody適性0/1/2/3で20/40/60/100ティック持続し、その上に立っている間は持続時間が更新される。\n敵が触れるとFrostburnを4秒間付与する。Rank 2以上では濡れも付与する。接触が続く間は0.5秒ごとに温度を1下げ、Coldの適性0の症状を適用する。すでに適用された適性が高い場合はその値を保持する。霜が重なっても温度の低下は速くならない。\nRank 3以上では、接触後最大4秒間、濡れとFrostburnが同時に有効な間は霜の印によってFrostburnのダメージが毎秒4HP増加する。重複しない。\nMASTERでは同じ装備者の霜に触れ続けると、1秒ごとにDEFを無視する基礎ダメージを8与える。装備者が異なる霜との接触は別々に計測する。\n装備者が倒れる、召喚解除する、または因子を外すと霜が消える。付与済みのデバフは通常どおり効果時間が終了する。攻撃命中時や飛び道具命中時に発動する因子は発動しない。"
     },
     {
       "id": "frozen_death",
@@ -2476,7 +2476,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage = max(1, floor(ATK × Rank × blast coefficient))\nBlast coefficient = 1.8, or 2.66 at MASTER",
       "description": "Reaching 0 HP releases an ice explosion before defeat or Bloodstained's replacement. Dismissal, natural offspring decay and friendly Grenade damage do not trigger it.\nBase damage = current ATK × Rank × 1.8, or ×2.66 instead of ×1.8 at MASTER, rounded down, minimum 1. Enemy DEF reduces the explosion's damage as usual.\nEssence aptitude 0/1/2/3: radius 1/1.5/2/3 tiles. Applies Frostburn for 4 seconds and passes through terrain without destroying it. A Worm releases one explosion from its head.\nKin offspring inherit Rank and Essence aptitude at birth, using their own baseline ATK; Tokens do not inherit it.\nAffected by Simple Chanting. Cannot trigger attack-hit Factors.",
-      "descriptionJa": "HPが0になると、敗北またはBloodstainedによる置換の前に氷の爆発を放つ。送還、子の自然減衰、味方の手榴弾では発動しない。\n基礎ダメージ＝現在ATK×Rank×1.8、MASTERでは1.8の代わりに2.66。切り捨て最低1。通常の敵DEFを適用。\nEssence適性0/1/2/3：半径1/1.5/2/3タイル。Frostburnを4秒付与し、地形を破壊せず貫通する。ワームは頭から1回爆発。\nKinの子は誕生時のRankとEssence適性を継承し、自身の基礎ATKを使用。Tokenは継承しない。\nSimple Chantingの影響を受け、攻撃命中因子を発動しない。"
+      "descriptionJa": "HPが0になると、装備者が倒れるかBloodstainedで置き換わる前に氷の爆発を起こす。召喚解除、子の自然消滅、味方のGrenadeによるダメージでは発動しない。\n基礎ダメージは現在のATK×Rank×1.8。MASTERでは1.8の代わりに2.66を掛ける。小数点以下を切り捨て、最低1。通常どおり敵のDEFで爆発のダメージは減る。\n半径はEssence適性0/1/2/3で1/1.5/2/3タイル。Frostburnを4秒間付与し、地形を破壊せずに通過する。ワームは頭部から1回爆発する。\nKinの子は誕生時にRankとEssence適性を継承し、子自身の基準ATKを使う。トークンは継承しない。\nSimple Chantingの影響を受ける。攻撃命中時に発動する因子は発動しない。"
     },
     {
       "id": "fungal_infection",
@@ -2490,7 +2490,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base drop chance per check = 33%\nDistinct effects per drop = Rank",
       "description": "Has a 33% chance to drop infectious Poo after each random wait of 1-8/1-6/1-4/1-3 seconds (Body aptitude 0/1/2/3).\nEach Poo lasts 30 seconds and attempts to infect each enemy once with Rank distinct random effects from Poisoned, Stinky, Spore Poison, Acid Venom, Wet and Slimed.\nSpore Poison adds 1-64 stacks; other effects last 4 seconds.\nDeals no direct damage and cannot trigger projectile-hit Factors. The wearer stops dropping Poo while in Caster Soul form.\nAffected by Weapon Master.",
-      "descriptionJa": "Body適性0/1/2/3で1～8/1～6/1～4/1～3秒のランダム待機ごとに33%の確率で感染性のPooを落とす。\n各Pooは30秒残り、敵ごとに1回、Poisoned、Stinky、Spore Poison、Acid Venom、Wet、Slimedから異なるRank個の効果を無作為に付与しようとする。\nSpore Poisonは1～64スタック追加し、他の効果は4秒持続。\n直接ダメージを与えず、投射物命中因子を発動しない。CasterのSoul形態中は生成を停止。\nWeapon Masterの影響を受ける。"
+      "descriptionJa": "Body適性0/1/2/3でそれぞれ1-8/1-6/1-4/1-3秒の範囲から無作為に選んだ時間が経過するたびに、33%の確率で感染性のPooを落とす。\n各Pooは30秒間持続し、敵ごとに1回、毒、悪臭、Spore Poison、猛毒、濡れ、スライムまみれから重複なく無作為に選んだRank個の効果で感染を試みる。\nSpore Poisonは1-64スタック付与し、他の効果は4秒間持続する。\n直接ダメージを与えず、飛び道具命中時に発動する因子は発動しない。装備者がCaster Soul形態の間はPooを落とさない。\nWeapon Masterの影響を受ける。"
     },
     {
       "id": "gigantism",
@@ -2504,7 +2504,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Maximum HP = (maximum HP + 16 × Rank) × HP multiplier\nHP multiplier = 1 + (size multiplier − 1) / 2",
       "description": "Enlarges the body and hitbox by ×1.10/1.25/1.33/1.50 (Body aptitude 0/1/2/3).\nRank 1/2/3/MASTER: maximum HP +16/32/48/64, then ×1.05/1.125/1.165/1.25 by Body aptitude. Increasing maximum HP does not heal.\nThe size of worm segments and the distance between them increase together. The larger body is easier to hit and harder to fit through narrow spaces.",
-      "descriptionJa": "Body 適性0/1/2/3で、体と当たり判定が1.10/1.25/1.33/1.50倍になる。\n最大HPに Rank 1/2/3/MASTER で16/32/48/64を加え、その結果を Body 適性順に1.05/1.125/1.165/1.25倍する。最大HPが増えても現在のHPは回復しない。\nワームは各節と節同士の間隔がともに広がる。体が大きくなると攻撃を受けやすく、狭い場所を通りにくくなる。"
+      "descriptionJa": "本体と当たり判定の大きさがBody適性0/1/2/3で1.10/1.25/1.33/1.50倍になる。\n最大HPはRank 1/2/3/MASTERで+16/32/48/64された後、Body適性に応じて1.05/1.125/1.165/1.25倍になる。最大HPの増加に伴う回復はない。\nワームは体節が大きくなるとともに体節間の距離が広がる。本体が大きくなることで攻撃を受けやすくなり、狭い場所を通りにくくなる。"
     },
     {
       "id": "gladiator",
@@ -2518,7 +2518,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Maximum HP bonus = 16 / 20 / 24 / 32 by Technique aptitude",
       "description": "Each Rank retains the effects of earlier Ranks.\nRank 1+: incoming knockback -20%; maximum HP +16/20/24/32 (Technique aptitude 0/1/2/3), without healing.\nRank 2+: surviving enemy hits grant +8 DEF for 2/2.5/3/4 seconds by Technique aptitude. Repeated hits refresh without stacking.\nRank 3+: the same bonus also grants +8 ATK.\nAt MASTER, while the wearer is a living member of its owner's Team, Phalanx reduces incoming hit damage to that Team by 4% per living Companion body on the Team. Double bodies count separately. Multiple MASTER wearers do not stack the reduction.\nDouble bodies count separately. Direct summons, Kin, Tokens and worm followers do not provide or receive Phalanx.",
-      "descriptionJa": "Rank ごとの効果は累積する。\nRank 1以上では受けるノックバックが20%減り、Technique 適性0/1/2/3で最大HPが16/20/24/32増える。現在のHPは回復しない。\nRank 2以上では敵の攻撃を受けて生き残ると DEF +8。持続は Technique 適性順に2/2.5/3/4秒。再発動で時間だけ更新する。\nRank 3以上では同じ強化で ATK も8増える。\nMASTER で装着者が所有者のチームに所属して生存中は、Phalanx により、そのチームが敵の攻撃を受けた際のダメージが生存しているチームのコンパニオンの実体1体につき4%減る。Double は各実体を別に数える。複数の MASTER 装着者による軽減は重複しない。直接召喚、Kin、Token、ワームの従属節は Phalanx の人数に含まれず、軽減も受けない。"
+      "descriptionJa": "各Rankはそれより前のRankの効果を保持する。\nRank 1以上では、受けるノックバックが20%減少し、Technique適性0/1/2/3で最大HPが+16/20/24/32される。HPは回復しない。\nRank 2以上では、敵の攻撃を受けて生き残ると、Technique適性に応じて2/2.5/3/4秒間DEFが+8される。再度攻撃を受けると持続時間を更新し、重複しない。\nRank 3以上では、そのボーナスでATKも+8される。\nMASTERでは、装備者が所有者のチームに属して生存している間、Phalanxによりそのチームが攻撃を受けたときのダメージが、チーム内の生存コンパニオンの本体1体につき4%減少する。Doubleの本体は別々に数える。MASTERの装備者が複数いても軽減は重複しない。\nDoubleの本体は別々に数える。Directで召喚された個体、Kin、トークン、ワームの追従体節はPhalanxを付与せず、効果も受けない。"
     },
     {
       "id": "greater_demon",
@@ -2532,7 +2532,7 @@ window.WIKI_DATA = {
       "ranks": 1,
       "formula": "Maximum HP bonus = 10 × other Lesser Demon Team wearers\nDEF bonus = 4 × other Lesser Demon Team wearers",
       "description": "Damaging ordinary projectile and Flesh Chunk hits inflict Shadowflame for 1/2/3/6 seconds (Anomaly aptitude 0/1/2/3). Yo-Yo and other Factor shots do not inflict it. No Rank or AP growth.\nBody, Yo-Yo, ordinary projectile and Flesh Chunk hits against enemies affected by Hellfire also inflict Oiled for 4 seconds.\nEach other living same-owner Team Companion wearing Lesser Demon grants +10 maximum HP and +4 DEF, without healing. Double bodies count separately; Kin, Tokens and worm followers do not count. Direct-summoned wearers can receive this bonus.\nCompatible with Lesser Demon on the same wearer.",
-      "descriptionJa": "ダメージを与える通常弾とFlesh Chunkの命中で、Anomaly適性0/1/2/3に応じてShadowflameを1/2/3/6秒付与。ヨーヨーと他の因子弾では付与しない。Rank・AP成長なし。\nHellfire状態の敵への本体、ヨーヨー、通常弾、Flesh Chunkの命中ではOiledも4秒付与。\n同じ所有者のチーム内でLesser Demonを装備した他の生存コンパニオン1体ごとに最大HP+10、DEF+4。回復はしない。Doubleの身体は別々に数え、Kin、Token、ワーム追従節は数えない。Direct召喚された装着者もこのボーナスを受けられる。\n同じ装着者でLesser Demonと併用可能。"
+      "descriptionJa": "通常の飛び道具やFlesh Chunkが命中してダメージを与えると、Anomaly適性0/1/2/3で1/2/3/6秒間シャドウフレイムを付与する。ヨーヨーや他の因子による射撃では付与しない。RankやAPは成長しない。\n地獄の炎を受けている敵に本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中すると、油まみれも4秒間付与する。\n同じ所有者のチーム内でLesser Demonを装備する他の生存コンパニオン1体につき、最大HPが10、DEFが4増加する。HPは回復しない。Doubleの本体は別々に数える。Kin、トークン、ワームの追従体節は数えない。Directで召喚された装備者もこのボーナスを受けられる。\n同じ装備者にLesser Demonを併用できる。"
     },
     {
       "id": "hand_grenade",
@@ -2546,7 +2546,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage = floor(ATK × (1 + Rank / 4) + 12)",
       "description": "Throws a Grenade at a detected enemy. The first throw is ready immediately. Cooldown at Technique aptitude 0/1/2/3: 12/10/8/6 seconds after each throw.\nTo calculate base damage, multiply current ATK by 1 plus one quarter of the wearer's Rank, add 12, then round down. The blast leaves terrain and players unharmed.\nThe blast also damages allied Companions, including the wearer, for 15% of its base power, rounded down, minimum 1. Friendly fire ignores DEF but retains other damage modifiers, and does not trigger enemy-hit or offensive Factors.",
-      "descriptionJa": "敵を探知すると Grenade を投げる。初回はすぐに投げられ、投擲後は Technique 適性0/1/2/3で12/10/8/6秒待機する。\n基礎ダメージは、現在の ATK に（1 + 装着者の Rank の1/4）を掛け、12を足して端数を切り捨てた値。爆発で地形やプレイヤーは被害を受けない。\n爆発は装着者を含む味方コンパニオンにも、基礎威力の15%を端数切り捨て・最低1として与える。味方へのダメージは DEF を無視し、その他のダメージ補正を受ける。敵への命中時の効果や攻撃系因子は発動しない。"
+      "descriptionJa": "検知した敵にGrenadeを投げる。初回はすぐに投げられる。投げるたびにTechnique適性0/1/2/3で12/10/8/6秒のクールダウンが始まる。\n基礎ダメージは、装備者の現在のATKに(1+Rank÷4)を掛け、12を加えた後に切り捨てた値。爆発は地形とプレイヤーに被害を与えない。\n爆発は装備者を含む味方コンパニオンにも、基礎威力の15%を切り捨てた値のダメージを与える。最低1。味方へのダメージはDEFを無視し、他のダメージ補正は適用する。敵への命中で発動する因子や攻撃系因子は発動しない。"
     },
     {
       "id": "host",
@@ -2560,7 +2560,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Extra time per damage pulse = 1 / 2 / 2.5 / 4 seconds by Body aptitude",
       "description": "Maintains Poisoned while equipped. Rank 2 adds Stinky, Rank 3 maintains 8 Spore Poison stacks, and MASTER adds Acid Venom. These effects accumulate and cannot be cleansed while equipped.\nBody aptitude (0/1/2/3): adds 1/2/2.5/4 seconds between wearer DoT pulses, including Spore Poison and the first pulse. Damage per pulse is unchanged; the 8 owned stacks do not decay.\nDamaging body, Yo-Yo, ordinary projectile and Flesh Chunk hits inflict the unlocked effects: ordinary debuffs last 4 seconds; Spore Poison adds 1-32 random stacks.\nThe longer damage interval applies only to the wearer. External debuffs are not copied, and removal clears only Factor-owned effects.",
-      "descriptionJa": "装着中はPoisonedを維持。Rank 2でStinky、Rank 3でSpore Poison 8スタック、MASTERでAcid Venomを追加。効果は累積し、装着中は解除できない。\nBody適性0/1/2/3：装着者のDoT判定間隔に1/2/2.5/4秒を追加。Spore Poisonと初回判定も含む。1回のダメージ量は変わらず、所有する8スタックは減衰しない。\nダメージを与える本体、ヨーヨー、通常弾、Flesh Chunkで解放済み効果を付与。通常デバフは4秒、Spore Poisonは1～32スタックを無作為に追加。\n敵のDoT間隔は延長されない。外部デバフはコピーせず、取り外し時は因子が所有する効果のみ消す。"
+      "descriptionJa": "装備中は毒が持続する。Rank 2で悪臭が追加され、Rank 3でSpore Poisonが8スタック持続し、MASTERで猛毒が追加される。効果は累積し、装備中は解除できない。\nBody適性0/1/2/3で、Spore Poisonを含む装備者への継続ダメージの各間隔に1/2/2.5/4秒を加える。初回の発生までも対象。1回あたりのダメージは変化せず、この因子による8スタックは減衰しない。\n本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中してダメージを与えると、解放済みの効果を付与する。通常のデバフは4秒間持続し、Spore Poisonは1-32の範囲で無作為にスタックを付与する。\n延長されたダメージ間隔は装備者にのみ適用される。他の発生源のデバフは複製されず、因子を外すとこの因子による効果のみ解除される。"
     },
     {
       "id": "ice_guardian",
@@ -2574,7 +2574,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base Ice application interval = 9 / 7 / 5 / 4 seconds by Essence aptitude",
       "description": "Every 9/7/5/4 seconds (Essence aptitude 0/1/2/3), grants 1 ice stack to a random same-owner Contract Companion, including the wearer.\nIce does not expire. Its cap is the highest delivered Rank, up to 4, until all stacks are spent. While iced, Calm grants ATK -2 and DEF +8 and prevents new Red Heat without removing existing heat.\nA damaging enemy hit spends 1 stack to fire an ice projectile at the attacker or a nearby enemy (base damage 14). The stack is spent only if there is a target.\nCombining ice with Bubble Shield consumes both reservoirs for 40 seconds of Snow Guard: enemy hit damage -25%.\nFor every 10 HP the recipient actually loses to enemy hits during Snow Guard, it fires a Frost Shard with 14 base damage and shortens Snow Guard by one second. When Snow Guard expires, it fires a Frost Wave with 18 base damage. Both attacks ignore DEF. Defeat or despawn ends Snow Guard without releasing the wave.\nNew ice and bubbles can accumulate during Snow without refreshing or fusing again. Delivered protection persists after issuer removal.\nShots benefit from Archer but cannot trigger external Hit Factors. Affected by Chanting and Simple Chanting.",
-      "descriptionJa": "Essence 適性0/1/2/3で9/7/5/4秒ごとに、装着者を含む同じ所有者の契約コンパニオンからランダムに1体を選び、氷を1スタック付与する。\n氷に時間制限はない。上限はすべての氷を使い切るまでに受け取った氷の最高 Rank で、最大4。氷を持つ間は Calm により ATK −2、DEF +8となり、新たな Red Heat を防ぐ。付与済みの Red Heat は残る。\n敵の攻撃でダメージを受けると氷を1スタック消費し、攻撃者か近くの敵に基礎ダメージ14の氷弾を放つ。標的がいなければ消費しない。\n氷と Bubble Shield がそろうと両方の蓄積を消費して、40秒間 Snow Guard を付与する。敵の攻撃で受けるダメージを25%減らす。\nSnow Guard 中は敵の攻撃で実際に10 HP失うごとに、基礎ダメージ14の Frost Shard を放ち、残り時間を1秒短縮する。効果が時間切れになると基礎ダメージ18の Frost Wave を放つ。どちらも DEF を無視する。倒れたり消滅したりした場合は波を放たない。\nSnow Guard 中も氷と泡を新たに蓄積できるが、効果は更新されず、再融合もしない。付与済みの防護は付与元を取り除いても残る。\n発射物は Archer の補正を受けるが、他の命中系因子を起動しない。Chanting と Simple Chanting の補正を受ける。"
+      "descriptionJa": "Essence適性0/1/2/3で9/7/5/4秒ごとに、同じ所有者の契約コンパニオンから無作為に選んだ1体に氷を1スタック付与する。装備者自身も対象になる。\n氷に有効期限はない。上限は付与された中で最も高いRankに等しく、最大4。すべてのスタックを使い切るまでその上限を維持する。氷がある間、CalmでATKが-2、DEFが+8される。既存の熱は消えないが、新たなRed Heatを防ぐ。\n敵の攻撃を受けてダメージが発生すると、1スタックを消費し、攻撃者または近くの敵に基礎ダメージ14の氷の飛び道具を撃つ。対象がいる場合のみスタックを消費する。\n氷をBubble Shieldと組み合わせると両方の蓄積分を消費し、Snow Guardを40秒間付与する。敵の攻撃を受けたときのダメージが25%減少する。\nSnow Guard中は、敵の攻撃で対象が実際に失ったHPが10に達するたびに、基礎ダメージ14のFrost Shardを発射し、Snow Guardの持続時間を1秒短縮する。効果時間が終了すると、基礎ダメージ18のFrost Waveを発射する。どちらもDEFを無視する。対象が倒れるか消失して効果が終了した場合、Frost Waveは発射しない。\nSnow Guard中も新たな氷や泡を蓄えられる。Snow Guardの持続時間は更新されず、再合成も起きない。付与元が外れても、付与済みの防護は残る。\n射撃はArcherの影響を受けるが、他の命中時に発動する因子は発動しない。ChantingとSimple Chantingの影響を受ける。"
     },
     {
       "id": "ice_stalactite",
@@ -2588,7 +2588,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage per icicle = max(1, floor(ATK × Essence aptitude coefficient))",
       "description": "While detecting an enemy with a clear line of sight, fires 3 aimed icicles, 0.1 seconds apart.\nRank 1/2/3/MASTER: base interval 4/3/2.5/2 seconds between burst starts, including the first wait. Losing all targets cancels the burst and resets the timer.\nEach icicle's base damage = current ATK × Essence aptitude coefficient (0/1/2/3: 0.33/0.5/0.75/1), rounded down, minimum 1. Damaging hits lower temperature by 2, using Cold's aptitude-0 symptoms while preserving any higher applied aptitude.\nTerrain blocks icicles. Affected by shot timing, Chanting, Simple Chanting and Archer. Cannot trigger projectile-attack or projectile-hit Factors.",
-      "descriptionJa": "視線の通る敵を検知中、狙ったつららを0.1秒間隔で3本発射。\nRank 1/2/3/MASTER：連射開始間の基礎間隔4/3/2.5/2秒。初回も待つ。全対象を失うと連射を中止しタイマーをリセット。\n各つららの基礎ダメージ＝現在ATK×Essence適性係数（0/1/2/3で0.33/0.5/0.75/1）、切り捨て最低1。ダメージ命中で温度を2下げ、Coldの適性0症状を用いつつ適用済みの高い適性を維持。\n地形に衝突する。射撃間隔、Chanting、Simple Chanting、Archerの影響を受け、投射物攻撃・投射物命中因子を発動しない。"
+      "descriptionJa": "射線の通る敵を検知している間、敵を狙ってつららを0.1秒間隔で3本撃つ。\n初回の待機も含め、連射開始から次の連射開始までの基礎間隔はRank 1/2/3/MASTERで4/3/2.5/2秒。すべての対象を失うと連射を中止し、タイマーをリセットする。\nつらら1本の基礎ダメージは現在のATK×Essence適性の係数。適性0/1/2/3の係数は0.33/0.5/0.75/1。小数点以下を切り捨て、最低1。命中してダメージを与えると温度を2下げ、Coldの適性0の症状を適用する。すでに適用された適性が高い場合はその値を保持する。\nつららは地形に遮られる。射撃タイミング、Chanting、Simple Chanting、Archerの影響を受ける。飛び道具による攻撃時や命中時に発動する因子は発動しない。"
     },
     {
       "id": "ill_omen",
@@ -2602,7 +2602,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Damage to consume one feather = 80 × current stacks / highest applied Rank",
       "description": "Surviving enemy contact or a hostile projectile hit applies 1 Black Feather to the nearest enemy within 10 tiles for 4 seconds. Reapplication refreshes the duration.\nTactics aptitude (0/1/2/3): maximum 1/2/3/4 stacks.\nThe marked enemy accumulates damage, including damage over time. It spends one stack each time accumulated damage reaches 80 times the current stack count divided by Rank. A single hit can consume several stacks. The shared mark retains the highest Rank and stack cap applied until it clears.\nEach consumed stack heals all living players, Companions and Tokens worldwide. Feathers removed by expiry or the marked enemy's death grant no healing.\nBase healing cycles through 20 → 10 → 5 → 2 → 1 → 20... Each player loses 0.1 Luck per 20 HP actually restored.\nDawn resets the healing cycle and Luck penalties. Healing-triggered retaliation cannot consume feathers.",
-      "descriptionJa": "敵との接触や敵の飛び道具を受けて生き残ると、10タイル以内で最も近い敵に Black Feather を1スタック、4秒間付与する。再付与で持続時間を更新する。\nTactics 適性0/1/2/3で上限は1/2/3/4スタック。\n印を付けた敵が受けたダメージを継続ダメージも含めて蓄積する。蓄積量が80 × 現在のスタック数 ÷ Rank に達するたびに1スタック消費する。1回の攻撃でも複数消費できる。印が消えるまで、適用された最高 Rank と最高スタック上限を保持する。\n1スタック消費するごとに、ワールド内で生存する全プレイヤー、コンパニオン、Token を回復する。印の時間切れや敵の死亡による消滅では回復しない。\n基本回復量は20 → 10 → 5 → 2 → 1 → 20…の順に循環する。プレイヤーは実際に回復した20 HPごとに Luck を0.1失う。\n夜明けに回復順と Luck 低下がリセットされる。回復をきっかけに発生した反撃では羽を消費できない。"
+      "descriptionJa": "敵の接触攻撃か敵対する飛び道具を受けて生き残ると、10タイル以内で最も近い敵にBlack Featherを1スタック、4秒間付与する。再付与で持続時間を更新する。\nスタックの上限はTactics適性0/1/2/3で1/2/3/4。\n印が付いた敵は継続ダメージを含む被ダメージを蓄積する。蓄積量が80×現在のスタック数÷Rankに達するたびに、1スタック消費する。1回の命中で複数スタックが消費される場合がある。共有する印は消えるまで、適用された最高のRankとスタック上限を保持する。\n1スタック消費するごとに、ワールド内の生存プレイヤー、コンパニオン、トークンすべてのHPを回復する。持続時間の終了や印が付いた敵の死亡で羽根が消えた場合、回復は発生しない。\n基礎回復量は20 → 10 → 5 → 2 → 1 → 20…の順で循環する。各プレイヤーは実際に回復した20HPにつきLuckが0.1減少する。\n夜明けに回復の周期とLuckのペナルティがリセットされる。回復に反応する反撃では羽根を消費できない。"
     },
     {
       "id": "jiggle",
@@ -2616,7 +2616,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Recovery threshold = ceil(10% × baseline maximum HP)",
       "description": "Stores 20/40/50/60% of enemy contact and hostile projectile damage at Body aptitude 0/1/2/3, without reducing the hit. Capacity at Rank 1/2/3/MASTER: 50/60/70/100% of baseline maximum HP, excluding Factor bonuses.\nWith at least 10% of baseline maximum HP stored and HP missing, starting a jump spends stored whole HP to heal. Non-jumping bodies use a normal attack action instead. Unused HP remains in reserve.\nAfter healing, jump takeoff speed ×1.35 and incoming knockback ×1.5 for 3-15 seconds, scaling with actual healing relative to baseline maximum HP.\nA successful reactivation while active heals again and ends the effect. Defeat, dismissal or removal clears the reserve; cannot prevent a lethal hit.",
-      "descriptionJa": "敵の接触・敵弾ダメージのBody適性0/1/2/3で20/40/50/60%を、被弾を軽減せず蓄積。容量はRank 1/2/3/MASTERで因子ボーナスを除く基礎最大HPの50/60/70/100%。\n基礎最大HPの10%以上を蓄積しHPが減っていると、ジャンプ開始時に整数分の蓄積HPを消費して回復。ジャンプしない身体は代わりに通常攻撃動作を使う。余りは残る。\n回復後、実回復量の基礎最大HPに対する割合に応じて3～15秒間、ジャンプ開始速度1.35倍、被ノックバック1.5倍。\n効果中に再発動が成功すると再び回復して効果を終了。敗北・送還・取り外しで蓄積を消去。致死攻撃は防げない。"
+      "descriptionJa": "敵の接触攻撃や敵対する飛び道具でダメージを受けると、Body適性0/1/2/3で20/40/50/60%を蓄える。受けたダメージは減少しない。蓄積上限はRank 1/2/3/MASTERで、因子ボーナスを除いた基準最大HPの50/60/70/100%。\n基準最大HPの10%以上が蓄積されていてHPが減っている場合、ジャンプ開始時に蓄積分を整数単位で消費してHPを回復する。ジャンプしない本体は代わりに通常攻撃の開始を使う。未使用分は残る。\n回復後はジャンプの初速が1.35倍、受けるノックバックが1.5倍になる。持続時間は基準最大HPに対する実際の回復量に応じて3-15秒。\n効果中に再発動に成功すると、再度回復して効果が終了する。装備者が倒れる、召喚解除する、または因子を外すと蓄積分が失われる。致死ダメージは防げない。"
     },
     {
       "id": "lacerate",
@@ -2630,7 +2630,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Bonus strike base damage = max(1, floor(Rank × ATK / 2))\nConsecutive bonus strike base damage = Rank × ATK",
       "description": "Damaging body hits, including Yo-Yo, can add a bonus strike. Technique aptitude (0/1/2/3): 25/33/50/66% chance.\nTo calculate the base power, multiply Rank by current ATK and halve the result. If the previous eligible body hit also triggered Lacerate, use the full result instead. Round down to a minimum of 1 before enemy defense.\nSwitching targets preserves the combo. A failed roll ends it. Ordinary projectiles and DoT neither trigger nor interrupt it.\nBonus strikes cannot critically hit or trigger attack Factors.",
-      "descriptionJa": "ヨーヨーを含む本体攻撃でダメージを与えると、Technique 適性0/1/2/3で25/33/50/66%の確率で追撃する。\n追撃の基礎威力は Rank × 現在の ATK の半分。直前の判定対象の本体攻撃でも Lacerate が発動していた場合は半減しない。敵の DEF を適用する前に端数を切り捨て、最低1とする。\n標的を変えても連続発動は維持され、判定に失敗すると途切れる。通常の飛び道具や継続ダメージは判定も中断も起こさない。追撃ではクリティカルも攻撃系因子も発動しない。"
+      "descriptionJa": "ヨーヨーを含む本体の攻撃が命中してダメージを与えると、追加攻撃が発生する場合がある。確率はTechnique適性0/1/2/3で25/33/50/66%。\n基礎威力はRankに現在のATKを掛けて半分にした値。前回の対象となる本体攻撃の命中でもLacerateが発動した場合は、半分にする前の値を使う。敵の防御を適用する前に切り捨て、最低1。\n攻撃する敵が変わっても連続発動は維持される。判定に失敗すると途切れる。通常の飛び道具や継続ダメージでは発動せず、連続発動も途切れない。\n追加攻撃はクリティカルヒットにならず、攻撃系因子も発動しない。"
     },
     {
       "id": "lesser_demon",
@@ -2644,7 +2644,7 @@ window.WIKI_DATA = {
       "ranks": 1,
       "formula": "ATK bonus = 4 × other Greater Demon Team wearers",
       "description": "Damaging ordinary projectile and Flesh Chunk hits inflict Hellfire for 1/2/3/6 seconds (Anomaly aptitude 0/1/2/3). Yo-Yo and other Factor shots do not inflict it. No Rank or AP growth.\nEach other living same-owner Team Companion wearing Greater Demon grants +4 ATK. Double bodies count separately. Kin, Tokens, and worm followers do not count. Direct-summoned wearers can receive this bonus.\nCompatible with Greater Demon on the same wearer.",
-      "descriptionJa": "ダメージを与える通常弾とFlesh Chunkの命中で、Anomaly適性0/1/2/3に応じてHellfireを1/2/3/6秒付与。ヨーヨーと他の因子弾では付与しない。Rank・AP成長なし。\n同じ所有者のチーム内でGreater Demonを装備した他の生存コンパニオン1体ごとにATK+4。Doubleの身体は別々に数え、Kin、Token、ワーム追従節は数えない。Direct召喚された装着者もこのボーナスを受けられる。\n同じ装着者でGreater Demonと併用可能。"
+      "descriptionJa": "通常の飛び道具やFlesh Chunkが命中してダメージを与えると、Anomaly適性0/1/2/3で1/2/3/6秒間地獄の炎を付与する。ヨーヨーや他の因子による射撃では付与しない。RankやAPは成長しない。\n同じ所有者のチーム内でGreater Demonを装備する他の生存コンパニオン1体につき、ATKが4増加する。Doubleの本体は別々に数える。Kin、トークン、ワームの追従体節は数えない。Directで召喚された装備者もこのボーナスを受けられる。\n同じ装備者にGreater Demonを併用できる。"
     },
     {
       "id": "lifeline",
@@ -2658,7 +2658,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base refund = floor(HP transferred × Rank / 10)",
       "description": "Increases the wearer's maximum HP by 10/20/30/40% at Anomaly aptitude 0/1/2/3, without healing.\nWhen another summoned Team Companion has 60% HP or less, transfers 24 HP per second from the wearer until the target exceeds 70% HP. The transfer prioritizes the Companion with the lowest remaining HP percentage and has no range limit.\nThe transfer also ends if the wearer reaches 1 HP or the recipient becomes unavailable. The wearer's base refund is 10/20/30/40% of the HP spent at Rank 1/2/3/MASTER, rounded down. The next transfer can begin after 12 seconds.\nTransfers do not trigger healing or hit effects. Excludes Tokens and Kin offspring.",
-      "descriptionJa": "Anomaly 適性0/1/2/3で装着者の最大HPが10/20/30/40%増える。現在のHPは回復しない。\n召喚中の他のチームコンパニオンのHPが60%以下になると、装着者から毎秒24 HPを移し、対象のHPが70%を超えるまで続ける。残りHPの割合が最も低い対象を優先し、距離制限はない。\n装着者が1 HPになった場合や対象が無効になった場合も終了する。装着者への基本還元量は消費HPの Rank 1/2/3/MASTER で10/20/30/40%で、端数を切り捨てる。次の移送は12秒後から可能。\n移送では回復時や被弾時の効果が発動しない。Token と Kin の子は対象外。"
+      "descriptionJa": "装備者の最大HPがAnomaly適性0/1/2/3で10/20/30/40%増加する。HPは回復しない。\n召喚中の他のチームコンパニオンのHPが60%以下になると、対象のHPが70%を超えるまで装備者から毎秒24HPを移す。残りHPの割合が最も低いコンパニオンを優先する。距離制限はない。\n装備者のHPが1になるか、対象にHPを移せなくなった場合も移送は終了する。装備者に戻る基礎回復量はRank 1/2/3/MASTERで消費したHPの10/20/30/40%を切り捨てた値。次の移送は12秒後から開始できる。\nHPの移送では回復や命中に伴う効果は発動しない。トークンとKinの子は対象外。"
     },
     {
       "id": "light_shell",
@@ -2672,7 +2672,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "DEF bonus = floor(Rank × Body aptitude coefficient)",
       "description": "To calculate the DEF bonus, multiply Rank by the Body aptitude coefficient (0/1/2/3: 3/3.5/4/4.5), then round down.\nThe wearer takes twice as much knockback at every Rank. Knockback immunity remains effective.",
-      "descriptionJa": "DEF は Rank に Body 適性係数（適性0/1/2/3で3/3.5/4/4.5）を掛け、端数を切り捨てた値だけ上がる。\n全 Rank で受けるノックバックが倍になる。ノックバック無効は引き続き有効。"
+      "descriptionJa": "DEFの増加量はRankにBody適性0/1/2/3の係数3/3.5/4/4.5を掛け、小数点以下を切り捨てた値。\nすべてのRankで装備者が受けるノックバックが2倍になる。ノックバック無効は引き続き有効。"
     },
     {
       "id": "lightning_strike",
@@ -2686,7 +2686,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Charge gained from detection = 16 per second\nCharge cap = ATK × (Rank + 2) × Essence aptitude coefficient",
       "description": "Stores 16 charge per second while detecting an enemy and retains charge when detection stops.\nCapacity = ATK × (Rank + 2) × Essence coefficient (aptitude 0/1/2/3: 0.5/0.75/1/1.25).\nDamaging body, Yo-Yo, ordinary projectile and Flesh Chunk hits against uninsulated enemies spend half the charge as defense-ignoring damage, rounded down.\nLightning chains to nearby visible enemies at 50% power per hop. Enemies struck by lightning are insulated against all wearers for 3 seconds.\nRank 1/2: 10-tile chain range; the nearest insulated enemy stops the chain. Rank 3/MASTER: 15 tiles and skips insulated enemies. MASTER retains 65% power when chaining from wet enemies.\nCombines with Thunderbolt into Red Lightning, sharing charge and discharging once per hit. Uses the higher capacity and chain Rank; either MASTER enables wet-target chaining.\nWhile fused, every 3 accumulated seconds detecting insulated enemies grants 16 extra charge, up to capacity. Progress pauses otherwise.",
-      "descriptionJa": "敵を探知している間、毎秒16の電荷を蓄える。探知が途切れても蓄えた電荷は残る。\n蓄積上限は ATK ×（Rank + 2）× Essence 係数。Essence 適性0/1/2/3で係数は0.5/0.75/1/1.25。\n本体攻撃、ヨーヨー、通常の飛び道具、Flesh Chunk で絶縁状態にない敵にダメージを与えると、電荷の半分を消費し、端数を切り捨てた値の DEF 無視ダメージを与える。\n雷は射線の通る近くの敵に連鎖し、移るたびに威力が50%になる。雷を受けた敵は3秒間、全装着者の雷に対して絶縁状態になる。\nRank 1/2の連鎖範囲は10タイルで、最も近い敵が絶縁状態なら止まる。Rank 3/MASTER は範囲が15タイルになり、絶縁状態の敵を飛ばす。MASTER では濡れた敵からの連鎖時に威力の65%を維持する。\nThunderbolt と融合して Red Lightning になると電荷を共有し、1回の命中につき1回放電する。高い方の蓄積上限と連鎖 Rank を使い、どちらかが MASTER なら濡れた敵からの連鎖が強化される。\n融合中は絶縁した敵を探知した累計時間が3秒に達するたび、上限まで電荷を16加える。該当する敵を探知していない間は計測を一時停止する。"
+      "descriptionJa": "敵を検知中は毎秒16の電荷を蓄える。敵を検知しなくなっても蓄積分は残る。\n蓄積上限はATK×(Rank+2)×Essence係数。Essence適性0/1/2/3の係数は0.5/0.75/1/1.25。\n絶縁されていない敵に本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中してダメージを与えると、電荷の半分を消費して防御を無視するダメージを与える。小数点以下は切り捨てる。\n雷撃は近くの射線が通る敵に連鎖し、1回連鎖するごとに威力が50%になる。雷撃を受けた敵には、すべての装備者の雷撃に対する絶縁が3秒間適用される。\nRank 1/2では連鎖範囲は10タイルで、最も近い敵が絶縁されていると連鎖が止まる。Rank 3/MASTERでは15タイルになり、絶縁中の敵を飛ばす。MASTERでは濡れた敵から連鎖するとき、威力の65%を維持する。\nThunderboltと組み合わせるとRed Lightningになる。電荷を共有し、1回の命中につき1回放電する。高い方の蓄積上限と連鎖Rankを使う。どちらかがMASTERなら濡れた敵からの連鎖が有効になる。\n融合中、絶縁された敵の検知時間が累計3秒に達するごとに、上限まで追加で16の電荷を蓄える。検知していない間は計測を中断する。"
     },
     {
       "id": "luck_factor",
@@ -2700,7 +2700,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Companion critical chance bonus = clamp(owner’s Luck, 0, 1) × 100 percentage points",
       "description": "Converts the owner's Luck into additional Companion crit chance: 0.2 Luck grants +20 percentage points, up to +100. Negative Luck grants no bonus. The owner's Luck remains the same.\nAnomaly aptitude (0/1/2/3): supports self / self and 1 nearest ally / self and 2 nearest allies / self and all allies. Allies must be within a 20×20-tile square centered on the wearer; Tokens and Kin offspring are excluded.\nRank 1/2/3/MASTER: critical damage multiplier +0.05/0.10/0.15/0.20, even at zero Luck.\nMASTER also supports the owner in range, capped at +20 percentage points of crit chance and +0.20 critical damage multiplier.\nMultiple sources use the highest crit chance and damage bonus separately, without stacking. Effects that cannot critically hit remain unchanged.",
-      "descriptionJa": "所有者のLuckをコンパニオンの追加クリティカル率に変換：Luck 0.2につき+20ポイント、上限+100。マイナスのLuckは追加なし。Luck自体は変化しない。\nAnomaly適性0/1/2/3：自身／自身と最寄りの味方1体／自身と最寄り2体／自身と味方全員を支援。味方は装着者を中心とする20×20タイルの正方形内にいる必要があり、TokenとKinの子は対象外。\nRank 1/2/3/MASTER：Luckが0でもクリティカルダメージ倍率+0.05/0.10/0.15/0.20。\nMASTERでは範囲内の所有者も支援。所有者への上限はクリティカル率+20ポイント、倍率+0.20。\n複数の発生源はクリティカル率とダメージの最高値をそれぞれ適用し、加算しない。クリティカルできない効果は変わらない。"
+      "descriptionJa": "所有者のLuckをコンパニオンのクリティカル率のボーナスに変換する。Luck 0.2につき20パーセントポイント増加し、上限は100パーセントポイント。負のLuckからはボーナスを得ない。所有者のLuckは変化しない。\nAnomaly適性0/1/2/3で、それぞれ装備者のみ／装備者と最も近い味方1体／装備者と最も近い味方2体／装備者と味方全員を支援する。味方は装備者を中心とする20×20タイルの正方形内にいる必要がある。トークンとKinの子は対象外。\nクリティカルダメージ倍率はLuckが0でも、Rank 1/2/3/MASTERで+0.05/0.10/0.15/0.20される。\nMASTERでは範囲内の所有者も支援する。所有者への上限はクリティカル率が+20パーセントポイント、クリティカルダメージ倍率が+0.20。\n発生源が複数ある場合、クリティカル率とクリティカルダメージのボーナスはそれぞれ最も高い値が適用される。重複しない。クリティカルヒットが発生しない効果には影響しない。"
     },
     {
       "id": "maggot_manipulation",
@@ -2714,7 +2714,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Spawn interval = ceil(720 / Kin aptitude coefficient) ticks\nPestilence stacks on maggot death = floor(min(DEF + 4, Rank × 16) × size multiplier)",
       "description": "Scatters Maggot Tokens that grow into Dr. Man Fly Tokens or spread Pestilence when they die.\nThe wearer scatters 1–2 Maggot Tokens every 12 seconds divided by the Kin aptitude coefficient. The coefficient is 1/1.5/1.75/2 at Kin aptitude 0/1/2/3. Up to 4 Maggot Tokens from this Factor can be active per player.\nMaggot Tokens have 24 HP. Their size and hitbox grow from 100% to 200% over 12 seconds. A surviving maggot then transforms in a harmless flask burst if there is room. The limit is 4 Dr. Man Fly Tokens per Team, with a separate limit of 1 for direct summons per player.\nA maggot spreads Pestilence to enemies within 6 tiles if it dies before transforming or reaches 12 seconds without room to transform. For each enemy, add 4 to the wearer's current DEF and cap the result at Rank × 16. Multiply by the maggot's size multiplier at death and round down.\nAt transformation, a Dr. Man Fly Token inherits 25% of the wearer's maximum HP and DEF. It inherits 12.5% of the wearer's current ATK per Rank. Each stat rounds down, with a minimum of 1 HP and 1 ATK. Its size ranges from 65–80% of Dr. Man Fly's size.\nIts arcing Toxic Flasks inflict Poisoned for 5 seconds on hit and apply Pestilence stacks equal to the Token's ATK at release.\nWhen the Dr. Man Fly Token disappears, including when the wearer is defeated, it releases six toxic clouds. The first cloud an enemy touches from that burst applies Pestilence stacks equal to the Token's ATK.",
-      "descriptionJa": "ウジトークンを放つ。ウジは成長すると Dr. Man Fly トークンに変身し、変身前に死亡すると疫病を広げる。\n12秒をKin適性係数で割った間隔で、ウジトークンを1～2体放つ。Kin適性0/1/2/3の係数は1/1.5/1.75/2。このFactorのウジはプレイヤーごとに最大4体まで同時に存在できる。\nウジのHPは24。大きさと当たり判定は12秒かけて100%から200%に拡大する。生き残ったウジは空きがあれば、ダメージを与えないフラスコの破裂とともに変身する。Dr. Man Fly トークンはチームごとに最大4体で、直接召喚にはプレイヤーごとに別枠で1体の上限がある。\n変身前に死亡するか、変身枠が空かないまま12秒が経過すると、周囲6タイル以内の敵に疫病を付与する。スタック数は装着者の現在DEFに4を加え、上限をRank × 16とした値に、消滅時のウジの大きさの倍率を掛けて切り捨てる。\n変身したトークンは装着者の最大HPとDEFの25%、現在ATKのRankあたり12.5%を引き継ぐ。各値は切り捨て、HPとATKは最低1。大きさはDr. Man Flyの65～80%。\n弧を描くToxic Flaskは、命中時に5秒間の毒と、投擲時のトークンのATKに等しい疫病スタックを付与する。\n装着者の戦闘不能時を含め、トークンが消滅すると毒雲を6つ放つ。敵がその一群の毒雲に初めて触れたとき、トークンのATKに等しい疫病スタックを付与する。"
+      "descriptionJa": "ウジのトークンをまく。ウジのトークンはDr. Man Flyトークンに変態するか、死亡時にPestilenceを広げる。\n装備者は12秒をKin適性係数で割った間隔で、ウジのトークンを1–2体まく。Kin適性0/1/2/3の係数は1/1.5/1.75/2。この因子によるウジのトークンはプレイヤー1人につき最大4体まで同時に存在できる。\nウジのトークンのHPは24。大きさと当たり判定は12秒かけて100%から200%に成長する。12秒後まで生存し、空きがあれば、ダメージを与えないフラスコの破裂とともに変態する。Dr. Man Flyトークンの上限はチームにつき4体。Directの召喚にはプレイヤー1人につき1体の別枠がある。\nウジが変態前に死亡するか、変態枠に空きがないまま12秒に達すると、6タイル以内の敵にPestilenceを広げる。敵ごとに、装備者の現在のDEFに4を加え、Rank×16を上限とする。その値に死亡時のウジの大きさの倍率を掛け、切り捨てる。\n変態時、Dr. Man Flyトークンは装備者の最大HPとDEFの25%を継承する。現在のATKはRankごとに12.5%ずつ継承する。各能力値は切り捨て、最低HP 1、ATK 1。大きさはDr. Man Flyの65–80%。\n弧を描いて飛ぶToxic Flaskは、命中時に毒を5秒間付与し、発射時のトークンのATKに等しい数のPestilenceスタックを付与する。\nDr. Man Flyトークンが消失すると、有毒な雲を6つ放つ。装備者が倒れた場合も発動する。そのときに放った雲のうち、敵が最初に触れた雲はトークンのATKに等しい数のPestilenceスタックを付与する。"
     },
     {
       "id": "man_eating",
@@ -2728,7 +2728,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base heal = Rank × Body aptitude coefficient",
       "description": "Heals the wearer whenever an enemy dies within 10 tiles, regardless of who defeated it. No cooldown.\nTo calculate the base heal, multiply Rank by the Body aptitude coefficient (0/1/2/3: 8/10/12/16). Enemies with a shared HP pool count as one death.\nSuccessful healing can trigger Tick.",
-      "descriptionJa": "10タイル以内で敵が倒れると、とどめを刺した者を問わず装着者を回復する。再発動までの待機はない。\n基本回復量は Rank × Body 適性係数。Body 適性0/1/2/3で係数は8/10/12/16。HPを共有する敵は1体分として数える。\n実際に回復した場合は Tick が発動できる。"
+      "descriptionJa": "10タイル以内で敵が死亡するたびに、誰が倒したかにかかわらず装備者のHPを回復する。クールダウンはない。\n基礎回復量はRankにBody適性0/1/2/3の係数8/10/12/16を掛けた値。HPを共有する敵の死亡は1回と数える。\n回復に成功するとTickが発動する場合がある。"
     },
     {
       "id": "maternal_colony",
@@ -2742,7 +2742,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Offspring stats = floor(parent baseline stats × 60% × Kin aptitude coefficient)",
       "description": "Creates one small offspring every 6/6/4/4 primary attack actions at Rank 1/2/3/MASTER, up to 1/2/3/4 per wearer. Missed attacks count toward the next offspring, as does each damaging Yo-Yo hit. MASTER can reserve one offspring while at capacity.\nOffspring use supported body AI at 75% size. Kin aptitude (0/1/2/3): HP, ATK and DEF equal 30/45/60/75% of the parent's baseline stats at birth, rounded down, excluding Factor bonuses.\nLose 1% of their generated base maximum HP each second, unaffected by mitigation. Unsupported stationary bodies cannot create offspring.\nInherit only Sunlight, Night Sight, Frozen Death and Parasitism effects at birth, with no Factors or recursive offspring. Natural decay does not trigger their death effects.\nParent defeat, disappearance or removal dismisses offspring without death effects.",
-      "descriptionJa": "Rank 1/2/3/MASTERで主攻撃動作6/6/4/4回ごとに小さな子を1体生成。装着者ごとの上限は1/2/3/4体。空振りも数え、ダメージを与えたヨーヨー命中は各1回と数える。MASTERは上限中に子を1体予約できる。\n子は対応する身体AIを75%のサイズで使用。Kin適性0/1/2/3：HP、ATK、DEFは誕生時の親の基礎ステータスの30/45/60/75%、切り捨て。因子ボーナスは含まない。\n毎秒、生成時の基礎最大HPの1%を失い、軽減されない。非対応の固定身体では生成できない。\n誕生時にSunlight、Night Sight、Frozen Death、Parasitismの効果だけを継承し、因子そのものや再帰的な子は持たない。自然減衰では死亡効果は発動しない。\n親の敗北・消失または取り外しで、死亡効果なしに子を送還。"
+      "descriptionJa": "Rank 1/2/3/MASTERで主攻撃動作を6/6/4/4回行うごとに、小さな子を1体出す。上限は装備者1体につき1/2/3/4体。外れた攻撃と、ダメージを与えたヨーヨーの命中も次の子までの回数に加える。MASTERでは上限に達している間に1体分を保留できる。\n子は大きさ75%で、対応する本体の行動AIを使う。子のHP、ATK、DEFは、Kin適性0/1/2/3で誕生時の親の基準能力値の30/45/60/75%。それぞれ切り捨て、因子のボーナスは含めない。\n子は毎秒、生成時の基礎最大HPの1%を失う。ダメージ軽減の影響を受けない。対応していない固定型の本体は子を出せない。\n子は誕生時にSunlight、Night Sight、Frozen Death、Parasitismの効果のみを継承する。因子を継承せず、さらに子を出すこともない。自然消滅では死亡時の効果は発動しない。\n親が倒れる、消失する、または因子が外れると、死亡時の効果を発動せずに子を召喚解除する。"
     },
     {
       "id": "meteor",
@@ -2756,7 +2756,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage = 12 + floor(ATK × Essence aptitude coefficient)",
       "description": "After 8 seconds of continuously detecting enemies, drops 1/2/3/4 meteors at Rank 1/2/3/MASTER. Losing detection resets the wait.\nEach wave of meteors targets the area around the wearer's position at the start of the wave.\nDamage = floor(current ATK × Essence coefficient) + 12. Essence aptitude (0/1/2/3): 0.40/0.60/1.00/1.20.\nMeteors collide with terrain and cause no burn or explosion. Removal cancels pending drops; defeat or dismissal removes fired meteors.\nAffected by Chanting, Simple Chanting and Archer.",
-      "descriptionJa": "敵を8秒間連続で検知すると、Rank 1/2/3/MASTERで隕石1/2/3/4個を落とす。検知を失うと待機をリセット。\n隕石は敵を狙わず、波の開始時の装着者位置の周囲に落ちる。\nダメージ＝現在ATK×Essence係数を切り捨て+12。Essence適性0/1/2/3：0.40/0.60/1.00/1.20。\n地形に衝突し、燃焼・爆発はない。取り外しで発射待ちを中止し、敗北・送還で発射済み隕石を消す。\nChanting、Simple Chanting、Archerの影響を受ける。"
+      "descriptionJa": "敵を途切れずに8秒間検知すると、Rank 1/2/3/MASTERで隕石を1/2/3/4個落とす。敵を検知しなくなると待機時間はリセットされる。\n各波の隕石は、その波の開始時点における装備者の位置の周辺を狙う。\nダメージは現在のATK×Essence係数を切り捨ててから12を加えた値。Essence適性0/1/2/3の係数は0.40/0.60/1.00/1.20。\n隕石は地形に衝突し、燃焼や爆発を起こさない。因子を外すと予定されていた落下は中止される。装備者が倒れるか召喚解除されると、発射済みの隕石も消える。\nChanting、Simple Chanting、Archerの影響を受ける。"
     },
     {
       "id": "moisture",
@@ -2770,7 +2770,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base duration per timed stack = 7 × Rank seconds",
       "description": "Every 7 seconds, including the first wait, grants a stack to one allied player or Companion on the owner's screen, including self. Prioritizes extinguishable burns, then the lowest HP percentage. Tokens and Kin offspring are ineligible.\nEach stack grants 1/1/2/2 HP/s natural regeneration at Essence aptitude 0/1/2/3 and lasts 7/14/21/28 seconds at Rank 1/2/3/MASTER.\nApplication extinguishes On Fire!; Rank 2+ also extinguishes Hellfire, and Rank 3+ adds Frostburn, Frostbite, Cursed Inferno and Shadowflame.\nRank limits stacks to 1/2/3/4, shared across sources up to 4. Applications at capacity do not refresh existing stacks. MASTER maintains one permanent self-stack within the same limit.\nEach application restores 1 bubble if the recipient has Bubble Shield, even at full stacks. Active stacks increase that shield's capacity by 1; the permanent self-stack does not repeatedly restore bubbles.\nAffected by Chanting and Simple Chanting. Bloodstained prevents this regeneration.",
-      "descriptionJa": "初回を含め7秒ごとに、所有者の画面内にいる味方プレイヤーかコンパニオン1体にスタックを付与。自身も対象。消火可能な炎上を優先し、次にHP割合が最低の対象を選ぶ。TokenとKinの子は除く。\n1スタックごとにEssence適性0/1/2/3で毎秒1/1/2/2 HP自然回復。Rank 1/2/3/MASTERで7/14/21/28秒持続。\n付与時にOn Fire!を消火。Rank 2以上はHellfire、Rank 3以上はFrostburn、Frostbite、Cursed Inferno、Shadowflameも消火。\nRankごとの上限は1/2/3/4スタック。発生源間で共有し最大4。上限時の付与は既存スタックを更新しない。MASTERは同じ上限内で永続的な自己スタック1個を維持。\n対象がBubble Shieldを持つ場合、最大スタック時も付与ごとにバブルを1個回復。Moistureの有効スタックはシールド上限を1増やすが、永続自己スタックは繰り返しバブルを回復しない。\nChantingとSimple Chantingの影響を受ける。Bloodstainedはこの自然回復を阻止する。"
+      "descriptionJa": "初回の待機を含め、7秒ごとに所有者の画面内にいる味方プレイヤーかコンパニオン1体に1スタック付与する。装備者自身も対象になる。消火可能な燃焼を優先し、次に残りHPの割合が最も低い対象を優先する。トークンとKinの子は対象外。\n各スタックで、Essence適性0/1/2/3に応じて自然回復量が毎秒1/1/2/2HP増加する。持続時間はRank 1/2/3/MASTERで7/14/21/28秒。\n付与時に炎上を解除する。Rank 2以上では地獄の炎も解除し、Rank 3以上ではFrostburn、Frostbite、Cursed Inferno、シャドウフレイムも解除する。\nRank 1/2/3/MASTERでのスタック上限は1/2/3/4。発生源間で共有し、最大4。上限に達した状態で付与しても既存スタックの持続時間は更新されない。MASTERでは同じ上限の中で、装備者自身に1スタックが常時付与される。\n対象にBubble Shieldがある場合、スタック上限に達していても、付与ごとに泡を1つ補充する。スタックが有効な間はシールドの上限が1増加する。装備者自身への常時付与分で泡は繰り返し補充されない。\nChantingとSimple Chantingの影響を受ける。Bloodstainedがあると、この自然回復は発生しない。"
     },
     {
       "id": "mushroom_bomb",
@@ -2784,7 +2784,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage roll = 1 to Technique aptitude damage cap\nSpore Poison roll = 1 to twice that cap",
       "description": "While detecting an enemy, fires a mushroom bomb with a clear line of sight every 12/6/4/3 seconds at Rank 1/2/3/MASTER, including the first wait. Shot-speed modifiers do not shorten this interval.\nTechnique aptitude (0/1/2/3): independently rolls 1-24/1-30/1-36/1-48 base damage and 1-48/1-60/1-72/1-96 Spore Poison stacks, independent of ATK.\nExplodes on contact with enemies or terrain, or on expiry, in a square 8 tiles wide. Each explosion damages an enemy at most once. Damaging hits apply the rolled Spore Poison stacks. Does not destroy terrain.\nAffected by Archer. Cannot trigger projectile-attack or projectile-hit Factors.",
-      "descriptionJa": "敵を検知中、視線が通る場合にキノコ爆弾を発射。Rank 1/2/3/MASTERで12/6/4/3秒ごと、初回も待つ。射撃速度補正では短縮されない。\nTechnique適性0/1/2/3：基礎ダメージを1～24/1～30/1～36/1～48、Spore Poisonを1～48/1～60/1～72/1～96スタックで個別に抽選。ATKに依存しない。\n敵・地形への接触または時間切れで幅8タイルの正方形に爆発。敵ごとに1回ダメージを与え、ダメージ命中で抽選したSpore Poisonを付与。地形は破壊しない。\nArcherの影響を受け、投射物攻撃・投射物命中因子を発動しない。"
+      "descriptionJa": "敵を検知して射線が通っている間、初回の待機も含め、Rank 1/2/3/MASTERで12/6/4/3秒ごとにキノコ爆弾を撃つ。射撃速度補正で間隔は短縮されない。\nTechnique適性0/1/2/3で、基礎ダメージを1-24/1-30/1-36/1-48、Spore Poisonのスタック数を1-48/1-60/1-72/1-96の範囲から別々に抽選する。ATKの影響は受けない。\n敵や地形に触れるか持続時間が終了すると、一辺8タイルの正方形の範囲で爆発する。各爆発が同じ敵にダメージを与えるのは最大1回。命中してダメージを与えると抽選されたSpore Poisonのスタックを付与する。地形は破壊しない。\nArcherの影響を受ける。飛び道具による攻撃時や命中時に発動する因子は発動しない。"
     },
     {
       "id": "mushroom",
@@ -2798,7 +2798,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Spores per release = random integer (1–Rank)",
       "description": "Surviving enemy contact or a hostile projectile hit scatters Truffle Spores, without an additional cooldown.\nRank 1/2/3/MASTER: scatters 1/1-2/1-3/1-4 spores. Each applies 1-12/1-16/1-20/1-32 Spore Poison stacks at Essence aptitude 0/1/2/3, independent of ATK.\nEach spore affects one enemy without direct damage. Spore Poison stacks are shared with other sources: every 0.25 seconds, deals base damage equal to half the stacks, then reduces stacks to one quarter, rounding down.\nApplied poison remains after its source is gone. Spores cannot trigger projectile-hit Factors.",
-      "descriptionJa": "敵の接触・敵弾を受けて生存するとTruffle Sporeを散布。追加クールダウンなし。\nRank 1/2/3/MASTER：胞子を1/1～2/1～3/1～4個散布。各胞子はEssence適性0/1/2/3で1～12/1～16/1～20/1～32のSpore Poisonを付与し、ATKには依存しない。\n各胞子は直接ダメージなしで敵1体に作用。Spore Poisonは他の発生源とスタックを共有し、0.25秒ごとにスタックの半分の基礎ダメージを与え、その後スタックを4分の1に切り捨てる。\n付与された毒は発生源の消失後も残る。胞子は投射物命中因子を発動しない。"
+      "descriptionJa": "敵の接触攻撃か敵対する飛び道具を受けて生き残ると、Truffle Sporeをまく。追加のクールダウンはない。\nRank 1/2/3/MASTERで胞子を1/1-2/1-3/1-4個まく。各胞子はEssence適性0/1/2/3で、Spore Poisonを1-12/1-16/1-20/1-32スタック付与する。ATKの影響は受けない。\n各胞子は敵1体に作用し、直接ダメージは与えない。Spore Poisonのスタックは他の発生源と共有する。0.25秒ごとにスタック数の半分に等しい基礎ダメージを与え、その後スタック数を4分の1に減らして切り捨てる。\n発生源が消えても付与済みの毒は残る。胞子は飛び道具命中時に発動する因子を発動しない。"
     },
     {
       "id": "natural_poison",
@@ -2812,7 +2812,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Damage per pulse = floor(enemy contact ATK at application / 8)",
       "description": "Damaging body hits, including Yo-Yo, can poison enemies, once per attack action per enemy. Essence aptitude (0/1/2/3): 16.5/24.75/33/41.25% chance.\nFor 2 seconds, deals one eighth of the enemy's contact ATK at application as damage each second, rounded down. This damage ignores DEF and ordinary Poisoned immunity.\nRank 1/2/3/MASTER permits 0/1/2/3 extensions of 2 seconds each. All wearers share the initial damage and extension limit. Extending the poison preserves the timing of its damage.\nAfterward, the enemy resists Natural Poison. The resistance lasts one second per 8 HP lost to Natural Poison, including partial seconds. Poison Fangs can halve the interval between damage pulses once per poison cycle.",
-      "descriptionJa": "ヨーヨーを含む本体攻撃でダメージを与えると、1回の攻撃動作につき敵ごとに1回だけ毒を判定する。Essence 適性0/1/2/3で確率は16.5/24.75/33/41.25%。\n2秒間、付与時点の敵の接触 ATK の1/8を端数切り捨てし、毎秒ダメージとして与える。敵の DEF と通常の Poisoned 耐性を無視する。\nRank 1/2/3/MASTER で延長できる回数は0/1/2/3回。1回につき2秒延長する。最初に決まったダメージと延長上限は全装着者で共有し、延長で次のダメージ発生時刻は変わらない。\n終了後、敵はこの毒への耐性を得る。失った8 HPにつき1秒で、秒未満も計上する。Poison Fangs は毒が続いている間に1回だけダメージ間隔を半分にできる。"
+      "descriptionJa": "ヨーヨーを含む本体の攻撃が命中してダメージを与えると、攻撃動作1回につき敵ごとに1回、毒を付与する場合がある。Essence適性0/1/2/3で確率は16.5/24.75/33/41.25%。\n2秒間、付与時の敵の接触ATKの8分の1を切り捨てたダメージを毎秒与える。このダメージはDEFと通常の毒への耐性を無視する。\nRank 1/2/3/MASTERで2秒ずつ0/1/2/3回延長できる。初回に決まったダメージと延長回数の上限は、すべての装備者で共有する。毒を延長してもダメージの発生タイミングは変わらない。\n終了後、敵はNatural Poisonに耐性を得る。耐性の持続時間はNatural Poisonで失った8HPにつき1秒で、1秒未満の端数も含む。Poison Fangsは毒の1周期につき1回、ダメージの発生間隔を半減できる。"
     },
     {
       "id": "nature",
@@ -2826,7 +2826,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Blessing duration = 4 × Rank seconds",
       "description": "Every 24/18/16/12 seconds at Essence aptitude 0/1/2/3, blesses one random living Companion in the owner's Team for 4 × Rank seconds. The first blessing occurs after a full interval.\nA blessed Companion gains 2 DEF and regenerates an additional 3 HP per second. It reflects half the incoming power of enemy contact hits before DEF, up to 1,000 base damage. The enemy's defense then applies to the reflected damage.\nThe wearer qualifies only while in the Team. Reapplication refreshes duration without stacking or shortening it; projectiles are not reflected.",
-      "descriptionJa": "Essence 適性0/1/2/3で24/18/16/12秒ごとに、所有者のチームで生存するコンパニオンからランダムに1体を選び、4 × Rank 秒間祝福する。最初の祝福も所定の間隔を待つ。\n祝福を受けた対象は DEF +2となり、毎秒のHP回復量が3増える。敵との接触攻撃に対し、DEF 適用前の攻撃威力の半分を基礎ダメージとして反射する。基礎ダメージは最大1,000で、反射ダメージには反射先の DEF が適用される。\n装着者はチームに所属している間だけ対象になる。再付与で時間が更新されるが、重複や短縮はしない。飛び道具は反射しない。"
+      "descriptionJa": "Essence適性0/1/2/3で24/18/16/12秒ごとに、所有者のチームの生存コンパニオンから無作為に選んだ1体に、4×Rank秒間祝福を付与する。初回も間隔が経過してから発動する。\n祝福を受けたコンパニオンのDEFが2増加し、自然回復量が毎秒3HP増加する。敵の接触攻撃はDEFの適用前の威力の半分を反射する。基礎ダメージの上限は1,000で、その後反射ダメージに敵の防御が適用される。\n装備者自身はチームに属する間のみ対象になる。再付与で持続時間が更新され、重複せず、残り時間も短縮しない。飛び道具は反射しない。"
     },
     {
       "id": "spike_needles",
@@ -2840,7 +2840,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage per needle = max(1, floor(ATK × Essence aptitude coefficient))",
       "description": "While detecting an enemy with a clear line of sight, fires two fans of 5 needles, 0.1 seconds apart.\nRank 1/2/3/MASTER: base interval 8/6/5/4 seconds between volley starts, including the first wait. Losing all targets cancels the burst and resets the timer.\nEach needle's base damage = current ATK × Essence aptitude coefficient (0/1/2/3: 0.25/0.33/0.66/0.75), rounded down, minimum 1. Terrain blocks needles. The needles themselves do not inflict poison.\nAffected by shot timing, Chanting, Simple Chanting and Archer. Cannot trigger projectile-attack or projectile-hit Factors.",
-      "descriptionJa": "視線の通る敵を検知中、5本ずつの針を扇状に2回、0.1秒間隔で発射。\nRank 1/2/3/MASTER：一斉射撃開始間の基礎間隔8/6/5/4秒で、初回も待つ。全対象を失うと連射を中止しタイマーをリセット。\n各針の基礎ダメージ＝現在ATK×Essence適性係数（0/1/2/3で0.25/0.33/0.66/0.75）、切り捨て最低1。針は地形に衝突し、固有の毒はない。\n射撃間隔、Chanting、Simple Chanting、Archerの影響を受け、投射物攻撃・投射物命中因子を発動しない。"
+      "descriptionJa": "射線の通る敵を検知している間、扇状に広がる針を5本ずつ、0.1秒間隔で2回撃つ。\n初回の待機を含め、斉射開始から次の斉射開始までの基礎間隔はRank 1/2/3/MASTERで8/6/5/4秒。すべての対象を失うと連射を中止し、タイマーをリセットする。\n針1本の基礎ダメージは現在のATK×Essence適性の係数。適性0/1/2/3の係数は0.25/0.33/0.66/0.75。小数点以下を切り捨て、最低1。針は地形に遮られる。針自体は毒を付与しない。\n射撃タイミング、Chanting、Simple Chanting、Archerの影響を受ける。飛び道具による攻撃時や命中時に発動する因子は発動しない。"
     },
     {
       "id": "night_sight",
@@ -2854,7 +2854,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Nighttime stat bonus = floor(base bonus × Rank × Body aptitude coefficient)",
       "description": "At night, grants maximum HP +20, ATK +2 and DEF +3, each multiplied by Rank and Body aptitude coefficient (0/1/2/3: 0.5/0.75/1/1.25), rounded down.\nIncreasing maximum HP does not heal. The bonuses end at dawn or when the Factor is removed.\nKin offspring inherit this passive using the parent's Rank and Body aptitude at birth; Tokens do not.",
-      "descriptionJa": "夜間、最大HP+20、ATK+2、DEF+3を付与し、それぞれにRankとBody適性係数（0/1/2/3で0.5/0.75/1/1.25）を掛けて切り捨てる。\n最大HP増加では回復しない。夜明けまたは取り外しでボーナス終了。\nKinの子は誕生時の親のRankとBody適性でこのパッシブを継承。Tokenは継承しない。"
+      "descriptionJa": "夜間は最大HP +20、ATK +2、DEF +3。それぞれの増加量にRankとBody適性の係数を掛け、切り捨てる。適性0/1/2/3の係数は0.5/0.75/1/1.25。\n最大HPの増加でHPは回復しない。ボーナスは夜明けか因子の取り外しで終了する。\nKinの子は誕生時の親のRankとBody適性でこの常時効果を継承する。トークンは継承しない。"
     },
     {
       "id": "parasitism",
@@ -2868,7 +2868,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Spore Poison stacks = random integer (1–32) × Anomaly aptitude coefficient",
       "description": "Halves maximum HP after additive bonuses, rounded down to at least 1. Rank 1/2/3/MASTER: DEF +4/8/12/16. Removing the Factor restores the wearer's maximum HP without healing it.\nDefeat by enemy contact or a hostile projectile releases spores within 3 tiles, applying Confused for 8 seconds and Spore Poison without direct damage. DoT, self-damage and dismissal do not trigger it.\nSpore Poison stacks = random 1-32 × Anomaly coefficient (aptitude 0/1/2/3: 4/6/8/12).\nMaternal Colony offspring inherit these effects at birth; natural decay and parent removal do not trigger a burst. Tokens do not inherit them.\nSpore Poison deals stacks / 2 base damage every 0.25 seconds, then reduces stacks to one quarter, rounding down. Adding stacks preserves damage timing.",
-      "descriptionJa": "加算補正後の最大HPを半分にし、端数を切り捨てて最低1とする。Rank 1/2/3/MASTER で DEF +4/8/12/16。外すと最大HPが元に戻るが、現在のHPは回復しない。\n敵との接触や敵の飛び道具で倒れると、3タイル以内に胞子を放ち、直接ダメージを与えずに Confused を8秒間と Spore Poison を付与する。継続ダメージ、自傷、召喚解除では発動しない。\nSpore Poison のスタック数はランダムな1-32 × Anomaly 係数。適性0/1/2/3で係数は4/6/8/12。\nMaternal Colony の子は誕生時にこれらの効果を引き継ぐ。自然消滅や親の消滅では胞子を放たない。Token は効果を引き継がない。\nSpore Poison は0.25秒ごとにスタック数の半分の基礎ダメージを与え、直後にスタックを4分の1に減らして端数を切り捨てる。スタック追加で次のダメージ発生時刻は変わらない。"
+      "descriptionJa": "加算ボーナス適用後の最大HPを半分にし、切り捨てる。最低1。Rank 1/2/3/MASTERでDEF +4/8/12/16。因子を外すと装備者の最大HPが元に戻る。HPは回復しない。\n敵の接触攻撃か敵対する飛び道具で倒れると、3タイル以内に胞子を放つ。直接ダメージを与えずに混乱を8秒間付与し、Spore Poisonも付与する。継続ダメージ、自傷ダメージ、召喚解除では発動しない。\nSpore Poisonのスタック数は1-32の範囲から無作為に選んだ値×Anomaly係数。Anomaly適性0/1/2/3の係数は4/6/8/12。\nMaternal Colonyの子は誕生時に効果を継承する。子の自然消滅や親の除去では胞子を放たない。トークンは継承しない。\nSpore Poisonは0.25秒ごとにスタック数÷2の基礎ダメージを与え、その後スタック数を4分の1に減らして切り捨てる。スタックを追加してもダメージの発生タイミングは変わらない。"
     },
     {
       "id": "pestilence",
@@ -2882,7 +2882,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Stacks per maggot = max(1, ceil(ATK × Essence aptitude coefficient))",
       "description": "Body and Yo-Yo hits have a 33% chance to create a plague maggot; ordinary projectiles and Flesh Chunk have a 16% chance. Successful spawns start a 0.5-second cooldown.\nRank 1/2/3/MASTER: up to 1/2/3/4 maggots per body. Scavenger adds 6 to the shared limit.\nInfection stacks = current ATK × Essence coefficient (aptitude 0/1/2/3: 0.25/0.50/0.75/1.00), rounded up, minimum 1.\nMaggots release infection within 6 tiles on death or after 5 seconds and persist after removal or wearer defeat.\nInfections share one stack pool per enemy. Every second, deal damage equal to stacks before enemy defense, then halve stacks, rounded down. Adding stacks preserves the timing of damage ticks.\nBase tick damage against bosses and linked parts, including Creepers, is capped at their remaining HP minus 1. Existing infections persist after source loss.",
-      "descriptionJa": "本体・ヨーヨーの命中で33%、通常弾・Flesh Chunkで16%の確率で疫病を持つウジを生成。生成成功で0.5秒のクールダウン開始。\nRank 1/2/3/MASTER：身体ごとに最大1/2/3/4体。Scavengerは共有上限に6体追加。\n感染スタック＝現在ATK×Essence係数（適性0/1/2/3で0.25/0.50/0.75/1.00）、切り上げ最低1。\nウジは死亡時または5秒後に6タイル以内へ感染を放ち、因子の取り外しや装着者の敗北後も残る。\n感染は敵ごとに1つのスタックを共有。毎秒、敵DEF適用前にスタックと同量のダメージを与え、その後スタックを半減し切り捨てる。追加時もダメージのタイミングを維持。\nボスとCreeperを含む連結部位への基礎ダメージは残りHP-1が上限。既存の感染は発生源の消失後も残る。"
+      "descriptionJa": "本体の攻撃とヨーヨーの命中時は33%、通常の飛び道具とFlesh Chunkの命中時は16%の確率で疫病を広げるウジを1体出す。出現に成功すると0.5秒のクールダウンが始まる。\nRank 1/2/3/MASTERで本体1体につきウジの上限は1/2/3/4体。Scavengerで共有上限が6増加する。\n感染スタック数は現在のATK×Essence係数を切り上げた値。Essence適性0/1/2/3の係数は0.25/0.50/0.75/1.00。最低1。\nウジは死亡時または5秒後に6タイル以内へ感染を広げる。因子が外れるか装備者が倒れても残る。\n感染のスタック数は敵ごとに共有する。毎秒、防御適用前にスタック数に等しいダメージを与える。その後スタック数を半減し、切り捨てる。スタックを追加してもダメージの発生タイミングは変わらない。\nボスとCreeperを含む連動部位への1回あたりの基礎ダメージは、残りHPから1を引いた値が上限。発生源が消えても既存の感染は残る。"
     },
     {
       "id": "poison_carrier",
@@ -2896,7 +2896,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Enhanced Poison damage interval = 10 − 1.6 × Rank ticks",
       "description": "On summon or respawn, poisons the wearer for 12/9.6/8/6 seconds (Body aptitude 0/1/2/3), bypassing poison immunity. This can kill the wearer; installing while summoned waits until the next spawn.\nThe wearer gains Poison Fangs when the poison expires or is cured. Poison Fangs last until defeat, dismissal, or Factor removal.\nDamaging body, Yo-Yo, ordinary projectile and Flesh Chunk hits apply enhanced poison for 2 seconds, replacing ordinary Poisoned and respecting immunity.\nRank 1/2/3/MASTER: deals 1 base damage every 8.4/6.8/5.2/3.6 ticks (14/17/23/33 damage per uninterrupted cycle). Reapplication keeps the strongest Rank and does not restart damage timing.\nHits halve existing Natural Poison's interval once per cycle and can refresh existing Snake Venom to 2 seconds unless Resistance blocks it.\nEnhanced poison coexists with Natural Poison but is consumed by Snake Venom conversion.",
-      "descriptionJa": "召喚・復帰時に装着者をBody適性0/1/2/3で12/9.6/8/6秒間、毒耐性を無視して毒にする。この毒で倒れることもある。召喚中の装着は次の出現まで待つ。\n毒が時間切れか治療で終了すると、敗北・送還・取り外しまでPoison Fangsを獲得。\nダメージを与える本体、ヨーヨー、通常弾、Flesh ChunkはEnhanced Poisonを2秒付与。通常Poisonedを置き換え、耐性を尊重する。\nRank 1/2/3/MASTER：8.4/6.8/5.2/3.6 tickごとに基礎1ダメージ（中断なしの1周期で14/17/23/33ダメージ）。再付与時は最高Rankを維持しダメージ時刻をリセットしない。\n命中は既存Natural Poisonの間隔を1周期に1回半減し、Resistanceに妨げられなければ既存Snake Venomの残りを2秒に更新できる。\nEnhanced PoisonはNatural Poisonと共存し、Snake Venomへの変換では消費される。"
+      "descriptionJa": "召喚または復活時に、Body適性0/1/2/3で装備者に12/9.6/8/6秒間、毒耐性を無視して毒を付与する。この毒で装備者が死亡する場合がある。召喚中に装備した場合は、次に装備者が出現するまで発動しない。\n毒の持続時間が終了するか解除されると、装備者にPoison Fangsを付与する。装備者が倒れる、召喚解除される、または因子を外すまで持続する。\n本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中してダメージを与えると、Enhanced Poisonを2秒間付与する。通常の毒を置き換える。耐性は有効。\nRank 1/2/3/MASTERで8.4/6.8/5.2/3.6ティックごとに基礎ダメージを1与える。中断されない1周期あたり14/17/23/33ダメージ。再付与では最も高いRankを維持し、ダメージの発生タイミングはリセットしない。\n命中すると既存のNatural Poisonの発生間隔を周期につき1回半減させ、Resistanceに防がれなければ既存のSnake Venomを2秒に更新できる。\nEnhanced PoisonはNatural Poisonと同時に有効になる。Snake Venomへの変換で消費される。"
     },
     {
       "id": "predation",
@@ -2910,7 +2910,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Delicious radius = Rank tiles\nBase heal = Body aptitude + 1 HP",
       "description": "Every 10 damaging enemy hits marks nearby enemies Delicious for 4 seconds. Rank 1/2/3/MASTER: radius 1/2/3/4 tiles around the wearer or any worm segment.\nSurviving damage from an enemy already Delicious heals 1/2/3/4 HP at Body aptitude 0/1/2/3, before healing modifiers.\nEnemy contact and identified enemy projectiles qualify; DoT and self-damage do not. A mark applied by a hit cannot provide healing for that same hit.",
-      "descriptionJa": "敵からのダメージ命中を10回受けるごとに、近くの敵へDeliciousを4秒付与。Rank 1/2/3/MASTER：装着者またはワームの各節の周囲1/2/3/4タイル。\n既にDeliciousの敵からダメージを受けて生存すると、Body適性0/1/2/3で回復補正前に1/2/3/4 HP回復。\n敵の接触と発生元を特定できる敵弾が対象。DoTと自傷は対象外。発動時に新しく付与した印はその被弾では回復しない。"
+      "descriptionJa": "敵の攻撃でダメージを受けるたびに数え、10回ごとに近くの敵にDeliciousの印を4秒間付ける。範囲は装備者またはいずれかのワームの体節を中心に、Rank 1/2/3/MASTERで半径1/2/3/4タイル。\nすでにDeliciousが付いた敵からダメージを受けて生き残ると、Body適性0/1/2/3で1/2/3/4HP回復する。回復補正はこの量に適用する。\n敵の接触攻撃と、敵が発射したと識別できる飛び道具が対象。継続ダメージと自傷ダメージは対象外。攻撃を受けたときに新たに付けた印は、その攻撃での回復には使えない。"
     },
     {
       "id": "predatory_feeding",
@@ -2924,7 +2924,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Larva interval = 4 / Rank seconds\nExtra damage taken per hit during Feeding = 2 + 3 × Grade",
       "description": "Creates 1 Antlion Larva Token every 4 / Rank seconds, up to 2. The first summon occurs after a full interval.\nLarvae have wearer maximum HP / 20 HP, rounded down to at least 1, 12 ATK and 0 DEF. They follow Command orders but inherit no Factors.\nAn allied Token dying at 0 HP doubles the wearer's supported attack damage and adds 2 + 3 × the wearer's Grade to damage taken per hit, including hits on worm segments. DoT, Binding and Frozen Death are not doubled.\nAnomaly aptitude (0/1/2/3): lasts 1.5/2/2.5/3 seconds. Further Token deaths refresh the duration without stacking the effect.\nDismissal, expiry and cleanup do not trigger feeding. Parent defeat or Factor removal dismisses its Larvae.",
-      "descriptionJa": "4÷Rank秒ごとにAntlion Larva Tokenを1体、最大2体まで生成。初回も1周期待つ。\n幼虫のHPは装着者最大HP÷20を切り捨て最低1、ATK 12、DEF 0。Commandの指令に従うが因子は継承しない。\n味方TokenがHP 0で死亡すると、装着者の対応攻撃ダメージが2倍になり、ワームの節を含む被弾1回につき、装着者の被ダメージが 2 + 3 × 装着者のGrade 増加する。DoT、Binding、Frozen Deathは2倍にならない。\nAnomaly適性0/1/2/3：1.5/2/2.5/3秒持続。追加の死亡で加算せず更新。\n送還、時間切れ、後片付けでは発動しない。親の敗北・因子取り外しで幼虫は送還される。"
+      "descriptionJa": "4÷Rank秒ごとにAntlion Larvaトークンを1体出す。上限は2体。初回も間隔が経過してから召喚する。\n幼体のHPは装備者の最大HP÷20を切り捨てた値で、最低1。ATKは12、DEFは0。Commandの指令に従い、因子は継承しない。\n味方トークンがHP 0で死亡すると、装備者の対応する攻撃ダメージが2倍になり、攻撃を受けたときのダメージに1回につき「2+3×装備者のGrade」を加える。ワームの体節への命中も含む。継続ダメージ、Binding、Frozen Deathのダメージは2倍にならない。\n持続時間はAnomaly適性0/1/2/3で1.5/2/2.5/3秒。他のトークンが死亡すると持続時間が更新され、効果は重複しない。\n召喚解除、時間切れ、後処理による消失では発動しない。親が倒れるか因子が外れると、その親の幼体を召喚解除する。"
     },
     {
       "id": "purple_venom",
@@ -2938,7 +2938,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Maximum recipients per order = Rank\nBase duration = 3 / 4 / 6 / 8 seconds by Tactics aptitude",
       "description": "On detecting an enemy, immediately sends Viral Orders to up to Rank randomly chosen recipients, then repeats every 12 seconds while detection continues.\nEligible recipients include the wearer, the owner's Team Companions, and their Tokens at any distance.\nTactics aptitude (0/1/2/3): orders last 3/4/6/8 seconds, applying Poisoned and granting +8 DEF. Poison immunity does not block the benefits.\nDuring an order, damaging body, Yo-Yo, ordinary projectile and Flesh Chunk hits inflict Acid Venom for 2 seconds. Other Factor shots and DoT do not trigger it.\nOrders refresh without stacking or shortening duration. Cleansed Poisoned is not reapplied during the same order.\nDelivered orders survive issuer defeat or removal, but end on recipient defeat.",
-      "descriptionJa": "敵の検知時、Rankを上限に無作為に選んだ対象へViral Orderを即座に送り、検知が続く間12秒ごとに繰り返す。\n対象は装着者、同じ所有者のチームコンパニオンとそのToken。距離制限なし。\nTactics適性0/1/2/3：指令は3/4/6/8秒持続し、Poisonedを付与してDEF+8。毒耐性があっても恩恵は受ける。\n指令中、ダメージを与える本体、ヨーヨー、通常弾、Flesh ChunkはAcid Venomを2秒付与。他の因子弾とDoTでは発動しない。\n指令は加算せず更新し、持続を短縮しない。同じ指令の途中でPoisonedを解除しても再付与しない。\n付与済み指令は発行者の敗北・取り外し後も残り、対象が敗北すると終了。"
+      "descriptionJa": "敵を検知するとすぐに、無作為に選んだ最大Rank体の対象にViral Orderを出す。検知が続く間は12秒ごとに繰り返す。\n装備者自身、所有者のチームコンパニオン、それらのトークンが対象になる。距離制限はない。\n指令はTactics適性0/1/2/3で3/4/6/8秒間持続し、毒とDEF +8を付与する。毒耐性でボーナスは無効にならない。\n指令中は本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中してダメージを与えると、猛毒を2秒間付与する。他の因子による射撃や継続ダメージでは発動しない。\n指令を再度付与すると持続時間が更新され、重複せず、残り時間も短縮されない。毒を解除しても、同じ指令の間は再付与されない。\n指令を出した装備者が倒れるか因子が外れても、付与した指令は残る。指令を受けた対象が倒れると終了する。"
     },
     {
       "id": "quick_to_anger",
@@ -2952,7 +2952,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "First base Rage decay interval = 5 / 7.5 / 10 / 12.5 seconds by Tactics aptitude",
       "description": "Every 5/4/3/3 attack actions grants 2 rage stacks (Tactics aptitude 0/1/2/3), up to 6. An action that hits multiple times or fires multiple shots counts once.\nWhile raging, Rank 1/2/3/MASTER multiplies attack cooldowns and animations by 0.85/0.80/0.75/0.70 and adds 5/7/9/12% damage before wearer ATK bonuses, rounded up to at least +1.\nIncoming hits gain flat damage equal to 5/4/3/2% of Grade-scaled ATK before Factor bonuses. ATK-based Factor attacks do not receive the outgoing bonus twice.\nTactics aptitude (0/1/2/3): the first stack expires after 5/7.5/10/12.5 seconds. Later decay intervals divide this by 2, 3, 4...\nAdditional stacks prolong rage without increasing its strength. Adding stacks does not restart decay.",
-      "descriptionJa": "Tactics適性0/1/2/3で攻撃動作5/4/3/3回ごとに怒りを2スタック得る。上限6。多段攻撃・複数射撃も1動作として数える。\n怒り中、Rank 1/2/3/MASTERで攻撃クールダウンとアニメーションを0.85/0.80/0.75/0.70倍にし、装着者ATKボーナス前にダメージを5/7/9/12%追加。切り上げ最低+1。\n被命中には因子ボーナス前のGrade補正済みATKの5/4/3/2%に等しい固定ダメージが追加される。ATK基準の因子攻撃に攻撃側ボーナスは二重適用しない。\nTactics適性0/1/2/3：最初のスタックは5/7.5/10/12.5秒後に消失。その後の減衰間隔はこの値を2、3、4…で割る。\nスタックは怒りの強さではなく持続を延ばす。追加しても減衰は再開始しない。"
+      "descriptionJa": "Tactics適性0/1/2/3で攻撃動作5/4/3/3回ごとに、激怒を2スタック付与する。上限は6。複数回命中する動作や複数発撃つ動作も1回と数える。\n激怒中はRank 1/2/3/MASTERに応じて、攻撃のクールダウンとアニメーションの時間が0.85/0.80/0.75/0.70倍になる。装備者のATKボーナスを適用する前にダメージを5/7/9/12%加え、切り上げて最低+1とする。\n攻撃を受けると、Grade補正済みで因子ボーナス適用前のATKの5/4/3/2%に等しい固定ダメージが加わる。ATKを基準とする因子の攻撃に、与ダメージボーナスが二重に適用されることはない。\n最初のスタックはTactics適性0/1/2/3で5/7.5/10/12.5秒後に消える。以降の減衰間隔はこの時間を2、3、4…で割った値。\nスタックが増えると激怒が長くなり、効果の強さは変化しない。スタックを追加しても減衰の計測はリセットされない。"
     },
     {
       "id": "rain",
@@ -2966,7 +2966,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Average base damage = Rank × (1 + Grade at capture / 7.5)",
       "description": "Activates after each base interval of 30 seconds of rain, turning nearby raindrops on the owner's screen into homing projectiles. The timer pauses in dry weather.\nEssence aptitude (0/1/2/3): capture radius 10/15/20/30 tiles.\nTo calculate the average base damage per projectile, divide the wearer's Grade at capture by 7.5, add 1, then multiply by Rank. MASTER counts as Rank 4. A fractional result is randomly rounded to a whole number, and each projectile hits once.\nThe projectiles ignore DEF and can damage the same enemy independently. Invulnerable enemies take no damage.\nAffected by Chanting and Simple Chanting.",
-      "descriptionJa": "基本30秒分の降雨が積算されるたび、所有者の画面内の近くの雨粒を追尾弾に変える。雨が降っていない間は計測を一時停止する。\nEssence 適性0/1/2/3で雨粒を集める半径は10/15/20/30タイル。\n弾1発あたりの平均基礎ダメージは、雨粒を集めた時点の装着者の Grade を7.5で割って1を加え、Rank を掛けた値。MASTER は Rank 4 とする。端数は確率で整数に丸め、各弾は1回だけ命中する。\n弾は DEF を無視し、先に当たった弾によって同じ敵への他の弾の命中が妨げられることはない。無敵の敵にはダメージを与えない。\nChanting と Simple Chanting の補正を受ける。"
+      "descriptionJa": "雨が降っている時間が基礎間隔の30秒に達するたび、所有者の画面内にある近くの雨粒を誘導する飛び道具に変える。雨が降っていない間は計測を中断する。\n雨粒を捕らえる半径はEssence適性0/1/2/3で10/15/20/30タイル。\n飛び道具1発あたりの平均基礎ダメージは、捕らえた時点の装備者のGradeを7.5で割り、1を加えてからRankを掛けた値。MASTERはRank 4として扱う。小数を含む場合は抽選で整数に丸める。各飛び道具は1回命中する。\n飛び道具はDEFを無視し、同じ敵にそれぞれダメージを与えられる。無敵の敵はダメージを受けない。\nChantingとSimple Chantingの影響を受ける。"
     },
     {
       "id": "rampage",
@@ -2980,7 +2980,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Charge strike base damage = floor(ATK × Rank / 2 + 8)",
       "description": "Starts a charge when the wearer targets an enemy or lands a direct body hit. Approach speed increases to 2.5× over 1.5 seconds.\nThe first damaging body hit replaces its base damage with current ATK × Rank / 2 + 8, rounded down. Yo-Yo hits can trigger this effect on supported bodies; ordinary projectiles cannot.\nThe charge ends after a damaging body hit or 3 seconds. If the charge runs out of time, the speed bonus fades over 1 second. Hookshots can be used during the charge; a hook hit deals 1.5 times normal Rampage strike damage.\nAn expanding impact wave hits each enemy once for 40% of the Rampage strike's damage.\nThe charge attack deals 3 times its normal knockback. The wearer receives twice as much knockback while charging.\nCooldown after the charge ends depends on Technique aptitude (0/1/2/3: 12/10/8/6 seconds).\nRequires a Ground Fighter/Hopper, Flying Chaser, Swimmer, Crawler, Worm or Vine body.",
-      "descriptionJa": "敵を狙うか本体の直接攻撃を命中させると突進開始。接近速度が1.5秒かけて2.5倍まで上昇。\n最初にダメージを与えた本体命中の基礎ダメージを現在ATK×Rank÷2+8に置き換え、切り捨てる。対応身体ではヨーヨーでも発動し、通常弾では発動しない。\nダメージを与える本体命中か3秒経過で突進終了。時間切れ時は速度ボーナスが1秒かけて消える。突進中もフックを使用でき、フック命中は通常のRampage攻撃の1.5倍ダメージ。\n衝撃波が広がり、各敵にRampage攻撃の40%のダメージを1回与える。\n突進攻撃のノックバックは通常の3倍、突進中に受けるノックバックは2倍。\n終了後のクールダウンはTechnique適性0/1/2/3で12/10/8/6秒。\nGround Fighter/Hopper、Flying Chaser、Swimmer、Crawler、Worm、Vineの身体が必要。"
+      "descriptionJa": "装備者が敵を狙うか、直接の本体攻撃を当てると突進が始まる。接近速度は1.5秒かけて2.5倍になる。\nダメージを与えた最初の本体攻撃の基礎ダメージが、現在のATK×Rank÷2+8を切り捨てた値に置き換わる。対応する本体ではヨーヨーの命中でも発動できる。通常の飛び道具では発動しない。\n突進は本体攻撃が命中してダメージを与えるか、3秒経過すると終了する。時間切れの場合は速度ボーナスが1秒かけて消える。突進中はHookshotを使用でき、フックが命中すると通常のRampageの一撃の1.5倍のダメージを与える。\n広がる衝撃波が敵ごとに1回命中し、Rampageの一撃の40%のダメージを与える。\n突進攻撃のノックバックは通常の3倍。突進中に装備者が受けるノックバックは2倍。\n突進終了後のクールダウンはTechnique適性0/1/2/3で12/10/8/6秒。\n本体がGround Fighter/Hopper、Flying Chaser、Swimmer、Crawler、Worm、Vineのいずれかである必要がある。"
     },
     {
       "id": "rank_and_file",
@@ -2994,7 +2994,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "ATK or DEF bonus per matching specialty = 2 / 3 / 4 / 6 by Tactics aptitude",
       "description": "Other living Companions in the owner's Team grant specialist bonuses to the wearer. Each specialty counts once. The wearer, its shared Double partner, Direct Companions, Kin, and Tokens do not grant these bonuses.\nRank 1+: Weapon Master grants ATK +2/3/4/6 and Archer grants DEF +2/3/4/6 at the wearer's Tactics aptitude 0/1/2/3.\nRank 2+: Sleight of Hand grants movement speed +5/10/15/20% by Tactics aptitude; hoppers gain jump speed instead.\nRank 3+: Simple Chanting grants +6 final power to Essence direct damage and healing, excluding DoT and other support effects.\nMASTER: Scout grants 2 Observation stacks for 4 seconds on detection, repeating every 8 seconds against the same target. Uses shared Observation and Perceived rules without counting as another Scout.\nBonuses are cumulative and use the wearer's Rank and aptitude, independent of the specialists' Rank or aptitude.",
-      "descriptionJa": "所有者のチームで生存している他のコンパニオンが専門因子を持つと、装着者に対応する効果が付く。専門因子の種類ごとに1回だけ適用される。装着者自身、同じ Double の相方、直接召喚されたコンパニオン、Kin、Token は効果を供給しない。\nRank 1以上では、装着者の Tactics 適性0/1/2/3で Weapon Master が ATK +2/3/4/6、Archer が DEF +2/3/4/6を与える。\nRank 2以上では Sleight of Hand が同じ適性順に移動速度を5/10/15/20%上げる。跳ねて移動する実体ではジャンプ速度が上がる。\nRank 3以上では Simple Chanting により、Essence の直接ダメージと回復の最終威力が6増える。継続ダメージやその他の支援は対象外。\nMASTER では Scout により敵を探知したときに Observation を2スタック、4秒間付与し、同じ敵には8秒ごとに再付与する。Observation と Perceived の共通ルールに従い、Scout の装着者数には加算しない。\n効果は累積し、専門因子を持つ側の値にかかわらず、この因子の装着者の Rank と適性で決まる。"
+      "descriptionJa": "所有者のチーム内の他の生存コンパニオンから、装備者が専門分野ごとのボーナスを得る。同じ専門分野は1回のみ数える。装備者自身、因子を共有するDoubleの相方、Directコンパニオン、Kin、トークンからはボーナスを得ない。\nRank 1以上では、装備者のTactics適性0/1/2/3でWeapon MasterからATK +2/3/4/6、ArcherからDEF +2/3/4/6を得る。\nRank 2以上では、Sleight of HandからTactics適性に応じて移動速度+5/10/15/20%を得る。Hopperではジャンプ速度に適用する。\nRank 3以上では、Simple ChantingからEssenceの直接ダメージと回復の最終威力に+6を得る。継続ダメージと他の支援効果は対象外。\nMASTERでは、Scoutが敵の検知時にObservationを2スタック、4秒間付与する。同じ対象には8秒ごとに繰り返す。共通のObservationとPerceivedの規則を使い、追加のScoutとしては数えない。\n各ボーナスは累積し、専門分野を持つコンパニオンのRankや適性にかかわらず、装備者のRankと適性を使う。"
     },
     {
       "id": "red_heat",
@@ -3008,7 +3008,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Flat hit damage reduction while hot = 2 × Rank\nBase damage per thorn = 4 × Rank",
       "description": "Surviving an enemy hit heats the wearer until a damaging body or Yo-Yo hit bursts the shell. Ordinary projectile hits leave the shell intact.\nWhile hot, Rank 1/2/3/MASTER reduces incoming hit damage by 2/4/6/8 after defense and other reductions, to a minimum of 1. The triggering hit is unchanged.\nThe burst releases 2/3/4/5 homing Seedler Thorns (Technique aptitude 0/1/2/3), each dealing 4/8/12/16 base damage by Rank and ignoring DEF.\nThorns hit once and cannot trigger other Projectile Hit Factors. Archer enhances them except for penetration.\nBursting grants Calm for 8 seconds: ATK -2, DEF +4 and no new heat.",
-      "descriptionJa": "敵の攻撃を受けて生存すると熱を帯び、ダメージを与える本体・ヨーヨー命中で殻が破裂。通常弾では破裂しない。\n熱を帯びている間、Rank 1/2/3/MASTERで防御と他の軽減後の被命中ダメージを2/4/6/8減少、最低1。発動させた被弾は変わらない。\n破裂時にTechnique適性0/1/2/3で追尾するSeedler Thornを2/3/4/5本放つ。各針はRank順に基礎4/8/12/16ダメージでDEFを無視。\n針は1回命中し、他のProjectile Hit因子を発動しない。Archerは貫通以外を強化。\n破裂後は8秒のCalm：ATK-2、DEF+4、新たに熱を得ない。"
+      "descriptionJa": "敵の攻撃を受けて生き残ると、装備者が熱を帯びる。本体の攻撃かヨーヨーが命中してダメージを与えると殻が破裂する。通常の飛び道具が命中しても殻は残る。\n熱を帯びている間、Rank 1/2/3/MASTERで、攻撃を受けたときの防御と他の軽減の適用後のダメージが2/4/6/8減少する。最低1。熱が発生する契機となった攻撃のダメージは変化しない。\n殻の破裂はTechnique適性0/1/2/3に応じて誘導するSeedler Thornを2/3/4/5本放つ。各トゲはRank 1/2/3/MASTERで基礎ダメージ4/8/12/16を与え、DEFを無視する。\nトゲは1回命中する。他の飛び道具命中時に発動する因子は発動しない。貫通を除きArcherで強化される。\n破裂時にCalmを8秒間付与する。ATKが-2、DEFが+4され、新たに熱を帯びなくなる。"
     },
     {
       "id": "revenge",
@@ -3022,7 +3022,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Extra hit damage against Vision = 2 × Revenge stacks",
       "description": "Immediately adds 1 Vision stack to the selected enemy, then repeats every 4 seconds. Vision lasts 8 seconds, reduces DEF by 1 per stack and helps the owner's other Companions prioritize the target.\nSurviving direct damage from a Vision-marked enemy grants 1 Revenge stack for 4 seconds, up to Rank stacks. Each adds 2 non-DoT damage against Vision-marked enemies.\nAt 4 stacks, consumes all Revenge to grant Avenger for 8 seconds: ATK +4, +8 non-DoT damage against Vision-marked enemies, and no new Revenge stacks.\nVision shares its stacks and Observation reaction with Stare. Revenge and Avenger end when the wearer is defeated or the Factor is removed.",
-      "descriptionJa": "選択した敵にVisionを即座に1スタック付与し、その後4秒ごとに繰り返す。Visionは8秒持続し、1スタックごとにDEF-1、所有者の他のコンパニオンがその敵を優先しやすくなる。\nVision状態の敵から直接ダメージを受けて生存するとRevengeを1スタック4秒獲得。上限Rank。各スタックはVision状態の敵へのDoT以外のダメージを2増加。\n4スタックで全Revengeを消費し、8秒のAvengerを付与：ATK+4、Vision状態の敵へのDoT以外のダメージ+8、新しいRevengeを得ない。\nVisionはStareとスタックおよびObservationとの反応を共有。取り外し・敗北でRevengeとAvengerを消去。"
+      "descriptionJa": "選択中の敵にすぐにVisionを1スタック付与し、その後4秒ごとに繰り返す。Visionは8秒間持続し、1スタックにつきDEFを1下げる。所有者の他のコンパニオンがその敵を優先しやすくなる。\nVisionが付いた敵から直接ダメージを受けて生き残ると、Revengeを1スタック、4秒間付与する。上限はRankに等しい。1スタックにつき、Visionが付いた敵への継続ダメージ以外のダメージが2増加する。\n4スタックに達するとRevengeをすべて消費し、Avengerを8秒間付与する。ATK +4。Visionが付いた敵への継続ダメージ以外のダメージが8増加し、新たにRevengeを得られなくなる。\nVisionのスタックとObservationとの反応はStareと共有する。装備者が倒れるか因子が外れるとRevengeとAvengerは終了する。"
     },
     {
       "id": "ruts",
@@ -3036,7 +3036,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Hit budget = 8 × Rank\nDEF ignored = 25% × Rank",
       "description": "On detecting an enemy, transforms into an invulnerable Iron Piranha Token locked to that target, using ATK captured at transformation.\nRank 1/2/3/MASTER: ignores 25/50/75/100% of DEF and starts with 8/16/24/32 damaging hits. Strikes every 14 ticks while attached; temporary invulnerability pauses damage.\nReturns with preserved HP when its hits run out or the target disappears. The form remains locked to its original target without a time or range limit.\nReturn cooldown at Anomaly aptitude 0/1/2/3: 25/20/10/7.5 seconds. Removal ends the form and starts cooldown; transfer, resummoning and reload cannot bypass it.\nTransformation pauses the original body's attacks, Factor timers and healing. Maximum 2 Team forms per owner; Direct forms have no shared limit. Caster Soul and Bloodstained waiting bodies cannot transform.",
-      "descriptionJa": "敵を検知すると、変身時のATKを使い、その敵に固定された無敵のIron Piranha Tokenに変身。\nRank 1/2/3/MASTER：DEFの25/50/75/100%を無視し、ダメージを与える命中回数8/16/24/32で開始。張り付き中は14 tickごとに攻撃し、一時無敵中はダメージを停止。\n命中回数を使い切るか対象が消えるとHPを維持して戻る。対象変更はできず、持続時間・距離制限なし。\n復帰後のクールダウンはAnomaly適性0/1/2/3で25/20/10/7.5秒。取り外しでも変身を終了してクールダウン開始。移し替え、再召喚、再読み込みでは回避できない。\n変身中は元の身体の攻撃、因子タイマー、回復を停止。所有者ごとにチーム形態は最大2体、Direct形態に共有上限なし。Caster SoulとBloodstained待機中の身体は変身できない。"
+      "descriptionJa": "敵を検知すると、無敵のIron Piranhaトークンに変身してその敵だけを狙う。変身時点のATKを使う。\nRank 1/2/3/MASTERでDEFの25/50/75/100%を無視し、ダメージを与えられる残り命中回数は8/16/24/32回から始まる。取り付いている間は14ティックごとに攻撃する。対象の一時的な無敵中はダメージが発生しない。\n残り命中回数がなくなるか対象が消失すると、HPを維持したまま元に戻る。変身中は時間や距離にかかわらず、最初の対象だけを狙う。\n元に戻った後のクールダウンはAnomaly適性0/1/2/3で25/20/10/7.5秒。因子を外すと変身が終了し、クールダウンが始まる。移し替え、再召喚、再読み込みでもクールダウンを回避できない。\n変身中は元の本体の攻撃、因子のタイマー、回復が中断する。チームでの変身は所有者あたり最大2体。Directでの変身に共有上限はない。Caster SoulとBloodstainedの待機中の本体は変身できない。"
     },
     {
       "id": "sand_dust",
@@ -3050,7 +3050,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Movement speed reduction = 4% × Rank",
       "description": "Damaging ordinary projectile and Flesh Chunk hits scatter sand for 0.6 seconds. Enemies touching the sand are slowed; terrain blocks the particles.\nRank 1/2/3/MASTER: movement speed -4/8/12/16%. Slow lasts 1/1.5/2/3 seconds after the last touch at Tactics aptitude 0/1/2/3.\nFurther contact resets the duration at the original strength. Multiple clouds do not stack.\nBody hits, Yo-Yo and other Factor projectiles do not activate this effect. Scattered sand and applied Slow persist after removal.",
-      "descriptionJa": "ダメージを与える通常弾とFlesh Chunkの命中で0.6秒間砂を散らす。砂に触れた敵を減速し、粒子は地形に遮られる。\nRank 1/2/3/MASTER：移動速度-4/8/12/16%。最後の接触後、Tactics適性0/1/2/3で1/1.5/2/3秒持続。\n再接触で初回の強さを維持したまま残り時間を置き換える。複数の砂雲は重複しない。\n本体、ヨーヨー、他の因子弾では発動しない。散った砂と付与済みSlowは取り外し後も残る。"
+      "descriptionJa": "通常の飛び道具やFlesh Chunkが命中してダメージを与えると、砂を0.6秒間まく。砂に触れた敵の動きが遅くなる。砂の粒は地形に遮られる。\nRank 1/2/3/MASTERで移動速度への補正は-4/8/12/16%。減速は最後に触れてからTactics適性0/1/2/3で1/1.5/2/3秒間持続する。\n再び触れると元の強さのまま持続時間がリセットされる。砂の雲が複数あっても重複しない。\n本体の攻撃、ヨーヨー、他の因子の飛び道具では発動しない。まかれた砂と付与済みのSlowは因子を外しても残る。"
     },
     {
       "id": "sandpit",
@@ -3064,7 +3064,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Stat bonus = floor(base bonus × Rank × Body aptitude coefficient)",
       "description": "While the owner is in a desert or underground desert, grants maximum HP +12, ATK +3 and DEF +2, each multiplied by Rank and Body aptitude coefficient (0/1/2/3: 0.66/1/1.33/1.66), rounded down.\nIncreasing maximum HP does not heal. The bonuses end when the owner leaves the desert or underground desert.",
-      "descriptionJa": "所有者が砂漠または地下砂漠にいる間、最大HP+12、ATK+3、DEF+2を付与。それぞれRankとBody適性係数（0/1/2/3で0.66/1/1.33/1.66）を掛けて切り捨てる。\n最大HP増加では回復しない。所有者が離れるとボーナス終了。"
+      "descriptionJa": "所有者が砂漠または地下砂漠にいる間、最大HP +12、ATK +3、DEF +2。それぞれの増加量にRankとBody適性の係数を掛け、切り捨てる。適性0/1/2/3の係数は0.66/1/1.33/1.66。\n最大HPの増加でHPは回復しない。所有者が砂漠または地下砂漠から出るとボーナスは終了する。"
     },
     {
       "id": "scavenger",
@@ -3078,7 +3078,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base maggot chance = 33% + 11% × Body aptitude",
       "description": "Damaging body hits, including Yo-Yo, can release 1-3 plague-bearing maggots. Body aptitude (0/1/2/3): 33/44/55/66% chance per hit, with no extra cooldown.\nEach maggot carries infection stacks equal to current ATK at release. Up to 6 can be active per body. Pestilence adds its Rank-based capacity to this shared limit. The wearer's active Maggot Manipulation larvae count toward Scavenger's 6 slots.\nMaggots release Pestilence within 6 tiles on death or after 5 seconds and persist after removal or wearer defeat.\nNon-DoT damage against enemies with active Pestilence gains +2/4/6/8 by Rank after defense, without consuming stacks.\nAffected by Weapon Master.",
-      "descriptionJa": "ダメージを与える本体命中（ヨーヨー含む）で疫病を持つウジを1～3体放つことがある。Body適性0/1/2/3：命中ごとに33/44/55/66%、追加クールダウンなし。\n各ウジは放出時の現在ATKと同数の感染スタックを持つ。身体ごとに最大6体で、PestilenceはRankに基づく容量を共有上限へ追加する。装着者の Maggot Manipulation で生存中のウジも、Scavenger の6枠に含まれる。\nウジは死亡時または5秒後に6タイル以内へPestilenceを放ち、取り外し・装着者敗北後も残る。\nPestilenceが有効な敵へのDoT以外のダメージは防御後にRank 1/2/3/MASTERで+2/4/6/8。スタックは消費しない。\nWeapon Masterの影響を受ける。"
+      "descriptionJa": "ヨーヨーを含む本体の攻撃が命中してダメージを与えると、疫病を持つウジを1-3体放つ場合がある。命中ごとの確率はBody適性0/1/2/3で33/44/55/66%。追加のクールダウンはない。\n各ウジの感染スタックは放った時点の現在のATKに等しい。本体1体につき最大6体が同時に存在できる。PestilenceはRankに応じた上限をこの共有上限に加える。装備者のMaggot Manipulationで出た幼体も、存在している間はScavengerの6枠に数える。\nウジは死亡時または5秒後に6タイル以内へPestilenceを広げる。因子が外れるか装備者が倒れてもウジは残る。\nPestilenceが有効な敵に与える継続ダメージ以外のダメージは、防御適用後にRank 1/2/3/MASTERで+2/4/6/8される。スタックは消費しない。\nWeapon Masterの影響を受ける。"
     },
     {
       "id": "scout",
@@ -3092,7 +3092,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Observation stacks applied = Rank",
       "description": "Applies Observation stacks equal to Rank upon detecting an enemy and every 8 seconds while targeting that enemy.\nTactics aptitude (0/1/2/3): duration 2/3/4/6 seconds. Shared cap: 8 stacks per enemy; reapplication cannot shorten duration.\nObserved enemies deal 3 less damage per living, summoned wearer worldwide, up to 6 less damage.\nAt 8 Observation stacks, or when Observation meets Vision from Stare or Revenge, the enemy becomes Perceived for 8 seconds. This clears Observation and Vision, reduces the enemy's outgoing hit damage by 8, and lowers its DEF by 6.\nPerceived cannot be refreshed and blocks Observation and Stare until it expires.\nDamage reduction applies before defense to enemy contact attacks and their projectiles.",
-      "descriptionJa": "敵を探知したときに Rank と同数の Observation を即座に付与し、同じ敵を狙っている間は8秒ごとに再付与する。\nTactics 適性0/1/2/3で持続は2/3/4/6秒。敵ごとの共有上限は8スタック。再付与で残り時間は短くならない。\nObservation が付いた敵の与ダメージは、ワールド内で召喚中かつ生存する Scout の装着者1体につき3、最大6減る。\nObservation が8に達するか、Stare や Revenge の Vision と重なると、敵は8秒間 Perceived になる。Observation と Vision は消え、敵の攻撃による与ダメージが8、DEF が6低下する。\nPerceived の持続時間は更新できず、効果中は Observation と Stare の付与を防ぐ。与ダメージの軽減は敵の接触と飛び道具に対して、DEF の適用前に働く。"
+      "descriptionJa": "敵を検知したときと、その敵を狙っている間の8秒ごとに、Rankに等しい数のObservationスタックを付与する。\n持続時間はTactics適性0/1/2/3で2/3/4/6秒。共有上限は敵1体につき8スタック。再付与で持続時間が短くなることはない。\nObservationが付いた敵の与ダメージは、ワールド内で召喚中かつ生存している装備者1体につき3減少する。減少量は最大6。\nObservationが8スタックに達するか、StareまたはRevengeによるVisionと重なると、敵にPerceivedを8秒間付与する。ObservationとVisionが解除され、敵の攻撃命中時の与ダメージが8、DEFが6減少する。\nPerceivedの持続時間は更新できず、終了までObservationとStareを防ぐ。\nダメージ軽減は、敵の接触攻撃とその敵の飛び道具に対して、防御の適用前に働く。"
     },
     {
       "id": "sharkron_form",
@@ -3106,7 +3106,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "New baseline stat = floor(original baseline stat × (1 + Rank / 4))",
       "description": "Transforms the wearer into a flying Sharkron on summon or respawn. Installing while summoned takes effect at the next spawn.\nIncreases base stats with Rank. Movement speed is halved in water.\nWhile transformed, time-triggered Factor abilities are unavailable and other Factor aptitudes change according to the original Body aptitude.\nRemoving the Factor restores the wearer's original form without healing it.",
-      "descriptionJa": "召喚・復帰時に装着者を飛行するSharkronに変身。召喚中の装着は次の出現時に適用。\nRankに応じて基礎ステータスを増加。水中では移動速度が半減。\n変身中は時間発動型因子を使用できず、元のBody適性に応じて他の因子適性が変化。\n取り外しで回復せず元の形態へ戻る。"
+      "descriptionJa": "召喚または復活時に、装備者が飛行するSharkronに変身する。召喚中に装備した場合は、次に装備者が出現するときに変身する。\nRankに応じて基礎能力値が増加する。水中では移動速度が半分になる。\n変身中は時間経過で発動する因子能力を使用できない。他の因子の適性は元のBody適性に応じて変化する。\n因子を外すと装備者は元の形態に戻る。HPは回復しない。"
     },
     {
       "id": "shimmer_flux",
@@ -3120,7 +3120,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Summon chance = 13% / 25% / 33% / 50% by Kin aptitude",
       "description": "While the wearer lives, enemy deaths anywhere can summon Shimmer Slime Tokens, regardless of who defeats the enemy.\nKin aptitude (0/1/2/3): 13/25/33/50% chance. Segments and boss limbs grant no additional rolls. Double bodies sharing a Factor roll once per death.\nLimit: Rank Tokens per source and 8 per owner's Team. Direct summons have no shared cap.\nTokens have 66 HP and 0 DEF, and hop and throw gelatin balls for 6 × spawn Rank base damage. They follow Command orders but inherit no Factors.\nExisting Tokens retain their spawn Rank. Lowering Rank limits new summons; parent defeat, disappearance or Factor removal dismisses them.",
-      "descriptionJa": "装着者の生存中、ワールド内で敵が倒れると、とどめを刺した者を問わず Shimmer Slime Token を召喚することがある。\nKin 適性0/1/2/3で確率は13/25/33/50%。ワームの節やボスの部位で抽選は増えず、同じ因子を共有する Double は討伐ごとに1回だけ抽選する。\n上限は召喚元ごとに Rank 体、所有者のチーム全体で8体。直接召喚には共有上限がない。\nToken は66 HP、0 DEFで、跳ねて移動し、召喚時の Rank × 6 の基礎ダメージを持つゼリー弾を放つ。指揮命令に従うが、因子は継承しない。\n召喚済みの Token は召喚時の Rank を維持する。Rank を下げると新規召喚が制限される。親が倒れる、消滅する、または因子を外すと Token は消える。"
+      "descriptionJa": "装備者が生存していると、誰が倒したかにかかわらず、どこかで敵が死亡したときにShimmer Slimeトークンが召喚される場合がある。\n確率はKin適性0/1/2/3で13/25/33/50%。体節やボスの部位で追加の抽選は行わない。同じ因子を共有するDoubleの本体は、敵が死亡するごとに1回抽選する。\n上限は発生源につきRank体、所有者のチームにつき8体。Direct召喚には共有上限がない。\nトークンはHP 66、DEF 0。跳ねて移動し、出現時のRank×6の基礎ダメージを与えるゼラチンの球を投げる。Commandの指令に従い、因子は継承しない。\n出現済みのトークンは出現時のRankを保持する。Rankを下げると以降の召喚が制限される。親が倒れる、消失する、または因子を外すとトークンを召喚解除する。"
     },
     {
       "id": "simple_chanting",
@@ -3134,7 +3134,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "New interval = ceil(previous interval × (1 − Rank / 10))",
       "description": "Shortens activation cycles of Meteor, Needle, Fresh Green Breeze, Bubble Shield, Moisture, Icicle, Flame, Cold, Ice Guardian, Rain and Eightfold Frost on the wearer.\nRank 1/2/3/MASTER: intervals become 90/80/70/60% of their length, rounded up to a whole tick. When Chanting also affects the cycle, apply Simple Chanting after Chanting. Cycles already in progress keep their existing interval.\nReduces direct attack power of Meteor, Needle, Icicle, Flame, Blood Tears, Thunderbolt, Lightning Strike, Frozen Death and Eightfold Frost to 25/33/50/75% at Tactics aptitude 0/1/2/3.\nIncludes MASTER Flame explosions. Rain and Ice Guardian damage, DoT, healing, shields and other support effects are unchanged.",
-      "descriptionJa": "装着者の Meteor、Needle、Fresh Green Breeze、Bubble Shield、Moisture、Icicle、Flame、Cold、Ice Guardian、Rain、Eightfold Frost の発動間隔を短縮する。\nRank 1/2/3/MASTER で発動間隔が90/80/70/60%になり、整数 tick に切り上げる。Chanting も適用される場合は Chanting の計算後に適用する。進行中の周期の長さは変わらない。\nMeteor、Needle、Icicle、Flame、Blood Tears、Thunderbolt、Lightning Strike、Frozen Death、Eightfold Frost の直接攻撃の威力は Tactics 適性0/1/2/3で25/33/50/75%になる。\nMASTER の Flame の爆発も威力低下の対象。Rain と Ice Guardian のダメージ、継続ダメージ、回復、シールド、その他の支援効果は変わらない。"
+      "descriptionJa": "装備者のMeteor、Needle、Fresh Green Breeze、Bubble Shield、Moisture、Icicle、Flame、Cold、Ice Guardian、Rain、Eightfold Frostの発動周期を短縮する。\nRank 1/2/3/MASTERで発動間隔が元の90/80/70/60%になり、整数ティックに切り上げる。Chantingも同じ周期に影響する場合、Chantingの後にSimple Chantingを適用する。進行中の周期には元の間隔を使う。\nTactics適性0/1/2/3でMeteor、Needle、Icicle、Flame、Blood Tears、Thunderbolt、Lightning Strike、Frozen Death、Eightfold Frostの直接攻撃の威力は、Tactics適性順に元の25/33/50/75%になる。\nMASTERのFlameによる爆発も対象になる。RainとIce Guardianのダメージ、継続ダメージ、回復、シールド、他の支援効果は変化しない。"
     },
     {
       "id": "sleight_of_hand",
@@ -3148,7 +3148,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Knife base damage = 6 × Rank × Grade",
       "description": "Increases movement speed by 10/20/25/33% at Tactics aptitude 0/1/2/3. Hoppers gain jump speed instead. Stationary bodies remain stationary.\nThrows an additional knife as soon as the wearer detects an enemy and has a clear shot. Each throw starts a 3-second cooldown. To calculate base damage, multiply 6 by the wearer's Rank and current Grade.\nRank 2+: knives have a 50% chance to inflict Poisoned for 10 seconds.\nChanging targets or removing and re-equipping does not reset the throw cooldown. Knives are enhanced by Archer but do not trigger other attack Factors.",
-      "descriptionJa": "Tactics 適性0/1/2/3で移動速度が10/20/25/33%上がる。跳ねて移動する実体はジャンプ速度が上がり、その場から移動しない実体は移動しない。\n敵を探知し射線が通ると、追加のナイフを即座に投げる。投擲ごとに3秒待機する。基礎ダメージは6 × 装着者の Rank × 現在の Grade。\nRank 2以上で、ナイフは50%の確率で10秒間 Poisoned を与える。\n標的の変更や再装着で投擲の待機時間はリセットされない。ナイフは Archer の補正を受けるが、他の攻撃系因子は起動しない。"
+      "descriptionJa": "Tactics適性0/1/2/3で移動速度が10/20/25/33%増加する。Hopperではジャンプ速度に適用する。固定型の本体は移動しない。\n装備者が射線の通る敵を検知すると、すぐに追加のナイフを投げる。投げるたびに3秒のクールダウンが始まる。基礎ダメージは6×装備者のRank×現在のGrade。\nRank 2以上では、ナイフが50%の確率で毒を10秒間付与する。\n対象の切り替えや因子の取り外しと再装備で、投擲のクールダウンはリセットされない。ナイフはArcherで強化される。他の攻撃系因子は発動しない。"
     },
     {
       "id": "snake_bone",
@@ -3162,7 +3162,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "DEF loss = Osteoporosis stacks × Anomaly aptitude coefficient",
       "description": "Damaging body and Yo-Yo hits apply Osteoporosis stacks equal to Rank for 4 seconds. Reapplication refreshes the duration.\nEach stack lowers DEF by 1/2/2/2 (Anomaly aptitude 0/1/2/3). Cap: Rank/Rank/Rank + 2/Rank + 2 stacks. The latest applier sets the shared cap and strength.\nAt aptitude 3, hitting an enemy with Snake Venom consumes both effects for 4 seconds of Necrosis, reducing DEF to at most 8.\nNecrosis cannot be refreshed. Afterward, 24 seconds of Resistance blocks Osteoporosis, Necrosis and new or refreshed Snake Venom. Ordinary Poisoned still works.",
-      "descriptionJa": "ダメージを与える本体・ヨーヨー命中でOsteoporosisをRankスタック4秒付与。再付与で時間を更新。\n1スタックごとのDEF低下はAnomaly適性0/1/2/3で1/2/2/2。上限はRank/Rank/Rank+2/Rank+2スタック。最後に付与した装着者が共有上限と強さを決める。\n適性3ではSnake Venom状態の敵への命中で両方を消費し、4秒間Necrosisを付与してDEFを最大8にする。\nNecrosisは更新できない。その後24秒のResistanceがOsteoporosis、Necrosis、新規・更新のSnake Venomを防ぐ。通常Poisonedは引き続き有効。"
+      "descriptionJa": "本体の攻撃やヨーヨーが命中してダメージを与えると、Rankに等しい数のOsteoporosisスタックを4秒間付与する。再付与で持続時間が更新される。\n1スタックにつき、Anomaly適性0/1/2/3でDEFが1/2/2/2減少する。スタックの上限はそれぞれRank、Rank、Rank+2、Rank+2。最後に付与した装備者が共有上限と効果の強さを決める。\n適性3では、Snake Venomが付いた敵に命中すると両方の効果を消費し、Necrosisを4秒間付与する。DEFが最大8まで低下する。\nNecrosisの持続時間は更新できない。終了後は24秒間のResistanceで、Osteoporosis、Necrosis、Snake Venomの新規付与と更新が無効になる。通常の毒は引き続き有効。"
     },
     {
       "id": "snake_venom",
@@ -3176,7 +3176,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Damage per venom pulse = 2 × Rank",
       "description": "Damaging ordinary projectiles and Flesh Chunk inflict Poisoned for 1 second through poison immunity. If the enemy was already Poisoned, consumes that poison instead and applies venom for 1 second.\nVenom deals 2 × Rank damage every 0.25 seconds, ignoring DEF. Further hits neither refresh the venom nor store poison for later.\nEssence aptitude (0/1/2/3): venom lowers enemy DEF by 0/2/4/4 and increases incoming hit damage by 0/2/4/4. At aptitude 3, a venom kill spreads 1 second of Poisoned within 2 tiles.\nPoison Fangs can extend venom to 2 seconds remaining. Snake Bone's Resistance blocks venom and this extension, but not ordinary Poisoned.",
-      "descriptionJa": "ダメージを与える通常弾とFlesh Chunkは毒耐性を無視してPoisonedを1秒付与。既にPoisonedの敵には代わりにその毒を消費し、毒液を1秒付与。\n毒液は0.25秒ごとに2×RankダメージをDEF無視で与える。追加命中では更新されず、後のために毒も保存しない。\nEssence適性0/1/2/3：毒液は敵DEFを0/2/4/4減少し、被命中ダメージを0/2/4/4増加。適性3では毒液による撃破時、2タイル以内にPoisonedを1秒拡散。\nPoison Fangsは毒液の残りを2秒に延長できる。Snake BoneのResistanceは毒液とこの延長を防ぐが、通常Poisonedは防がない。"
+      "descriptionJa": "通常の飛び道具やFlesh Chunkが命中してダメージを与えると、毒耐性を無視して毒を1秒間付与する。敵がすでに毒の場合は、その毒を消費して代わりにSnake Venomを1秒間付与する。\nSnake Venomは0.25秒ごとにDEFを無視する2×Rankのダメージを与える。その後の命中でSnake Venomの持続時間は更新されず、後で使う毒も蓄積されない。\nEssence適性0/1/2/3で、Snake Venomは敵のDEFを0/2/4/4減らし、敵が攻撃を受けたときのダメージを0/2/4/4増やす。適性3では、Snake Venomで敵を倒すと2タイル以内に毒を1秒間広げる。\nPoison FangsはSnake Venomの残り時間を2秒まで延長できる。Snake BoneのResistanceはSnake Venomとその延長を防ぐ。通常の毒は防がない。"
     },
     {
       "id": "soul_trail",
@@ -3190,7 +3190,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Silhouette base damage = floor(ATK × Anomaly aptitude coefficient)",
       "description": "Leaves a stationary soul silhouette every 2 tiles traveled. Each silhouette lasts 2 seconds and can hit each enemy once. Walls block its damage.\nRank 1/2/3/MASTER: up to 2/4/6/8 silhouettes, replacing the oldest at capacity.\nBase damage = current ATK × Anomaly coefficient (aptitude 0/1/2/3: 0.20/0.40/0.50/0.60), rounded down. Normal enemy defense applies; power below 1 creates none.\nTeleportation leaves no trail. Removal, defeat, dismissal or suppressed attacks clears existing silhouettes.",
-      "descriptionJa": "2タイル移動するごとに、その場に2秒間残る魂の残像を作る。残像1つにつき各敵に1回命中でき、壁がダメージを遮る。\nRank 1/2/3/MASTER で残像の上限は2/4/6/8。上限に達すると最も古い残像が置き換わる。\n基礎ダメージは現在の ATK × Anomaly 係数（適性0/1/2/3で0.20/0.40/0.50/0.60）の端数を切り捨てた値。敵の通常の DEF が適用され、威力が1未満なら残像を作らない。\nテレポートでは残像を作らない。因子を外す、倒れる、召喚が解除される、または攻撃が抑止されると既存の残像も消える。"
+      "descriptionJa": "2タイル移動するたびに、その場にとどまる魂の影を残す。各影は2秒間持続し、敵ごとに1回命中できる。ダメージは壁に遮られる。\n影の上限はRank 1/2/3/MASTERで2/4/6/8個。上限に達すると最も古い影を置き換える。\n基礎ダメージは現在のATK×Anomaly係数。Anomaly適性0/1/2/3の係数は0.20/0.40/0.50/0.60。小数点以下を切り捨てる。敵の防御は通常どおり適用される。威力が1未満の場合は影を作らない。\nテレポートでは影を残さない。因子の取り外し、装備者の敗北、召喚解除、攻撃の無効化で既存の影は消える。"
     },
     {
       "id": "spark",
@@ -3204,7 +3204,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base spark damage = max(1, floor(2 × Rank × Body aptitude coefficient × Grade))",
       "description": "Damaging body hits, including Yo-Yo, add defense-ignoring damage and On Fire! for 2 seconds, once per attack action per enemy.\nBase damage = floor(2 × Rank × Body coefficient × current Grade), minimum 1. Body aptitude (0/1/2/3): 0.5/0.75/1/1.25. Fire-immune enemies take half damage and are not ignited.\nMASTER: each successful action gains 1 heat, up to 5. Each action adds its starting heat to damage; at 3+ starting heat, ignition lasts 3 seconds.\nAn action starting at 5 heat consumes all heat on its first successful hit and adds floor(current ATK/4) damage to every enemy hit by that action, without gaining heat.\nHeat persists through misses and clears when the summoned body disappears. Affected by Weapon Master.",
-      "descriptionJa": "ダメージを与える本体攻撃（ヨーヨー含む）は、敵ごと・攻撃動作ごとに1回、DEF無視の追加ダメージと2秒のOn Fire!を付与。\n基礎ダメージ＝2×Rank×Body係数×現在Gradeを切り捨て、最低1。Body適性0/1/2/3：0.5/0.75/1/1.25。炎耐性の敵はダメージ半減で着火しない。\nMASTER：有効な動作ごとに熱を1獲得し最大5。各動作は開始時の熱をダメージへ加え、開始時3以上なら着火が3秒続く。\n熱5で開始した動作は最初の有効命中で熱を全消費し、その動作が当たるすべての敵へ現在ATK÷4を切り捨てたダメージを追加。この動作では熱を得ない。\n熱は自然減衰せず、空振りでも維持。召喚された身体が終了すると消える。Weapon Masterの影響を受ける。"
+      "descriptionJa": "ヨーヨーを含む本体の攻撃が命中してダメージを与えると、防御を無視する追加ダメージを与え、炎上を2秒間付与する。攻撃動作1回につき敵ごとに1回発動する。\n基礎ダメージは2×Rank×Body係数×現在のGradeを切り捨てた値。最低1。Body適性0/1/2/3の係数は0.5/0.75/1/1.25。炎が無効な敵は半分のダメージを受け、燃えない。\nMASTERでは成功した動作ごとに熱を1得る。上限は5。各動作は開始時の熱をダメージに加える。開始時に熱が3以上なら燃焼が3秒間持続する。\n熱5で始めた動作は、最初に命中したときに熱をすべて消費する。その動作が命中したすべての敵に、現在のATK÷4を切り捨てたダメージを加える。その動作では熱を得ない。\n攻撃が外れても熱は残る。召喚された本体が消失すると熱は失われる。Weapon Masterの影響を受ける。"
     },
     {
       "id": "spiderling",
@@ -3218,7 +3218,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Token Hit HP = 3 × Rank",
       "description": "Reduces maximum HP to 66%, rounded down to a minimum of 1.\nSummons a Spider Token for every 33/25/16/12 direct damage from enemy hits the wearer survives (Kin aptitude 0/1/2/3). Excess damage carries over.\nEach Token's ATK equals the individual hit that summoned it. Up to 4 Tokens can be active per wearer. Summons beyond this limit are lost.\nTokens have Hit HP instead of ordinary HP and DEF: Rank × 3 at spawn. Each damaging attack by the Token spends 1 Hit HP. The Token disappears at 0 Hit HP.\nToken hits inflict Poisoned for 3 seconds. Hits against already Poisoned enemies deal +1/2/3/4 damage at the wearer's current Rank 1/2/3/MASTER.\nTokens stay linked to their summoner and can receive Token support effects.",
-      "descriptionJa": "最大HPを66%にし、端数を切り捨てて最低1とする。\n装着者が生き残った敵の攻撃から受けた直接ダメージを蓄積し、Kin 適性0/1/2/3で33/25/16/12ダメージごとに Spider Token を1体召喚する。余ったダメージは次回に持ち越す。\n各 Token の ATK は召喚を起こした一撃のダメージに等しい。装着者1体につき最大4体で、上限を超える分は召喚されない。\nToken には通常のHPと DEF の代わりに、召喚時の Rank × 3 の Hit HP がある。Token 自身が攻撃でダメージを与えるたびに1を消費し、0になると消える。\nToken の攻撃は Poisoned を3秒付与する。すでに Poisoned の敵へのダメージは、装着者の現在の Rank 1/2/3/MASTER で1/2/3/4増える。\nToken は召喚元との関連を維持し、Token 向けの支援を受けられる。"
+      "descriptionJa": "最大HPが66%になる。小数点以下を切り捨て、最低1。\n装備者が敵の攻撃を受けて生き残ったときの直接ダメージが、Kin適性0/1/2/3で33/25/16/12に達するたび、Spiderトークンを1体召喚する。超過したダメージは次回に持ち越す。\n各トークンのATKは、召喚の契機となった1回の攻撃で受けたダメージに等しい。装備者1体につき最大4体まで同時に存在できる。上限を超えた召喚は失われる。\nトークンには通常のHPとDEFの代わりにHit HPがある。出現時のHit HPはRank×3。トークンの攻撃がダメージを与えるたびにHit HPを1消費し、0になると消える。\nトークンの命中は毒を3秒間付与する。すでに毒の敵に命中すると、装備者の現在のRank 1/2/3/MASTERでダメージが+1/2/3/4される。\nトークンは召喚者と結び付いたまま、トークンを対象とする支援効果を受けられる。"
     },
     {
       "id": "spore",
@@ -3232,7 +3232,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Descent per release = 6 − Essence aptitude tiles",
       "description": "Scatters spores every 6/5/4/3 tiles descended (Essence aptitude 0/1/2/3), without needing an enemy. Moving upward or horizontally preserves accumulated descent. Recall and teleportation reset it.\nRank 1/2/3/MASTER: scatters 1/1-2/1-3/1-4 random spores. Each delivers 1-16 random Spore Poison stacks to one enemy, without direct damage or projectile-hit Factor effects.\nSpore Poison shares an additive pool across sources. Every 0.25 seconds, deals stacks / 2 base damage, then reduces stacks to one quarter, rounding down. Adding stacks preserves damage timing.\nATK does not affect stacks. Poison persists after source loss; removal and resummoning reset descent.",
-      "descriptionJa": "敵の有無に関係なく、Essence適性0/1/2/3で6/5/4/3タイル下降するごとに胞子を散布。上昇・水平移動では累積下降距離を維持し、呼び戻し・テレポートではリセット。\nRank 1/2/3/MASTER：無作為に1/1～2/1～3/1～4個の胞子を散布。各胞子は敵1体に無作為な1～16のSpore Poisonを付与し、直接ダメージや投射物命中因子の効果はない。\nSpore Poisonは発生源をまたいでスタックを加算。0.25秒ごとにスタック÷2の基礎ダメージを与え、スタックを4分の1に切り捨てる。追加時もダメージのタイミングを維持。\nATKはスタックに影響しない。毒は発生源の消失後も残り、取り外し・再召喚で下降距離をリセット。"
+      "descriptionJa": "敵の有無にかかわらず、Essence適性0/1/2/3で6/5/4/3タイル下降するごとに胞子をまく。上昇や水平移動では累計下降距離を保持する。呼び戻しとテレポートでリセットする。\nRank 1/2/3/MASTERで無作為に1/1-2/1-3/1-4個の胞子をまく。各胞子は敵1体に、無作為に1-16のSpore Poisonスタックを付与する。直接ダメージを与えず、飛び道具命中時に発動する因子も発動しない。\nSpore Poisonのスタックは発生源間で加算して共有する。0.25秒ごとにスタック数÷2の基礎ダメージを与え、その後スタック数を4分の1に減らして切り捨てる。スタックを追加してもダメージの発生タイミングは変わらない。\nATKはスタック数に影響しない。発生源が消えても毒は残る。因子を外すか再召喚すると累計下降距離がリセットされる。"
     },
     {
       "id": "squid_ink",
@@ -3246,7 +3246,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base debuff duration = 2 / 3 / 4 / 6 seconds by Tactics aptitude",
       "description": "Damaging body, Yo-Yo, ordinary projectile and Flesh Chunk hits apply Oiled. Rank 2 adds Wet, Rank 3 adds Slimed, and MASTER adds ink; effects are cumulative and respect immunity.\nTactics aptitude (0/1/2/3): debuffs last 2/3/4/6 seconds.\nAn inked enemy with the Wet debuff loses 3 DEF. The DEF penalty requires the Wet debuff itself. An inked enemy with Slimed moves 9% slower. The two effects work independently and leave the debuffs active. Multiple sources do not stack either effect.",
-      "descriptionJa": "本体攻撃、ヨーヨー、通常の飛び道具、Flesh Chunk でダメージを与えると Oiled を付与する。Rank 2で Wet、Rank 3で Slimed、MASTER で墨が加わる。効果は累積し、敵の耐性が適用される。\nTactics 適性0/1/2/3でデバフの持続は2/3/4/6秒。\n墨が付いた敵は、Wet デバフがある間は DEF が3低下する。水に触れただけでは発動しない。Slimed が付いている間は移動速度が9%低下する。両効果は個別に働き、元のデバフを消費しない。同じ効果は付与元が複数でも重複しない。"
+      "descriptionJa": "本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中してダメージを与えると、油まみれを付与する。Rank 2で濡れ、Rank 3でスライムまみれ、MASTERでイカ墨を追加する。効果は累積し、耐性は有効。\nデバフの持続時間はTactics適性0/1/2/3で2/3/4/6秒。\nイカ墨が付いた敵は濡れのデバフを受けているとDEFが3減少する。DEFの減少には濡れのデバフ自体が必要。スライムまみれを受けていると移動速度が9%低下する。2つの効果は独立して働き、元のデバフは有効なまま残る。発生源が複数あっても、どちらの効果も重複しない。"
     },
     {
       "id": "stare",
@@ -3260,7 +3260,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Mark cooldown = 8 − 2 × Tactics aptitude seconds",
       "description": "Marks the selected enemy with Vision for 4 seconds. The wearer can mark the first target immediately. After an attempt, waits 8/6/4/2 seconds at Tactics aptitude 0/1/2/3, even if the wearer changes targets.\nApplies Rank stacks, reducing enemy DEF by 1 per stack. Reapplication replaces the stacks and refreshes duration, even from a lower-Rank wearer.\nThe owner's other Companions prefer eligible marked enemies within their normal targeting limits.\nCombining Vision with Scout's Observation consumes both to grant Perceived for 8 seconds: outgoing hit damage -8 before defense and DEF -6. Perceived cannot be refreshed and blocks new Vision and Observation.",
-      "descriptionJa": "選んだ敵に Vision を4秒間付与する。初回は即座に試みることができ、以降は標的を変更しても、試行のたびに Tactics 適性0/1/2/3で8/6/4/2秒待機する。\nRank と同数のスタックを与え、1スタックにつき敵の DEF が1低下する。再付与では、より低い Rank であってもスタックを上書きし、持続時間を更新する。\n所有者の他のコンパニオンは、通常の索敵条件を満たす印付きの敵を優先する。\nScout の Observation と重なると、Vision と Observation を消費して8秒間 Perceived を付与する。敵の攻撃による与ダメージが DEF の適用前に8減り、敵の DEF は6低下する。Perceived は更新できず、効果中は新たな Vision と Observation を防ぐ。"
+      "descriptionJa": "選択中の敵にVisionの印を4秒間付ける。最初の対象にはすぐに印を付けられる。試行後は、対象を切り替えてもTactics適性0/1/2/3で8/6/4/2秒待機する。\nRankに等しい数のスタックを付与し、敵のDEFを1スタックにつき1減らす。再付与では、Rankが低い装備者からの付与でも、スタックを置き換えて持続時間を更新する。\n所有者の他のコンパニオンは、通常の索敵範囲内で攻撃対象になる、印の付いた敵を優先する。\nVisionとScoutのObservationが重なると、両方を消費してPerceivedを8秒間付与する。敵の防御適用前の攻撃命中時の与ダメージが8、DEFが6減少する。持続時間は更新できず、新たなVisionとObservationを防ぐ。"
     },
     {
       "id": "sunlight",
@@ -3274,7 +3274,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Daytime stat bonus = floor(base bonus × Rank × Body aptitude coefficient)",
       "description": "During the day, grants maximum HP +20, ATK +4 and DEF +2, each multiplied by Rank and Body aptitude coefficient (0/1/2/3: 0.5/0.75/1/1.25), rounded down.\nIncreasing maximum HP does not heal. The bonuses end at nightfall or when the Factor is removed.\nKin offspring inherit this passive using the parent's Rank and Body aptitude at birth; Tokens do not.",
-      "descriptionJa": "昼間、最大HP+20、ATK+4、DEF+2を付与し、それぞれにRankとBody適性係数（0/1/2/3で0.5/0.75/1/1.25）を掛けて切り捨てる。\n最大HP増加では回復しない。夜または取り外しでボーナス終了。\nKinの子は誕生時の親のRankとBody適性でこのパッシブを継承。Tokenは継承しない。"
+      "descriptionJa": "昼間は最大HP +20、ATK +4、DEF +2。それぞれの増加量にRankとBody適性の係数を掛け、切り捨てる。適性0/1/2/3の係数は0.5/0.75/1/1.25。\n最大HPの増加でHPは回復しない。ボーナスは日没か因子の取り外しで終了する。\nKinの子は誕生時の親のRankとBody適性でこの常時効果を継承する。トークンは継承しない。"
     },
     {
       "id": "swarm",
@@ -3288,7 +3288,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Bee ATK = 3 × Rank",
       "description": "Creates 1/2/3/5 Bee Tokens at Kin aptitude 0/1/2/3 upon the next spawn or revival.\nBees follow the wearer and attack by contact, with ATK equal to 3 × current Rank. They cannot take enemy damage and have no expiry.\nFlock size changes only at the next spawn or revival. The wearer does not replace missing Bees during combat.\nRemoval, wearer defeat, dismissal or disappearance removes the flock.",
-      "descriptionJa": "次の出現または復活時に、Kin適性0/1/2/3でBee Tokenを1/2/3/5体生成。\n蜂は装着者を追い、現在Rank×3のATKで接触攻撃。敵からダメージを受けず、時間切れもない。\n群れの数が変わるのは次の出現・復活時のみ。戦闘中に失った蜂は補充されない。\n取り外し、装着者の敗北、送還、消失で群れを消す。"
+      "descriptionJa": "次の出現または復活時に、Kin適性0/1/2/3でBeeトークンを1/2/3/5体出す。\nハチは装備者についていき、接触で攻撃する。ATKは現在のRank×3。敵からダメージを受けず、有効期限もない。\n群れの数は次の出現または復活時にのみ変わる。戦闘中にいなくなったハチは補充されない。\n因子を外す、装備者が倒れる、召喚解除する、または消失すると群れは消える。"
     },
     {
       "id": "thunderbolt",
@@ -3302,7 +3302,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Charge gained per tile = ATK × 10% × movement charge multiplier\nCharge cap = ATK × (Rank + 2) × Essence aptitude coefficient",
       "description": "Movement stores charge: every 16 pixels adds current ATK × 0.1, counting at most 16 pixels per tick. Rank 2+ charges 20% faster; MASTER doubles movement charging in rain or water.\nCapacity = current ATK × (Rank + 2) × Essence coefficient (aptitude 0/1/2/3: 0.5/0.75/1/1.25).\nDamaging body, Yo-Yo, ordinary projectile and Flesh Chunk hits spend half the charge as defense-ignoring lightning against an uninsulated enemy.\nChains to nearby visible enemies at 50% power per hop. Enemies struck by lightning resist lightning from all wearers for 3 seconds. Rank 1/2: 160-pixel chain range, stopping at an insulated nearest enemy. Rank 3/MASTER: 240 pixels, skipping insulated enemies.\nMASTER retains 65% power when chaining from wet enemies. Teleportation does not charge; other Factor shots and DoT do not discharge.\nCombines with Lightning Strike into Red Lightning. Both Factors share one charge pool and discharge once per hit. The higher Rank sets the cap and range. Either Factor at MASTER enables the stronger hop from wet enemies.\nWhile fused, every 3 accumulated seconds detecting insulated enemies adds 16 extra charge, up to capacity. Progress pauses while no insulated enemy is detected.",
-      "descriptionJa": "移動16ピクセルごとに現在の ATK × 0.1 の電荷を蓄える。1 tick につき最大16ピクセルまで数える。Rank 2以上では蓄積速度が20%上がり、MASTER では雨天または水中で移動による蓄積速度が倍になる。\n蓄積上限は現在の ATK ×（Rank + 2）× Essence 係数。Essence 適性0/1/2/3で係数は0.5/0.75/1/1.25。\n本体攻撃、ヨーヨー、通常の飛び道具、Flesh Chunk で絶縁状態にない敵にダメージを与えると、電荷の半分を消費し、DEF を無視する雷を放つ。\n雷は射線の通る近くの敵へ連鎖し、移るたびに威力が50%になる。雷を受けた敵は3秒間、全装着者の雷に対して絶縁状態になる。Rank 1/2は160ピクセル以内で連鎖し、最も近い敵が絶縁状態なら止まる。Rank 3/MASTER では範囲が240ピクセルに広がり、絶縁状態の敵を飛ばす。\nMASTER では濡れた敵からの連鎖時に威力の65%を維持する。テレポートでは電荷が増えず、他の因子の弾や継続ダメージでは放電しない。\nLightning Strike と融合して Red Lightning になると電荷を共有し、1回の命中につき1回放電する。高い方の Rank で蓄積上限と連鎖範囲が決まり、どちらかが MASTER なら濡れた敵からの連鎖が強化される。\n融合中は絶縁した敵を探知した累計時間が3秒に達するたび、上限まで電荷を16加える。絶縁した敵を探知していない間は計測を一時停止する。"
+      "descriptionJa": "移動で電荷を蓄える。16ピクセルごとに現在のATK×0.1の電荷を加える。1ティックにつき最大16ピクセルを数える。Rank 2以上では蓄積速度が20%増加し、MASTERでは雨か水中での移動による蓄積量が2倍になる。\n蓄積上限は現在のATK×(Rank+2)×Essence係数。Essence適性0/1/2/3の係数は0.5/0.75/1/1.25。\n絶縁されていない敵に本体の攻撃、ヨーヨー、通常の飛び道具、Flesh Chunkが命中してダメージを与えると、電荷の半分を防御を無視する雷撃として消費する。\n雷撃は近くの射線が通る敵に連鎖し、1回連鎖するごとに威力が50%になる。雷撃を受けた敵は、すべての装備者の雷撃に対する耐性を3秒間得る。Rank 1/2の連鎖範囲は160ピクセルで、最も近い敵が絶縁されていると連鎖が止まる。Rank 3/MASTERでは240ピクセルになり、絶縁中の敵を飛ばす。\nMASTERでは濡れた敵から連鎖するとき、威力の65%を維持する。テレポートで電荷は蓄積しない。他の因子の射撃や継続ダメージでは放電しない。\nLightning Strikeと組み合わせるとRed Lightningになる。両方の因子は電荷を共有し、1回の命中につき1回放電する。高い方のRankで上限と範囲が決まる。どちらかがMASTERなら濡れた敵からの連鎖が強化される。\n融合中、絶縁された敵の検知時間が累計3秒に達するごとに、上限まで追加で16の電荷を蓄える。絶縁された敵を検知していない間は計測を中断する。"
     },
     {
       "id": "tick",
@@ -3316,7 +3316,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Retaliation base damage = floor(actual HP restored × Rank / 4)",
       "description": "When the wearer or an allied Companion receives Factor healing, damages the wearer's current target for 25/50/75/100% of actual HP restored at Rank 1/2/3/MASTER, rounded down before enemy defense.\nAnomaly aptitude (0/1/2/3): multiplies the wearer's own received Factor healing by 0.50/1.00/1.20/1.40.\nNatural regeneration and overhealing cause no damage. Retaliation requires an eligible target and a wearer that can attack. Its damage cannot trigger attack Factors.\nAlso reacts to Ill Omen healing Companions and Tokens worldwide.",
-      "descriptionJa": "装着者または味方コンパニオンが因子による回復を受けると、装着者の現在対象に実回復HPのRank 1/2/3/MASTERで25/50/75/100%のダメージを与え、敵DEF適用前に切り捨てる。\nAnomaly適性0/1/2/3：装着者自身が受ける因子回復を0.50/1.00/1.20/1.40倍。\n自然回復と過剰回復はダメージを生まない。有効な対象と抑制されていない攻撃が必要で、発生ダメージは攻撃因子を発動しない。\nワールド内のコンパニオンとTokenへのIll Omen回復にも反応する。"
+      "descriptionJa": "装備者か味方コンパニオンが因子による回復を受けると、装備者が現在狙っている敵に、実際に回復したHPの25/50/75/100%のダメージをRank 1/2/3/MASTERに応じて与える。敵の防御を適用する前に切り捨てる。\n装備者自身が受ける因子の回復量は、Anomaly適性0/1/2/3で0.50/1.00/1.20/1.40倍になる。\n自然回復や最大HPを超えた回復分はダメージを発生させない。反撃には攻撃可能な装備者と有効な対象が必要。このダメージでは攻撃系因子は発動しない。\nIll Omenによるワールド内のコンパニオンやトークンへの回復にも反応する。"
     },
     {
       "id": "torrential_rain",
@@ -3330,7 +3330,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Pestilence stacks per frog = 4 / max(4, floor(ATK / 4)) / max(4, floor(ATK / 2)) / max(4, floor(ATK / 2)) by Anomaly aptitude",
       "description": "During rain, drops plague frogs after each full interval. Rank 1/2/3/MASTER: 1 per second / 1 per 0.75 seconds / 2 per second / 2 per second.\nFrogs release Pestilence within 6 tiles on enemy contact, death or expiry after 8 seconds. Anomaly aptitude (0/1/2/3): stacks = 4 / max(4, ATK/4) / max(4, ATK/2) / max(4, ATK/2), rounded down. Aptitude 3 also inflicts Poisoned for 4 seconds.\nLimits: 12 natural frogs per wearer, 12 chain frogs worldwide and 40 total. Infected non-boss, non-miniboss enemies dying within 40 tiles of an active wearer create a chain frog, even after their stacks expire.\nMASTER: eligible infected deaths have a 10% chance to redirect drops within 10 tiles for 5 seconds, with a 3-second cooldown. Does not create extra frogs or change world weather.\nRain ending or source loss dismisses frogs without releasing infection. Infections already applied persist after the frogs disappear.",
-      "descriptionJa": "雨天中、各周期を最後まで待って疫病蛙を落とす。Rank 1/2/3/MASTER：毎秒1体／0.75秒に1体／毎秒2体／毎秒2体。\n蛙は敵への接触、死亡、または8秒の時間切れで6タイル以内へPestilenceを放つ。Anomaly適性0/1/2/3：スタック＝4／max(4, ATK÷4)／max(4, ATK÷2)／max(4, ATK÷2)、切り捨て。適性3はPoisonedを4秒追加。\n上限：装着者ごとの自然蛙12体、ワールド内の連鎖蛙12体、合計40体。有効な装着者の40タイル以内で感染した非ボス・非ミニボスが死亡すると、スタック終了後も連鎖蛙を生成。\nMASTER：対象となる感染した敵の死亡時、10%の確率で蛙の落下位置を10タイル以内に5秒間誘導する。クールダウン3秒。追加の蛙を作らず天候も変えない。\n雨の終了・発生源の消失で蛙は感染を放たず消える。既存の感染は残る。"
+      "descriptionJa": "雨が降っている間、毎回、所定の間隔が経過すると疫病を持つカエルを落とす。Rank 1/2/3/MASTERで毎秒1体／0.75秒ごとに1体／毎秒2体／毎秒2体。\nカエルは敵に接触するか、死亡するか、8秒の持続時間が終わると、6タイル以内にPestilenceを広げる。スタック数はAnomaly適性0/1/2/3で4／max(4, ATK÷4)／max(4, ATK÷2)／max(4, ATK÷2)を切り捨てた値。適性3では毒も4秒間付与する。\n自然に落ちるカエルは装備者1体につき12体、連鎖で発生するカエルはワールド全体で12体、全カエルの合計は40体が上限。効果が有効な装備者の40タイル以内で感染した敵が死亡すると、スタックが消えた後でも連鎖でカエルが発生する。ボスとミニボスの死亡は対象外。\nMASTERでは対象となる感染した敵の死亡時、10%の確率で5秒間、自然に落ちるカエルの落下先を敵の死亡地点から10タイル以内に変更する。クールダウンは3秒。追加のカエルは発生せず、ワールドの天候も変化しない。\n雨がやむか発生源を失うとカエルは召喚解除され、感染を広げない。すでに付与した感染はカエルが消えても残る。"
     },
     {
       "id": "vampirism",
@@ -3344,7 +3344,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base heal = max(1, floor(Rank × Body aptitude coefficient)) + floor(0.03 × damage dealt)",
       "description": "Damaging body attacks, including Yo-Yo, heal the wounded wearer with a 0.5-second cooldown. Ordinary projectile hits do not trigger the heal.\nThe base heal is the wearer's Rank multiplied by its Body coefficient, rounded down to a minimum of 1 HP. Then add 3% of the damage actually dealt, rounded down separately. Body aptitude (0/1/2/3): 0.75/1/1.25/2.\nHealing modifiers apply. This self-healing does not activate Dependency.",
-      "descriptionJa": "負傷している装着者がヨーヨーを含む本体攻撃でダメージを与えると、自身を回復する。再発動まで0.5秒。通常の飛び道具は対象外。\n基本回復量は装着者の Rank × Body 係数の端数を切り捨てた値で、最低1 HP。実際に与えたダメージの3%を別に計算し、端数を切り捨ててから加える。Body 適性0/1/2/3で係数は0.75/1/1.25/2。\n他の回復補正が適用される。この自己回復で Dependency は発動しない。"
+      "descriptionJa": "ヨーヨーを含む本体の攻撃が命中してダメージを与えると、HPが減っている装備者を回復する。クールダウンは0.5秒。通常の飛び道具の命中では回復しない。\n基礎回復量は装備者のRank×Body係数を切り捨てた値で、最低1HP。その後、実際に与えたダメージの3%を別に切り捨てて加える。Body適性0/1/2/3の係数は0.75/1/1.25/2。\n回復補正が適用される。この自己回復はDependencyを発動しない。"
     },
     {
       "id": "weapon_master",
@@ -3358,7 +3358,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Extra direct damage = ceil(1.5 × Rank)",
       "description": "Increases the damage or activation chance of specific Body Factors. Ordinary attacks deal their usual damage.\nRank 1/2/3/MASTER: adds 2/3/5/6 damage after defense and damage scaling to Spark, Binding, Flesh Chunk, and bones launched by the wearer's MASTER Big Boned.\nTactics aptitude (0/1/2/3): multiplies Scavenger and Fungal Infection activation chances by 1.10/1.15/1.20/1.33.\nDoes not increase DoT, Token attacks, transformed-body attacks, healing or other stats.",
-      "descriptionJa": "装着者の Body 因子を強化する。通常攻撃のダメージは変わらない。\nSpark、Binding、Flesh Chunk、装着者の MASTER の Big Boned が放つ骨は、DEF とダメージ補正の適用後、Rank 1/2/3/MASTER でダメージが2/3/5/6増える。\nTactics 適性0/1/2/3で、Scavenger と Fungal Infection の発動率を1.10/1.15/1.20/1.33倍する。\n継続ダメージ、Token の攻撃、変身後の実体の攻撃、回復、その他の能力値には適用されない。"
+      "descriptionJa": "特定のBody因子のダメージまたは発動確率を増加させる。通常攻撃のダメージは変化しない。\nRank 1/2/3/MASTERで、防御とダメージ倍率の適用後に、Spark、Binding、Flesh Chunk、装備者のMASTERのBig Bonedが発射する骨のダメージに2/3/5/6を加える。\nTactics適性0/1/2/3で、ScavengerとFungal Infectionの発動確率が1.10/1.15/1.20/1.33倍になる。\n継続ダメージ、トークンの攻撃、変身した本体の攻撃、回復、その他の能力値は増加しない。"
     },
     {
       "id": "yakiniku",
@@ -3372,7 +3372,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Ally base heal = floor(stacks × Body aptitude coefficient)",
       "description": "Heals the wearer for 3 HP every 4 seconds at Rank 1, every 2 seconds at Rank 2, every 1⅓ seconds at Rank 3, and every second at MASTER.\nWhen another same-owner Contract Companion falls from at least 50% HP to below 50%, sacrifices 20% of the wearer's maximum HP, rounded up. This can defeat the wearer even at the stack limit.\nGains stacks equal to HP actually lost, up to Rank × 20. Loses 1 stack every 0.5 seconds.\nThe ally must recover to at least 50% HP before it can trigger this again.\nEvery 4 seconds, heals the other same-owner Contract Companion with the lowest HP percentage without spending stacks.\nMultiply the current stack count by the Body aptitude multiplier (0/1/2/3: 2/2.33/3/3.33), then round down to determine how much HP is restored.",
-      "descriptionJa": "装着者を1回につき3 HP回復する。Rank 1で4秒ごと、Rank 2で2秒ごと、Rank 3で1⅓秒ごと、MASTER で1秒ごとに回復する。\n同じ所有者の他の契約コンパニオンのHPが50%以上から50%未満になると、装着者は最大HPの20%を切り上げた値だけHPを失う。スタックが上限に達していても発動し、装着者が倒れることがある。\n実際に失ったHPと同数のスタックを得る。上限は Rank × 20で、0.5秒ごとに1スタック減る。同じ味方が再び効果を発動させるには、HPがいったん50%以上に戻る必要がある。\n4秒ごとに、同じ所有者の他の契約コンパニオンのうち残りHPの割合が最も低い1体を、スタックを消費せずに回復する。\n回復量は現在のスタック数 × Body 適性係数の端数を切り捨てた値。Body 適性0/1/2/3で係数は2/2.33/3/3.33。"
+      "descriptionJa": "装備者のHPを3回復する。回復間隔はRank 1で4秒、Rank 2で2秒、Rank 3で1⅓秒、MASTERで1秒。\n同じ所有者の他の契約コンパニオンのHPが50%以上から50%未満に下がると、装備者の最大HPの20%を切り上げた値を犠牲にする。スタックが上限でも、この効果で装備者が倒れる場合がある。\n実際に失ったHPと同じ数のスタックを得る。上限はRank×20。0.5秒ごとに1スタック失う。\n同じ味方が再び発動させるには、HPを50%以上まで回復する必要がある。\n4秒ごとに、同じ所有者の他の契約コンパニオンのうち残りHPの割合が最も低い1体を回復する。スタックは消費しない。\n回復量は現在のスタック数×Body適性0/1/2/3の倍率2/2.33/3/3.33を切り捨てた値。"
     },
     {
       "id": "yo_yoyo",
@@ -3386,7 +3386,7 @@ window.WIKI_DATA = {
       "ranks": 4,
       "formula": "Base damage = max(1, floor(ATK × Rank coefficient))",
       "description": "Adds a mid-range yoyo weapon and encourages supported bodies to keep ranged spacing. Technique aptitude 0/1/2/3: reach 5/7/10/15 tiles. Launching the yoyo requires a clear line of sight. Terrain blocks the yoyo.\nBase damage = current ATK ×0.5/0.6/0.7/0.8 at Rank 1/2/3/MASTER, rounded down, minimum 1. Maximum 1 yoyo per body; the same enemy can be hit once every 40 ticks.\nHits count as body hits. Factor activation chances are multiplied by 25/33/50/66% at Technique aptitude 0/1/2/3, including guaranteed effects, with a separate roll for each Factor.\nMASTER: after 4 damaging hits, may launch a Counterweight for half current yoyo base damage, using the same aptitude-based chance. Maximum 1 active Counterweight; failed rolls remain ready. Counterweights cannot trigger attack-hit Factors.\nAffected by Archer. Archers and Hovering Shooters retain their ordinary shots; Casters attack only while materialized.",
-      "descriptionJa": "中距離ヨーヨー武器を追加し、対応身体が遠距離の間合いを保ちやすくする。Technique適性0/1/2/3：射程5/7/10/15タイル。発射には視線が必要で地形に遮られる。\nRank 1/2/3/MASTER：基礎ダメージ＝現在ATK×0.5/0.6/0.7/0.8、切り捨て最低1。身体ごとに最大1個、同じ敵へは40 tickに1回命中。\n命中は本体命中として扱う。確定効果を含む因子の発動確率はTechnique適性0/1/2/3で25/33/50/66%に乗算され、各因子で個別抽選。\nMASTER：ダメージ命中4回後、同じ適性別確率で現在のヨーヨー基礎ダメージの半分のCounterweightを発射することがある。有効なCounterweightは最大1個。抽選失敗後も発射準備を維持し、Counterweightは攻撃命中因子を発動しない。\nArcherの影響を受ける。ArcherとHovering Shooterは通常弾を維持し、Casterは実体化中のみ攻撃する。"
+      "descriptionJa": "中距離用のヨーヨーを追加し、対応する本体が距離を取って戦うようにする。届く距離はTechnique適性0/1/2/3で5/7/10/15タイル。ヨーヨーを飛ばすには射線が通っている必要がある。ヨーヨーは地形に遮られる。\nRank 1/2/3/MASTERでは、基礎ダメージは現在のATK×0.5/0.6/0.7/0.8を切り捨てた値。最低1。本体1体につきヨーヨーは最大1個。同じ敵に命中できるのは40ティックに1回。\n命中は本体攻撃の命中として扱う。確定発動の効果も含め、因子の発動確率はTechnique適性0/1/2/3で元の25/33/50/66%になる。因子ごとに別々に判定する。\nMASTERでは、命中して4回ダメージを与えた後、同じ適性に基づく確率でカウンターウェイトを飛ばす場合がある。ダメージはヨーヨーの現在の基礎ダメージの半分。同時に存在できるカウンターウェイトは最大1個。判定に外れても発動待ちの状態を維持する。カウンターウェイトでは攻撃命中時に発動する因子は発動しない。\nArcherの影響を受ける。Archer型とHovering Shooterは通常の射撃も行う。Casterは実体化している間のみ攻撃する。"
     }
   ]
 };
