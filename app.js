@@ -25,7 +25,7 @@
   function update(){
     content.innerHTML=pageTitle(t('update'))+`
       <details class="update-version" open>
-        <summary class="button"><h2>1.51 <small><time datetime="2026-11-30">${pair("November 30, 2026", "2026年11月30日")}</time></small></h2></summary>
+        <summary class="button"><h2>0.151 <small><time datetime="2026-11-30">${pair("November 30, 2026", "2026年11月30日")}</time></small></h2></summary>
         <h3>${pair("Getting started and Team management", "チュートリアルとチーム管理")}</h3>
         <p>${pair("This update focuses on the path from a first Companion to Team play. It clarifies the next steps through an in-game hint and interface changes, and makes targeted balance adjustments while preserving the core gameplay experience.", "この更新では、最初のコンパニオンの召喚からチーム運用までの導線を改善した。ゲーム内のヒントとUIで次の手順を分かりやすくし、従来のプレイ感を保つ方針で個別にバランスを調整した。")}</p>
         <ul>
