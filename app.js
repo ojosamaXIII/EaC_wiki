@@ -25,6 +25,23 @@
   function update(){
     content.innerHTML=pageTitle(t('update'))+`
       <details class="update-version" open>
+        <summary class="button"><h2>1.51 <small><time datetime="2026-11-30">${pair("November 30, 2026", "2026年11月30日")}</time></small></h2></summary>
+        <h3>${pair("Getting started and Team management", "チュートリアルとチーム管理")}</h3>
+        <p>${pair("This update focuses on the path from a first Companion to Team play. It clarifies the next steps through an in-game hint and interface changes, and makes targeted balance adjustments while preserving the core gameplay experience.", "この更新では、最初のコンパニオンの召喚からチーム運用までの導線を改善した。ゲーム内のヒントとUIで次の手順を分かりやすくし、従来のプレイ感を保つ方針で個別にバランスを調整した。")}</p>
+        <ul>
+          <li>${pair("The first direct summon displays a one-time hint explaining the basic summon and introducing the Team Contract.", "初めて契約から直接召喚すると、基本召喚の説明と Team Contract の案内が一度だけ表示される。")}</li>
+          <li>${pair("Closing the Team editor after changing the active Team's members, combat roles, or Medallion attempts to resummon that Team with the new settings. Resummoning an active Team costs 20 mana, and the Team Contract tooltip now lists the cost.", "召喚中のチームのメンバー、戦闘ロール、メダリオンを変更して編集画面を閉じると、新しい設定で再召喚を試みる。召喚中のチームの再召喚にはマナ20を消費し、必要量は Team Contract のツールチップに表示される。")}</li>
+          <li>${pair("An inventory toggle resets saved EaC:Re window positions.", "インベントリに、保存された EaC:Re のウィンドウ位置をリセットするボタンを追加した。")}</li>
+        </ul>
+        <h3>${pair("Combat and balance", "戦闘とバランス")}</h3>
+        <ul>
+          <li>${pair("Combat 1 role damage modifiers now apply during exploration. The recorded Team can also be recognized while its Team Contract is held on the cursor.", "探索中にも Combat 1 の戦闘ロールによるダメージ補正が適用される。登録済みのチームは、Team Contract をカーソルで持っている間も認識される。")}</li>
+          <li>${pair("Fresh Green Breeze waits for an eligible healing target before starting its cooldown.", "Fresh Green Breeze は、回復できる対象が現れるまでクールダウンを開始しない。")}</li>
+          <li>${pair("During Predatory Feeding's Feeding effect, each incoming hit deals 2 + 3 × Grade extra damage to the wearer. This applies to hits on worm segments as well.", "Predatory Feeding の Feeding 中、装着者は被弾1回につき 2 + 3 × Grade の追加ダメージを受ける。ワームの各部位への命中にも適用される。")}</li>
+        </ul>
+        <p>${pair("The current content covers pre-Hardmode.", "現時点で遊べるコンテンツはハードモード前まで。")}</p>
+      </details>
+      <details class="update-version">
         <summary class="button"><h2>0.150 <small><time datetime="2026-11-29">${pair("November 29, 2026", "2026年11月29日")}</time></small></h2></summary>
         <h3>${pair("Maggot Zombie and Maggot Manipulation", "Maggot Zombie と Maggot Manipulation")}</h3>
         <p>${pair('The <a href="#companion/maggot_zombie">Maggot Zombie</a> can now be captured as a Companion. Its default innate Factor, <a href="#factor/MaggotManipulation">Maggot Manipulation</a>, periodically releases Maggot Tokens.', "<a href=\"#companion/maggot_zombie\">Maggot Zombie</a>をコンパニオンとして捕獲できるようになった。初期生得因子の <a href=\"#factor/MaggotManipulation\">Maggot Manipulation</a> は、一定間隔でウジトークンを放つ。")}</p>
