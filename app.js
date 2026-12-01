@@ -178,6 +178,7 @@
     }});
     const nodes=[];
     while(walker.nextNode())nodes.push(walker.currentNode);
+    const seen=new Set();
     for(const node of nodes){
       const text=node.nodeValue;
       const fragment=document.createDocumentFragment();
@@ -190,7 +191,7 @@
         const link=document.createElement('a');
         link.className='term-ref';
         link.href='#terms/'+slug;
-        link.dataset.term=slug;
+        if(!seen.has(slug)){seen.add(slug);link.dataset.term=slug;}
         link.textContent=match[0];
         fragment.appendChild(link);
         offset=match.index+match[0].length;
@@ -202,7 +203,7 @@
   }
   let termPop=null,termPopTimer=null;
   function ensureTermPop(){if(termPop)return termPop;termPop=document.createElement('div');termPop.id='term-pop';termPop.addEventListener('mouseenter',()=>clearTimeout(termPopTimer));termPop.addEventListener('mouseleave',()=>{termPopTimer=setTimeout(hideTermPop,250)});document.body.appendChild(termPop);return termPop}
-  function showTermPop(ref){const x=TERM_INDEX.find(t=>t.slug===ref.dataset.term);if(!x)return;const pop=ensureTermPop();pop.innerHTML=`<strong>${esc(lang==='ja'?x.ja:x.en)}</strong><p>${esc(lang==='ja'?x.dj:x.de)}</p><a href="#terms/${x.slug}">${pair('Open in the glossary →',"用語集の項目を開く →")}</a>`;pop.style.display='block';const r=ref.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight;pop.style.left=Math.min(Math.max(4,r.left),Math.max(4,window.innerWidth-pw-4))+'px';const below=r.bottom+6;pop.style.top=(below+ph<=window.innerHeight-4?below:Math.max(4,r.top-ph-6))+'px'}
+  function showTermPop(ref){if(!ref.dataset.term)return;const x=TERM_INDEX.find(t=>t.slug===ref.dataset.term);if(!x)return;const pop=ensureTermPop();pop.innerHTML=`<strong>${esc(lang==='ja'?x.ja:x.en)}</strong><p>${esc(lang==='ja'?x.dj:x.de)}</p><a href="#terms/${x.slug}">${pair('Open in the glossary →',"用語集の項目を開く →")}</a>`;pop.style.display='block';const r=ref.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight;pop.style.left=Math.min(Math.max(4,r.left),Math.max(4,window.innerWidth-pw-4))+'px';const below=r.bottom+6;pop.style.top=(below+ph<=window.innerHeight-4?below:Math.max(4,r.top-ph-6))+'px'}
   function hideTermPop(){if(termPop)termPop.style.display='none'}
   function terms(focusId){content.innerHTML=pageTitle(t('terms'),pair('Terms specific to EaC:Re, following the in-game wording.',"ゲーム内表記に沿った EaC:Re 固有の用語。"))+TERM_SECTIONS.map(([h,rows])=>`<h2>${esc(lang==='ja'?h[1]:h[0])}</h2><div class="table-wrap"><table><tbody>${rows.map(([en,ja,de,dj])=>`<tr id="term-${termSlug(en)}"><td><b>${esc(lang==='ja'?ja:en)}</b></td><td>${esc(lang==='ja'?dj:de)}</td></tr>`).join('')}</tbody></table></div>`).join('');if(focusId){requestAnimationFrame(()=>{const el=document.getElementById('term-'+focusId);if(el){el.scrollIntoView({block:'center'});el.classList.add('term-flash');setTimeout(()=>el.classList.remove('term-flash'),1900);}})}}
   function factorIcon(category){return `<img class="factor-mini" src="assets/factor_${esc(category.toLowerCase())}.png" alt="">`}
