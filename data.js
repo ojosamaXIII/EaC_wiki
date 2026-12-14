@@ -20,7 +20,7 @@ window.WIKI_DATA = {
         "Anomaly": 0
       },
       "icon": "assets/lava_slime.png",
-      "gif": "",
+      "gif": "https://terraria.wiki.gg/images/Lava_Slime.gif",
       "gifFallback": "",
       "staticImage": "assets/lava_slime.png",
       "equipped": "temperature"
@@ -1980,6 +1980,7 @@ window.WIKI_DATA = {
       "cost": "1",
       "grade": 1,
       "innate": "detection",
+      "equipped": "brightness",
       "aptitude": {
         "Essence": 0,
         "Tactics": 2,
