@@ -354,19 +354,17 @@
   }
   function factorAcquisition(factor){
     const special={
-      temperature:["A new Lava Slime Contract starts with this Factor equipped separately from its innate Factor.", "新しい Lava Slime Contract には、生得因子とは別にこの因子が装着されている。"],
       flame:['Purchase from the Merchant for 2 gold 50 silver.',"Merchant の店で買える。価格は金貨2枚と銀貨50枚。"],
       yo_yoyo:['Purchase from the Skeleton Merchant for 10 gold.',"Skeleton Merchant の店で金貨10枚。"],
       nature:['Purchase from the Dryad for 15 gold.',"Dryad の店で金貨15枚。"],
       hand_grenade:['Purchase from the Demolitionist for 10 gold.',"Demolitionist の店で金貨10枚。"],
       a_brief_respite:['Talk to the Guide while receiving Cozy Fire. Once per character per Guide lifetime.',"Cozy Fire の効果がかかっているときに Guide に話しかける。受け取れるのは、キャラクターごとに同じ Guide の生存中に1回。"],
       first_aid:['Dropped when the Nurse dies.',"Nurse が死亡したときにドロップする。"],
-      brightness:['A new Undead Miner Contract starts with this Factor equipped; it is separate from the innate Factor.',"Undead Miner の契約を新たに入手すると、生得枠とは別の枠に装着されている。"]
     };
-    const companions=data.companions.filter(c=>c.innate===factor.id).sort((a,b)=>a.name.localeCompare(b.name,'en'));
+    const companions=data.companions.filter(c=>c.innate===factor.id||c.equipped===factor.id).sort((a,b)=>a.name.localeCompare(b.name,'en'));
     const list=companions.length?`<ul class="factor-companion-list">${companions.map(c=>`<li><a href="#companion/${encodeURIComponent(c.id)}">${c.icon?`<img class="mini" src="${esc(c.icon)}" alt="">`:''}${esc(c.name)}</a></li>`).join('')}</ul>`:`<p>${pair('No Companions are currently listed with this default innate Factor.',"現在の掲載種族には、この因子を生得枠に持って始まるものはない。")}</p>`;
     const route=special[factor.id];
-    return `<section class="factor-acquisition"><h2>${pair('Acquisition','入手方法')}</h2><h3>${pair('Default innate Companions',"初期生得因子として持つコンパニオン")}</h3><p>${pair("Companions that start with this Factor are listed below. It can be extracted and transferred.","次の種族は新しい契約の生得枠にこの因子が入っている。外してほかの個体に付け替えることもできる。")}</p>${list}${route?`<h3>${pair('Other acquisition','その他の入手方法')}</h3><p>${esc(lang==='ja'?route[1]:route[0])}${factor.id==='temperature'?` <a href="#companion/lava_slime">Lava Slime</a>`:factor.id==='brightness'?` <a href="#companion/undead_miner">${pair('Undead Miner profile',"Undead Miner の詳細")}</a>`:''}</p>`:''}</section>`;
+    return `<section class="factor-acquisition"><h2>${pair('Acquisition','入手方法')}</h2><h3>${pair('Default innate Companions',"初期生得因子として持つコンパニオン")}</h3><p>${pair("Companions that start with this Factor are listed below. It can be extracted and transferred.","次の種族は新しい契約の生得枠にこの因子が入っている。外してほかの個体に付け替えることもできる。")}</p>${list}${route?`<h3>${pair('Other acquisition','その他の入手方法')}</h3><p>${esc(lang==='ja'?route[1]:route[0])}</p>`:''}</section>`;
   }
   function aptitudeChart(aptitude){
     const axes=['Essence','Tactics','Technique','Body','Kin','Anomaly'];
