@@ -1,6 +1,7 @@
 // Selected species-specific behavior from the English Contract tooltips.
 // Japanese descriptions translate the English text; they are not the game's Japanese tooltip text.
 window.COMPANION_NOTES = {
+  lava_slime: ["Hops toward enemies and attacks by contact.", "敵に向かって跳ね、接触して攻撃する。", "implementation"],
   maggot_zombie: ['Approaches enemies on foot and attacks at close range. Its default innate Factor, Maggot Manipulation, releases Maggot Tokens. These can grow into Dr. Man Fly Tokens or spread Pestilence if they die before transforming.', '敵には歩いて接近し、近距離から攻撃する。初期生得因子のMaggot Manipulationでウジのトークンを出す。ウジが出現して12秒後も生存し、空き枠があればDr. Man Flyトークンに変身する。変身前に倒れた場合と、12秒後に空き枠がない場合は、周囲の敵にPestilenceを広げる。', 'implementation'],
   angry_dandelion: ['Travels in Soul form and materializes to fire one to three seeds.', '移動中は魂の姿をとり、攻撃時は実体化して種を1～3発撃つ。', 'implementation'],
   antlion: ['Travels in an invisible Soul form and materializes to fire sand projectiles.', '姿の見えない魂の状態で移動する。攻撃時に実体化し、砂の弾を撃つ。', 'implementation'],

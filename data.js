@@ -1,6 +1,31 @@
 window.WIKI_DATA = {
   "companions": [
     {
+      "id": "lava_slime",
+      "name": "Lava Slime",
+      "nameJa": "Lava Slime",
+      "hp": "124",
+      "atk": "10",
+      "defense": "6",
+      "body": "GroundHopper",
+      "cost": "1",
+      "grade": 1,
+      "innate": "magma_splatter",
+      "aptitude": {
+        "Essence": 2,
+        "Tactics": 0,
+        "Technique": 1,
+        "Body": 2,
+        "Kin": 0,
+        "Anomaly": 0
+      },
+      "icon": "assets/lava_slime.png",
+      "gif": "",
+      "gifFallback": "",
+      "staticImage": "assets/lava_slime.png",
+      "equipped": "temperature"
+    },
+    {
       "id": "angry_bones",
       "name": "Angry Bones",
       "nameJa": "Angry Bones",
@@ -2114,6 +2139,34 @@ window.WIKI_DATA = {
     }
   ],
   "factors": [
+    {
+      "id": "magma_splatter",
+      "key": "MagmaSplatter",
+      "name": "Magma Splatter Factor",
+      "nameJa": "Magma Splatter Factor",
+      "masterName": "",
+      "masterNameJa": "",
+      "category": "Body",
+      "grade": 1,
+      "ranks": 4,
+      "formula": "Base damage = ATK × Rank multiplier (0.4/0.5/0.6/0.7)\nRecovery = maximum HP × collected mass × Rank multiplier (0.3/0.4/0.5/0.6) × Body aptitude coefficient (0.5/0.75/1/1.25)",
+      "description": "Sheds magma when the wearer survives enemy damage. Shrinks in proportion to HP lost, up to 50%. Pools last 12 seconds. Hits deal damage based on ATK and Rank and inflict On Fire! for 2 seconds. The wearer regains size and heals by touching its own magma. Rank and Body aptitude affect healing. Expiration restores size only.",
+      "descriptionJa": "敵からダメージを受けて生き残ると溶岩を撒き、失ったHPに応じて見た目が最大50%縮む。溶岩だまりは12秒間残り、命中時にATKとRankに応じたダメージを与えて On Fire! を2秒間付与する。装備者が自分の溶岩に触れると大きさとHPが回復し、回復量はRankとBody適性で変わる。時間切れでは大きさだけが戻る。"
+    },
+    {
+      "id": "temperature",
+      "key": "Temperature",
+      "name": "Temperature Factor",
+      "nameJa": "Temperature Factor",
+      "masterName": "",
+      "masterNameJa": "",
+      "category": "Essence",
+      "grade": 1,
+      "ranks": 4,
+      "formula": "Lava Charm protection (seconds) = (Essence aptitude coefficient + 1) × 2\nEssence coefficients (0/1/2/3) = 0.50/0.75/1.00/1.25",
+      "description": "Grants the wearer immunity to lava damage. While summoned, it gives its owner 3 to 4.5 seconds of Lava Charm protection based on Essence aptitude.\nRank 2: Grants Obsidian Skin for 60 seconds on entering lava, once every 3 minutes per player.\nRank 3: Allows the owner to fish in lava.\nMaster: The owner's melee hits and the wearer's direct hits inflict Hellfire for 2 seconds.",
+      "descriptionJa": "装備者は溶岩ダメージを受けない。召喚中は Essence 適性に応じて、プレイヤーに3〜4.5秒分の Lava Charm の保護を付与する。\nRank 2では、溶岩に入ったプレイヤーに Obsidian Skin を60秒間付与する。再発動にはプレイヤーごとに3分かかる。\nRank 3では、プレイヤーが溶岩で釣りをできる。\nMASTERでは、プレイヤーの近接攻撃と装備者の直接攻撃が命中した敵に Hellfire を2秒間付与する。"
+    },
     {
       "id": "a_brief_respite",
       "key": "BriefRespite",

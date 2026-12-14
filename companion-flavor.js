@@ -4,6 +4,7 @@ window.COMPANION_FLAVOR = (() => {
   const add = (ids, en, ja, article) => ids.forEach(id => {
     entries[id] = {en, ja, source: `https://terraria.wiki.gg/wiki/${article}`};
   });
+  add(['lava_slime'], 'In vanilla Terraria, Lava Slimes spawn in the Underworld and glow orange.', "バニラの Lava Slime は地獄に出現し、橙色に光る。", 'Lava_Slime');
   add(['maggot_zombie'],
     'Terraria’s Bestiary describes the Maggot Zombie as unaware of the maggots infesting it.',
     'Terrariaの図鑑では、Maggot Zombieは自分にウジが寄生していることを知らないとされる。', 'Maggot_Zombie');

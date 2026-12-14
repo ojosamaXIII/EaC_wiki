@@ -58,6 +58,7 @@ window.WIKI_STATUSES = {
 
 // Relations describe effects that a Factor can cause, including conditional combinations.
 window.FACTOR_STATUSES = {
+  MagmaSplatter:['fire'], Temperature:['hellfire'],
   Binding:['binding'], BloodTears:['blood_moisture','wet','bleeding','cry'], Brightness:['flash'],
   BubbleShield:['bubble','snow_guard'], Cold:['temperature','frostburn'], Corrosion:['poison'], Currency:['copper','silver','gold'],
   Detection:['detection'], EightfoldFrost:['temperature'], Flame:['fire'], FrostStep:['frostburn','wet','temperature'],
