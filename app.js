@@ -361,6 +361,7 @@
   }
   function factorAcquisition(factor){
     const special={
+      dye_sense:['Purchase from the Dye Trader for 1 Gold Coin.',"染料商人の店で金貨1枚で購入できる。"],
       flame:['Purchase from the Merchant for 2 gold 50 silver.',"Merchant の店で買える。価格は金貨2枚と銀貨50枚。"],
       yo_yoyo:['Purchase from the Skeleton Merchant for 10 gold.',"Skeleton Merchant の店で金貨10枚。"],
       nature:['Purchase from the Dryad for 15 gold.',"Dryad の店で金貨15枚。"],
