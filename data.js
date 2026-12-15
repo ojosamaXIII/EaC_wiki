@@ -2141,6 +2141,20 @@ window.WIKI_DATA = {
   ],
   "factors": [
     {
+      "id": "dye_sense",
+      "key": "DyeSense",
+      "name": "Dye Sense Factor",
+      "nameJa": "Dye Sense Factor",
+      "masterName": "",
+      "masterNameJa": "",
+      "category": "Tactics",
+      "grade": 1,
+      "ranks": 4,
+      "formula": "",
+      "description": "While supporting its owner, the wearer makes eligible dye plants pulse faintly on the owner's screen. The radius around the wearer is 16/18/21/27 tiles at Tactics aptitude 0/1/2/3.\nDetecting an enemy pauses the pulse until the wearer loses its target.\nWhen the owner crafts dye, the highest Rank among summoned wearers gives a 25/50/75/100% chance to double the output at Rank 1/2/3/MASTER.\nExisting dye plants are recorded once when an older world is first loaded. After that, only naturally spawned plants are added. Harvesting or replacing a plant removes its record. Strange Plants and ores are excluded.",
+      "descriptionJa": "装備者が所有者を支援している間、所有者の画面で対象の染料植物がかすかに明滅する。検知半径は装備者を中心に、Tactics適性0/1/2/3の順に16/18/21/27タイル。\n敵を検知すると、装備者が対象を見失うまで明滅が止まる。\n所有者が染料を作成すると、召喚中の装備者のうち最も高いRankに応じて、完成数が2倍になることがある。確率はRank 1/2/3/MASTERの順に25/50/75/100%。\n古いワールドを初めて読み込むと、既存の染料植物が一度だけ記録される。その後は自然に出現した植物のみが記録に追加される。植物を採取したり置き換えたりすると、その記録は削除される。Strange Plantsと鉱石は対象外。"
+    },
+    {
       "id": "magma_splatter",
       "key": "MagmaSplatter",
       "name": "Magma Splatter Factor",
