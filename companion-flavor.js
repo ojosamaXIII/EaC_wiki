@@ -4,6 +4,8 @@ window.COMPANION_FLAVOR = (() => {
   const add = (ids, en, ja, article) => ids.forEach(id => {
     entries[id] = {en, ja, source: `https://terraria.wiki.gg/wiki/${article}`};
   });
+  add(['angry_tumbler'], 'The Angry Tumbler resembles a tumbleweed with eyes.', 'Angry Tumbler は目の付いたタンブルウィードに似ている。', 'Angry_Tumbler');
+  add(['snow_flinx'], 'The Snow Flinx is covered in white fur.', 'Snow Flinx は白い毛に覆われている。', 'Snow_Flinx');
   add(['lava_slime'], 'In vanilla Terraria, Lava Slimes spawn in the Underworld and glow orange.', "バニラの Lava Slime は地獄に出現し、橙色に光る。", 'Lava_Slime');
   add(['maggot_zombie'],
     'Terraria’s Bestiary describes the Maggot Zombie as unaware of the maggots infesting it.',

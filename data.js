@@ -1,6 +1,54 @@
 window.WIKI_DATA = {
   "companions": [
     {
+      "id": "snow_flinx",
+      "name": "Snow Flinx",
+      "nameJa": "Snow Flinx",
+      "hp": "55",
+      "atk": "6",
+      "defense": "6",
+      "body": "GroundWalker",
+      "cost": "0.75",
+      "innate": "snowy_fur",
+      "aptitude": {
+        "Essence": 2,
+        "Tactics": 0,
+        "Technique": 0,
+        "Body": 0,
+        "Kin": 1,
+        "Anomaly": 1
+      },
+      "icon": "assets/snow_flinx.png",
+      "gif": "",
+      "gifFallback": "",
+      "staticImage": "https://terraria.wiki.gg/images/Snow_Flinx.png",
+      "grade": 1
+    },
+    {
+      "id": "angry_tumbler",
+      "name": "Angry Tumbler",
+      "nameJa": "Angry Tumbler",
+      "hp": "62",
+      "atk": "9",
+      "defense": "16",
+      "body": "GroundWalker",
+      "cost": "1",
+      "innate": "thorny_twig",
+      "aptitude": {
+        "Essence": 1,
+        "Tactics": 0,
+        "Technique": 2,
+        "Body": 2,
+        "Kin": 0,
+        "Anomaly": 0
+      },
+      "icon": "assets/angry_tumbler.png",
+      "gif": "",
+      "gifFallback": "",
+      "staticImage": "https://terraria.wiki.gg/images/Angry_Tumbler.png",
+      "grade": 2
+    },
+    {
       "id": "lava_slime",
       "name": "Lava Slime",
       "nameJa": "Lava Slime",
@@ -2141,6 +2189,34 @@ window.WIKI_DATA = {
   ],
   "factors": [
     {
+      "id": "thorny_twig",
+      "key": "ThornyTwig",
+      "name": "Thorny Twig Factor",
+      "nameJa": "Thorny Twig Factor",
+      "masterName": "",
+      "masterNameJa": "",
+      "category": "Body",
+      "grade": 1,
+      "ranks": 4,
+      "formula": "Base damage per hit = max(4, floor(current ATK / 2))\nMaximum thorns = 4 + 2 * Body aptitude. At the limit, each new thorn replaces the oldest one.\nHits per thorn = Rank. Lifetime = 4 seconds.\nPlacement interval = 0.25 seconds. Same-target hit interval = 0.5 seconds.",
+      "description": "Leaves thorns along the ground while moving. Flying and phasing Companions can also plant them on contact with walls and ceilings. Places at most one thorn every 0.25 seconds.\nUp to 4/6/8/10 thorns can be active at Body aptitude 0/1/2/3. At the limit, each new thorn replaces the oldest one.\nEach deals 50% of current ATK per hit, rounded down to a minimum of 4.\nEach disappears after 1/2/3/4 hits at Rank 1/2/3/MASTER or after 4 seconds, whichever comes first.\nA thorn can hit the same enemy once every 0.5 seconds.",
+      "descriptionJa": "移動中に地面にトゲを残す。飛行するコンパニオンと地形をすり抜けるコンパニオンは、壁や天井に触れたときにも設置できる。設置は0.25秒につき最大1本。\nBody適性0/1/2/3で同時に設置できるのは最大4/6/8/10本。上限に達すると、新しいトゲを設置するたびに最も古いトゲが消える。\n1ヒットのダメージは現在のATKの50%で、小数点以下を切り捨て、最低4。\nRank 1/2/3/MASTERで1/2/3/4回ヒットするか、設置から4秒経過すると、先に満たした条件で消える。\n同じトゲが同じ敵にヒットするのは0.5秒に1回まで。"
+    },
+    {
+      "id": "snowy_fur",
+      "key": "SnowyFur",
+      "name": "Snowy Fur Factor",
+      "nameJa": "Snowy Fur Factor",
+      "masterName": "",
+      "masterNameJa": "",
+      "category": "Essence",
+      "grade": 1,
+      "ranks": 4,
+      "formula": "Furball base damage = max(1, floor(current DEF × Rank / 2))\nRefill time in seconds = 5 - Essence aptitude\nMaximum stock = 3. Shot interval = 0.5 seconds\nKnockback including Snowy Fur = 3 × (1 + Essence aptitude)",
+      "description": "Increases knockback dealt and received by 50%.\nStarts with one furball and stores up to three. Each swings on a one-tile string. Furballs replenish even outside combat. While targeting an enemy, launches one available furball every 0.5 seconds.\nEach furball deals 50/100/150/200% of current DEF at Rank 1/2/3/MASTER, rounded down to a minimum of 1.\nAt Essence aptitude 0/1/2/3: replenishes one furball every 5/4/3/2 seconds. Furballs deal 3/6/9/12 knockback, including the 50% bonus.\nWith Cold, damaging body hits consume 10% of stored Cold instead of 20% without reducing the temperature drop.",
+      "descriptionJa": "与えるノックバックと受けるノックバックがともに50%増加する。\n毛玉を1個持った状態で現れ、最大3個まで蓄える。毛玉はそれぞれ長さ1タイルのひもにぶら下がって揺れる。戦闘中以外でも補充される。敵を狙っている間は、毛玉があれば0.5秒ごとに1個発射する。\n毛玉1個のダメージはRank 1/2/3/MASTERで現在のDEFの50/100/150/200%。小数点以下を切り捨て、最低1。\nEssence適性0/1/2/3で5/4/3/2秒ごとに1個補充する。毛玉のノックバックは50%の増加分を含めて3/6/9/12。\nColdを併用すると、本体攻撃でダメージを与えたときの温度低下量は変わらず、冷気の消費量が蓄積量の20%から10%に減る。"
+    },
+    {
       "id": "dye_sense",
       "key": "DyeSense",
       "name": "Dye Sense Factor",
@@ -2332,9 +2408,9 @@ window.WIKI_DATA = {
       "category": "Essence",
       "grade": 1,
       "ranks": 4,
-      "formula": "Cold gained per cycle = max(3, baseline DEF)\nCold capacity = max(8, baseline DEF × Rank)",
-      "description": "Stores cold, starting empty. Every 3 seconds, gains baseline DEF or 3, whichever is greater. Capacity is baseline DEF × Rank or 8, whichever is greater. Baseline DEF excludes Factor and support bonuses.\nDamaging body hits, including Yo-Yo, spend 20% of stored cold to lower enemy temperature by the same amount. Ordinary projectiles do not consume stored cold.\nTemperature recovers by 1 every 0.25 seconds. At -6: movement speed -15%. Essence aptitude 1+ adds incoming hit damage +2 at -9; aptitude 2+ maintains Frostburn at -12; aptitude 3 increases the slow to 25% at -20.\nMultiple sources share temperature and retain the highest applied Essence aptitude until temperature reaches 0.\nAffected by Chanting and Simple Chanting. Defeat or removal clears stored cold; applied temperature recovers normally.",
-      "descriptionJa": "装備者は冷気を0から蓄え始める。3秒ごとに、基準DEFと3のうち大きい方の値が増える。蓄えられる上限は「基準DEF×Rank」と8のうち大きい方。基準DEFは因子と支援の補正を含まない。\n本体攻撃またはヨーヨーの命中でダメージを与えると、蓄えた冷気の20%を消費し、同じ値だけ敵の温度を下げる。通常射撃で冷気は消費しない。\n下がった温度は0.25秒ごとに1戻る。−6まで下がると移動速度が15%下がる。Essence適性1以上なら−9で敵が攻撃で受けるダメージが2増え、適性2以上なら−12でFrostburnが維持される。適性3では−20で移動速度の低下が25%になる。\n複数の装備者が同じ敵を冷やした場合、温度を共有し、適用済みのEssence適性のうち最高の値を温度が0に戻るまで使う。\nChantingとSimple Chantingが適用される。装備者が倒れたり因子を外したりすると冷気は消える。敵の温度はその後も通常の間隔で戻る。"
+      "formula": "Cold gained per cycle = max(3, baseline DEF)\nCold capacity = max(8, baseline DEF × Rank)\nCooling = 20% of stored Cold\nCost = 20% of stored Cold (10% with Snowy Fur)",
+      "description": "Stores cold, starting empty. Every 3 seconds, gains baseline DEF or 3, whichever is greater. Capacity is baseline DEF × Rank or 8, whichever is greater. Baseline DEF excludes Factor and support bonuses.\nDamaging body hits, including Yo-Yo, lower enemy temperature by 20% of stored cold. This consumes 20% of the reserve, or 10% with Snowy Fur. Ordinary projectiles do not consume stored cold.\nTemperature recovers by 1 every 0.25 seconds. At -6: movement speed -15%. Essence aptitude 1+ adds incoming hit damage +2 at -9; aptitude 2+ maintains Frostburn at -12; aptitude 3 increases the slow to 25% at -20.\nMultiple sources share temperature and retain the highest applied Essence aptitude until temperature reaches 0.\nAffected by Chanting and Simple Chanting. Defeat or removal clears stored cold; applied temperature recovers normally.",
+      "descriptionJa": "装備者は冷気を0から蓄え始める。3秒ごとに、基準DEFと3のうち大きい方の値が増える。蓄えられる上限は「基準DEF×Rank」と8のうち大きい方。基準DEFは因子と支援の補正を含まない。\n本体攻撃またはヨーヨーの命中でダメージを与えると、命中前の冷気の蓄積量の20%分だけ敵の温度を下げる。消費量は蓄積量の20%で、Snowy Furを併用すると10%になる。通常射撃で冷気は消費しない。\n下がった温度は0.25秒ごとに1戻る。−6まで下がると移動速度が15%下がる。Essence適性1以上なら−9で敵が攻撃で受けるダメージが2増え、適性2以上なら−12でFrostburnが維持される。適性3では−20で移動速度の低下が25%になる。\n複数の装備者が同じ敵を冷やした場合、温度を共有し、適用済みのEssence適性のうち最高の値を温度が0に戻るまで使う。\nChantingとSimple Chantingが適用される。装備者が倒れたり因子を外したりすると冷気は消える。敵の温度はその後も通常の間隔で戻る。"
     },
     {
       "id": "command",
