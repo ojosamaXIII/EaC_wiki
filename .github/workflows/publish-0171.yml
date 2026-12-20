@@ -1,0 +1,70 @@
+name: Publish Wiki 0.171
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 2 21 12 *'
+    - cron: '13 3 21 12 *'
+permissions:
+  contents: write
+  pages: write
+concurrency: wiki-release-20261221
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      RELEASE: 0a1260e4919ee4fd1c4a47c2bf044d7f2936ccb4
+    steps:
+      - name: Gate scheduled runs to December 21, 2026 at noon JST
+        id: gate
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            [[ $(date -u +%F) == 2026-12-21 ]] || exit 0
+            delay=$(( $(date -ud '2026-12-21 03:00 UTC' +%s) - $(date +%s) ))
+            if (( delay > 0 )); then sleep "$delay"; fi
+          fi
+          echo ready=true >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v5
+        if: steps.gate.outputs.ready == 'true'
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge locally and check the release
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git merge --no-edit --no-ff "$RELEASE"
+          node --check app.js
+          node -e "global.window={};require('./data.js');for(const c of window.WIKI_DATA.companions)require('fs').accessSync(c.icon)"
+          grep -q '0.171' app.js
+          grep -q '0.170' app.js
+          test -s assets/angry_tumbler.png
+          test -s assets/snow_flinx.png
+      - name: Publish and verify GitHub Pages
+        if: github.event_name == 'schedule' && steps.gate.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ $(date -u +%F) == 2026-12-21 && $(date +%s) -ge $(date -ud '2026-12-21 03:00 UTC' +%s) ]]
+          git push origin HEAD:main
+          sha=$(git rev-parse HEAD)
+          api="repos/$GITHUB_REPOSITORY/pages"
+          if [[ $(gh api "$api/builds/latest" --jq '.commit + ":" + .status') != "$sha:built" ]]; then
+            gh api --method POST "$api/builds"
+          fi
+          url=$(gh api "$api" --jq .html_url)
+          for i in {1..30}; do
+            if [[ $(gh api "$api/builds/latest" --jq '.commit + ":" + .status') == "$sha:built" ]]; then
+              ok=true
+              for f in app.js data.js companion-flavor.js companion-notes.js assets/angry_tumbler.png assets/snow_flinx.png; do
+                curl -fsSL "$url$f?v=$sha-$i" | cmp - "$f" || ok=false
+              done
+              if [[ "$ok" == true ]]; then
+                echo "Verified $url at $sha" >> "$GITHUB_STEP_SUMMARY"
+                exit 0
+              fi
+            fi
+            sleep 15
+          done
+          exit 1
