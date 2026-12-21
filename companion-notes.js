@@ -1,6 +1,8 @@
 // Selected species-specific behavior from the English Contract tooltips.
 // Japanese descriptions translate the English text; they are not the game's Japanese tooltip text.
 window.COMPANION_NOTES = {
+  angry_tumbler: ['Rolls through enemies and deals contact damage. Thorny Twig leaves thorns along its path.', '転がって敵に体当たりする。Thorny Twigの効果で通った地面にトゲを残す。', 'implementation'],
+  snow_flinx: ['Chases enemies on foot. Snowy Fur launches stored furballs while the Snow Flinx has a target.', '地上で敵を追いかける。敵を狙っている間はSnowy Furの効果で蓄えた毛玉を発射する。', 'implementation'],
   lava_slime: ["Hops toward enemies and attacks by contact.", "敵に向かって跳ね、接触して攻撃する。", "implementation"],
   maggot_zombie: ['Approaches enemies on foot and attacks at close range. Its default innate Factor, Maggot Manipulation, releases Maggot Tokens. These can grow into Dr. Man Fly Tokens or spread Pestilence if they die before transforming.', '敵には歩いて接近し、近距離から攻撃する。初期生得因子のMaggot Manipulationでウジのトークンを出す。ウジが出現して12秒後も生存し、空き枠があればDr. Man Flyトークンに変身する。変身前に倒れた場合と、12秒後に空き枠がない場合は、周囲の敵にPestilenceを広げる。', 'implementation'],
   angry_dandelion: ['Travels in Soul form and materializes to fire one to three seeds.', '移動中は魂の姿をとり、攻撃時は実体化して種を1～3発撃つ。', 'implementation'],
@@ -62,9 +64,9 @@ window.COMPANION_NOTES = {
   wall_creeper: ['Crawls over blocks and climbs background walls.', 'ブロックの上を這い、背景壁に沿って登る。'],
   shark: ['Pursues and bites enemies underwater, and seeks water when following on land.', '水中では敵に追いついてかみつく。地上で追従する間は水場を探す。'],
   piranha: ['Seeks water and leaps across land.', '水場を探しながら、陸上では跳びはねて進む。'],
-  blue_jellyfish: ['Carries an Electrosphere underwater and rolls across land.', '水中ではElectrosphereをまとう。陸に上がると転がって進む。'],
-  pink_jellyfish: ['Carries an Electrosphere underwater and rolls across land.', '水中ではElectrosphereをまとう。陸に上がると転がって進む。'],
-  squid: ['Moves through water in pulses and rolls across land. It attacks on contact without an aura. New Contracts start with Squid Ink.', '水中では小刻みに泳いで進み、陸上では転がって移動する。攻撃は体当たりで、オーラは発生しない。新しく入手した契約には生得因子のSquid Inkがセットされている。'],
+  blue_jellyfish: ['Carries an Electrosphere underwater and hops on land.', '水中ではElectrosphereをまとう。陸に上がると跳ねて進む。'],
+  pink_jellyfish: ['Carries an Electrosphere underwater and hops on land.', '水中ではElectrosphereをまとう。陸に上がると跳ねて進む。'],
+  squid: ['Moves through water in pulses and hops on land. It attacks on contact without an aura. New Contracts start with Squid Ink.', '水中では小刻みに泳いで進み、陸上では跳ねて移動する。攻撃は体当たりで、オーラは発生しない。新しく入手した契約には生得因子のSquid Inkがセットされている。'],
   salamander: ['Keeps its distance and fires Poison Spit. Its color is fixed when the Contract is obtained.', '敵と間合いを取りながらPoison Spitを撃つ。体色は契約を手に入れたときに決まり、以降は変わらない。'],
   voodoo_demon: ['Keeps its distance and fires Demon Scythes. It does not drop a Guide Voodoo Doll.', '敵との間合いを取りながらDemon Scytheを放つ。Guide Voodoo Dollのドロップはない。'],
   demon: ['Keeps its distance and fires Demon Scythes.', '敵との間合いを取りながらDemon Scytheを放つ。'],
