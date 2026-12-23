@@ -19,9 +19,9 @@ window.WIKI_DATA = {
         "Anomaly": 1
       },
       "icon": "assets/snow_flinx.png",
-      "gif": "",
+      "gif": "https://terraria.wiki.gg/images/Snow_Flinx.gif",
       "gifFallback": "",
-      "staticImage": "https://terraria.wiki.gg/images/Snow_Flinx.png",
+      "staticImage": "",
       "grade": 1
     },
     {
