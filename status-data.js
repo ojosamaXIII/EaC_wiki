@@ -52,7 +52,7 @@ window.WIKI_STATUSES = {
   copper:{en:'Copper',ja:'Copper',icon:'copper_buff_icon.png',kind:'buff',desc:'Grants a Companion or Token ATK +4.',descJa:'付与先のコンパニオンまたはトークンにATK +4。'},
   silver:{en:'Silver',ja:'Silver',icon:'silver_buff_icon.png',kind:'buff',desc:'Grants a Companion or Token DEF +12.',descJa:'付与先のコンパニオンまたはトークンにDEF +12。'},
   gold:{en:'Gold',ja:'Gold',icon:'gold_buff_icon.png',kind:'buff',desc:'Grants a Companion or Token ATK and DEF +20%.',descJa:'付与先がコンパニオンでもトークンでも、ATKとDEFがそれぞれ20%上がる。'},
-  detection:{en:'Detection',ja:'Detection',icon:'vanilla_104.png',kind:'buff',desc:'Grants the owner mining speed +15% and Luck +0.05 while support is active.',descJa:'支援中は、所有者の採掘時間に使う倍率が0.15下がり、Luckが0.05上がる。'},
+  detection:{en:'Detection',ja:'Detection',icon:'vanilla_104.png',kind:'buff',desc:'Grants the owner mining speed +15% and Luck +0.05 while support is active.',descJa:'支援中は、プレイヤーの採掘時間に使う倍率が0.15下がり、Luckが0.05上がる。'},
   fortune:{en:'Fortune',ja:'Fortune',icon:'luck_buff_icon.png',kind:'buff',desc:'Grants the critical chance and damage support of Luck Factor without changing Luck itself.',descJa:'Luck Factorの支援によりクリティカル率とクリティカルダメージが上がる。Luckの値には影響しない。'}
 };
 
